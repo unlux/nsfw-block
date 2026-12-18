@@ -2,9 +2,10 @@
 # Description: Converted from Hagezi's Adblock NSFW list
 # Source: https://github.com/hagezi/dns-blocklists
 # Converted by: https://github.com/unlux/nsfw-block
-# Total blocked domains: 101732
-# Last updated: 2026-12-17T07:54:32Z
+# Total blocked domains: 101263
+# Last updated: 2026-12-18T07:30:12Z
 
+127.0.0.1 0001888.com
 127.0.0.1 0001xhamster.com
 127.0.0.1 00101001.com
 127.0.0.1 001223.xyz
@@ -19,7 +20,6 @@
 127.0.0.1 007gayboys.com
 127.0.0.1 007girl.com
 127.0.0.1 007moms.com
-127.0.0.1 007xf.com
 127.0.0.1 008yy.com
 127.0.0.1 00t.xyz
 127.0.0.1 00webcams.com
@@ -426,7 +426,6 @@
 127.0.0.1 18maturexxx.click
 127.0.0.1 18mh.net
 127.0.0.1 18mh.org
-127.0.0.1 18mhi.cloud
 127.0.0.1 18miss.com
 127.0.0.1 18mne.com
 127.0.0.1 18momo.com
@@ -670,6 +669,7 @@
 127.0.0.1 1siterip.com
 127.0.0.1 1st-international.com
 127.0.0.1 1stlondonescorts.co.uk
+127.0.0.1 1stpornohub.info
 127.0.0.1 1stpowerleveling.com
 127.0.0.1 1strikemovies.com
 127.0.0.1 1stube.com
@@ -696,7 +696,6 @@
 127.0.0.1 1xxx.space
 127.0.0.1 1xxx.tv
 127.0.0.1 1xxxmalayalam.com
-127.0.0.1 1xxxu.com
 127.0.0.1 1xxxvideos.com
 127.0.0.1 1y2y3y.com
 127.0.0.1 1zgeorgia.com
@@ -817,7 +816,6 @@
 127.0.0.1 24porno.mobi
 127.0.0.1 24porno.org
 127.0.0.1 24porno.video
-127.0.0.1 24porno01.ru
 127.0.0.1 24pornos.com
 127.0.0.1 24pornotube.com
 127.0.0.1 24pornovideo.click
@@ -859,7 +857,6 @@
 127.0.0.1 24xxx.online
 127.0.0.1 24xxx.porn
 127.0.0.1 24xxx.tv
-127.0.0.1 24xxx.xyz
 127.0.0.1 24xxxbluefilm.co.uk
 127.0.0.1 24xxxchannel.com
 127.0.0.1 24xxxxx.com
@@ -927,6 +924,7 @@
 127.0.0.1 2fap.xxx
 127.0.0.1 2folie.com
 127.0.0.1 2fsex.com
+127.0.0.1 2fucktube.com
 127.0.0.1 2gaody.com
 127.0.0.1 2gaycam.com
 127.0.0.1 2girl1cup.com
@@ -971,7 +969,6 @@
 127.0.0.1 2sexygfs.com
 127.0.0.1 2shotdial.com
 127.0.0.1 2teens.net
-127.0.0.1 2vk.top
 127.0.0.1 2xiu.vip
 127.0.0.1 2xlporn.skin
 127.0.0.1 2xlporn1.skin
@@ -1034,7 +1031,6 @@
 127.0.0.1 3600000.xyz
 127.0.0.1 3600sex.com
 127.0.0.1 3601xxx.xyz
-127.0.0.1 360ad.site
 127.0.0.1 360ebony.com
 127.0.0.1 360kan.com
 127.0.0.1 360xtube.com
@@ -1278,7 +1274,6 @@
 127.0.0.1 4-fotki.ru
 127.0.0.1 4-xa.ru
 127.0.0.1 404porno.com
-127.0.0.1 4080dianshiju.com
 127.0.0.1 40gaobb.com
 127.0.0.1 40maturesex.shop
 127.0.0.1 40ozbounce.com
@@ -1409,7 +1404,6 @@
 127.0.0.1 4len.info
 127.0.0.1 4love.blog
 127.0.0.1 4love.ro
-127.0.0.1 4metawap.com
 127.0.0.1 4niceporn.com
 127.0.0.1 4optionssurvey.com
 127.0.0.1 4playessentials.co.za
@@ -1427,7 +1421,6 @@
 127.0.0.1 4tube.asia
 127.0.0.1 4tube.casa
 127.0.0.1 4tube.com
-127.0.0.1 4tube.info
 127.0.0.1 4tubecom.com
 127.0.0.1 4tubegalore.com
 127.0.0.1 4tuna.porn
@@ -1462,40 +1455,23 @@
 127.0.0.1 50porn.net
 127.0.0.1 50sfumatureitalia.it
 127.0.0.1 50yearoldsluts.com
-127.0.0.1 51-chiguai.cloud
 127.0.0.1 513388.xyz
 127.0.0.1 513sex.com
 127.0.0.1 519mp.com
 127.0.0.1 51acgs.com
 127.0.0.1 51av22.com
 127.0.0.1 51avhd.com
-127.0.0.1 51awi.cloud
-127.0.0.1 51baoliao01i.cloud
 127.0.0.1 51bdsm.com
-127.0.0.1 51cg-officiali.cloud
 127.0.0.1 51cg1.com
 127.0.0.1 51cg14.fun
-127.0.0.1 51cg51i.cloud
-127.0.0.1 51cg8i.cloud
-127.0.0.1 51cgofficiali.cloud
-127.0.0.1 51cgvipi.cloud
 127.0.0.1 51cgw.com
-127.0.0.1 51cgwebi.cloud
-127.0.0.1 51cgwei.cloud
-127.0.0.1 51cgwi.cloud
-127.0.0.1 51cgzbi.cloud
-127.0.0.1 51chigi.cloud
 127.0.0.1 51chigua1.cc
-127.0.0.1 51chiguaii.cloud
-127.0.0.1 51chiguatvi.cloud
 127.0.0.1 51cizhuanwang.com
 127.0.0.1 51djweb.com
 127.0.0.1 51dmw.com
 127.0.0.1 51duanjuai.com
 127.0.0.1 51fl.app
 127.0.0.1 51fl1.com
-127.0.0.1 51guachii.cloud
-127.0.0.1 51guai.cloud
 127.0.0.1 51jip.com
 127.0.0.1 51jp1.com
 127.0.0.1 51jpav.com
@@ -1504,7 +1480,6 @@
 127.0.0.1 51mav.com
 127.0.0.1 51md.cc
 127.0.0.1 51md.me
-127.0.0.1 51mdi.cloud
 127.0.0.1 51pornhub.com
 127.0.0.1 51shipin1.com
 127.0.0.1 51wbm.com
@@ -1525,15 +1500,12 @@
 127.0.0.1 5278.cc
 127.0.0.1 5278.lifestyle
 127.0.0.1 5278cc-tw.net
-127.0.0.1 5278i.cloud
 127.0.0.1 5280344.com
 127.0.0.1 52apian.com
 127.0.0.1 52av.one
 127.0.0.1 52cg1.win
-127.0.0.1 52cg1i.cloud
 127.0.0.1 52crdh.com
 127.0.0.1 52guzhuang.com
-127.0.0.1 52hsck.com
 127.0.0.1 52lady.com
 127.0.0.1 52mei.info
 127.0.0.1 52meme.com
@@ -1550,6 +1522,7 @@
 127.0.0.1 54caoaa.com
 127.0.0.1 54zzh.com
 127.0.0.1 550909.com
+127.0.0.1 5510022.vip
 127.0.0.1 5510077.vip
 127.0.0.1 5510088.vip
 127.0.0.1 5510099.vip
@@ -1585,6 +1558,7 @@
 127.0.0.1 5gays.com
 127.0.0.1 5girl.live
 127.0.0.1 5h71.top
+127.0.0.1 5ihui.cn
 127.0.0.1 5iiw.com
 127.0.0.1 5ilog.com
 127.0.0.1 5jpav.com
@@ -1621,7 +1595,6 @@
 127.0.0.1 5x.pics
 127.0.0.1 5x66.com
 127.0.0.1 5xsq.com
-127.0.0.1 5xsqi.cloud
 127.0.0.1 5xxx.info
 127.0.0.1 5xxx.org
 127.0.0.1 5xyu.club
@@ -1636,7 +1609,6 @@
 127.0.0.1 60plusmilfs.com
 127.0.0.1 60plusmilfschat.com
 127.0.0.1 60porn.net
-127.0.0.1 60yearsjourney.com
 127.0.0.1 618dh.com
 127.0.0.1 619064.com
 127.0.0.1 62sex.com
@@ -1646,7 +1618,6 @@
 127.0.0.1 631p.com
 127.0.0.1 632l.top
 127.0.0.1 634.tv
-127.0.0.1 634i.cloud
 127.0.0.1 634spingranny.com
 127.0.0.1 636av.com
 127.0.0.1 63tc9zfb.cn
@@ -1702,7 +1673,6 @@
 127.0.0.1 69design.co.uk
 127.0.0.1 69desirs.fr
 127.0.0.1 69dir.com
-127.0.0.1 69dreamsofsex.com
 127.0.0.1 69dubai.com
 127.0.0.1 69dv.com
 127.0.0.1 69ebony.com
@@ -1712,7 +1682,6 @@
 127.0.0.1 69hnovel.com
 127.0.0.1 69indiansex.com
 127.0.0.1 69lesbi.com
-127.0.0.1 69momporn.com
 127.0.0.1 69movies.live
 127.0.0.1 69movies.net
 127.0.0.1 69pedia.com
@@ -1744,7 +1713,6 @@
 127.0.0.1 69tubed.com
 127.0.0.1 69vj.com
 127.0.0.1 69vjcom.site
-127.0.0.1 69vji.cloud
 127.0.0.1 69x.in
 127.0.0.1 69xcam.tk
 127.0.0.1 69xporn.com
@@ -1838,7 +1806,6 @@
 127.0.0.1 73216.cn
 127.0.0.1 7352.info
 127.0.0.1 73643.com
-127.0.0.1 738ys.com
 127.0.0.1 738yu.com
 127.0.0.1 73sex.com
 127.0.0.1 74214.com
@@ -2013,7 +1980,6 @@
 127.0.0.1 8pxs.com
 127.0.0.1 8rs8i.com
 127.0.0.1 8se.me
-127.0.0.1 8sei.cloud
 127.0.0.1 8teen.us
 127.0.0.1 8teenboy.com
 127.0.0.1 8teengayboy.com
@@ -2059,9 +2025,7 @@
 127.0.0.1 91cangku5462308.buzz
 127.0.0.1 91cg.com
 127.0.0.1 91cg1.com
-127.0.0.1 91cg1i.cloud
 127.0.0.1 91cg2.co
-127.0.0.1 91cg8i.cloud
 127.0.0.1 91chineseporn.com
 127.0.0.1 91chineseporn.website
 127.0.0.1 91cmmb.com
@@ -2084,7 +2048,6 @@
 127.0.0.1 91jav1.com
 127.0.0.1 91jxporn.com
 127.0.0.1 91md.me
-127.0.0.1 91mdi.cloud
 127.0.0.1 91mei.xyz
 127.0.0.1 91mogaiju-xuan.com
 127.0.0.1 91mogaijukan-tv.com
@@ -2128,17 +2091,14 @@
 127.0.0.1 91pornverify.com
 127.0.0.1 91pornvideo.com
 127.0.0.1 91pornw.vip
-127.0.0.1 91porny.cfd
 127.0.0.1 91porny.com
 127.0.0.1 91porny.life
 127.0.0.1 91pornyi.cloud
 127.0.0.1 91quanji.com
-127.0.0.1 91quanjii.cloud
 127.0.0.1 91rb.com
 127.0.0.1 91rb.net
 127.0.0.1 91rb01.com
 127.0.0.1 91rb99.com
-127.0.0.1 91rbi.cloud
 127.0.0.1 91selfie.com
 127.0.0.1 91sess.com
 127.0.0.1 91sextube.com
@@ -2146,7 +2106,6 @@
 127.0.0.1 91si.com
 127.0.0.1 91spx.com
 127.0.0.1 91syx.buzz
-127.0.0.1 91tanhuai.cloud
 127.0.0.1 91torture.com
 127.0.0.1 91wm.buzz
 127.0.0.1 91xia.cc
@@ -2229,7 +2188,6 @@
 127.0.0.1 99pyue.com
 127.0.0.1 99re.com
 127.0.0.1 99re99app.lol
-127.0.0.1 99rei.cloud
 127.0.0.1 99ttai.com
 127.0.0.1 99vv81.com
 127.0.0.1 99vv82.com
@@ -2597,7 +2555,6 @@
 127.0.0.1 accutestdirect.com
 127.0.0.1 accutesttx.com
 127.0.0.1 accutexhealth.com
-127.0.0.1 accutexhealth.online
 127.0.0.1 ace-london-escorts.co.uk
 127.0.0.1 aceflooringchicago.com
 127.0.0.1 aceimgblogspot.mom
@@ -2610,7 +2567,6 @@
 127.0.0.1 acgsu5500.xyz
 127.0.0.1 acgwolf.com
 127.0.0.1 acgxmh.com
-127.0.0.1 acgxmhi.cloud
 127.0.0.1 acharmlady.com
 127.0.0.1 achat.love
 127.0.0.1 achttienstart.be
@@ -3318,6 +3274,7 @@
 127.0.0.1 adultproxy.net
 127.0.0.1 adultproxy.org
 127.0.0.1 adultptv.com
+127.0.0.1 adultranch.com
 127.0.0.1 adultrandomchat.com
 127.0.0.1 adultrapeclinic.online
 127.0.0.1 adultreelsiv.shop
@@ -3541,7 +3498,6 @@
 127.0.0.1 adver-media.com
 127.0.0.1 advescort.net
 127.0.0.1 advicecute.xyz
-127.0.0.1 advncpeptidestrips.com
 127.0.0.1 advncstrips.com
 127.0.0.1 adwyx.com
 127.0.0.1 adxxx.me
@@ -3563,7 +3519,6 @@
 127.0.0.1 aerocityincall.com
 127.0.0.1 aeroescorts.com
 127.0.0.1 aeroxclubph.org
-127.0.0.1 aesjj1829.com
 127.0.0.1 aesthetipedia.com
 127.0.0.1 afachicago.org
 127.0.0.1 afairygrandma.com
@@ -3799,7 +3754,6 @@
 127.0.0.1 ahmovs.com
 127.0.0.1 ahorsecock.com
 127.0.0.1 ahotporn.com
-127.0.0.1 ahottie.top
 127.0.0.1 ahpornogratuit.com
 127.0.0.1 ahpornom.net
 127.0.0.1 ahporntube.com
@@ -3911,6 +3865,7 @@
 127.0.0.1 aigeneratorporn.link
 127.0.0.1 aigeneratorsporn.com
 127.0.0.1 aigirl-storage.b-cdn.net
+127.0.0.1 aigirl.b-cdn.net
 127.0.0.1 aigirl.best
 127.0.0.1 aigirl.one
 127.0.0.1 aigirlfriend.baby
@@ -3928,10 +3883,8 @@
 127.0.0.1 aihuangdou.com
 127.0.0.1 aihuangdouonline.com.cn
 127.0.0.1 aiimagegeneratornsfw.com
-127.0.0.1 aiisthenewsexy.com
 127.0.0.1 aijbb.shop
 127.0.0.1 aijiafc.com
-127.0.0.1 aikanmeii.cloud
 127.0.0.1 aikfwv.garden
 127.0.0.1 aiko-kim.com
 127.0.0.1 aikoafterparty.com
@@ -4230,7 +4183,6 @@
 127.0.0.1 aladinharem.com
 127.0.0.1 aladyphone.com
 127.0.0.1 alainpantyhose.com
-127.0.0.1 alamaisonbeauty.com
 127.0.0.1 alana-lorens.com
 127.0.0.1 alanam.com
 127.0.0.1 alanandmichele.com
@@ -4285,6 +4237,7 @@
 127.0.0.1 alettaoceanlive.com
 127.0.0.1 alexaadams.ch
 127.0.0.1 alexanderbrothersextorted.com
+127.0.0.1 alexanderfedorov.com
 127.0.0.1 alexandra-sagaydak.com
 127.0.0.1 alexandracapotepsicanalista.com
 127.0.0.1 alexandraeliteescort.co.uk
@@ -4357,7 +4310,6 @@
 127.0.0.1 alincobeauty.com
 127.0.0.1 alipansou.com
 127.0.0.1 alisachopra.in
-127.0.0.1 alisakiss.com
 127.0.0.1 alisalovepage.com
 127.0.0.1 alisaporn.com
 127.0.0.1 alishabaht.com
@@ -4767,7 +4719,6 @@
 127.0.0.1 aloki.in
 127.0.0.1 alonehentai.com
 127.0.0.1 alongside.garden
-127.0.0.1 alongthecanal.online
 127.0.0.1 alosleones.com
 127.0.0.1 alotabooks.org
 127.0.0.1 alotfreeporn.com
@@ -4850,7 +4801,6 @@
 127.0.0.1 alternativesin.com
 127.0.0.1 alterning.es
 127.0.0.1 alterotic.com
-127.0.0.1 alteroticcams.com
 127.0.0.1 alterskontrolle.de
 127.0.0.1 alteweiberficken.net
 127.0.0.1 altgoddess.com
@@ -4920,9 +4870,7 @@
 127.0.0.1 amandahot.com
 127.0.0.1 amandalist.com
 127.0.0.1 amandalouder.com
-127.0.0.1 amandamichellebeauty.com
 127.0.0.1 amandayoung.org
-127.0.0.1 amandhafoxxx.com
 127.0.0.1 amanhuapi.net
 127.0.0.1 amantesegreto.com
 127.0.0.1 amantibollenti.com
@@ -5156,7 +5104,6 @@
 127.0.0.1 amateurs1.com
 127.0.0.1 amateurs4sex.com
 127.0.0.1 amateurs4u.com
-127.0.0.1 amateurscat.com
 127.0.0.1 amateurscrush.com
 127.0.0.1 amateursdaten.nl
 127.0.0.1 amateursdoit.com
@@ -5309,7 +5256,6 @@
 127.0.0.1 americanboardofsexology.com
 127.0.0.1 americanboardofsexology.org
 127.0.0.1 americancamgirls.com
-127.0.0.1 americancelebrityconnection.info
 127.0.0.1 americancumdolls.com
 127.0.0.1 americandatingplanet.com
 127.0.0.1 americanflirting.com
@@ -5382,7 +5328,6 @@
 127.0.0.1 amourangels.com
 127.0.0.1 amourangels.xxx
 127.0.0.1 amourbabes.com
-127.0.0.1 amourbeautyco.com
 127.0.0.1 amoureuxchauds.com
 127.0.0.1 amourfactory.com
 127.0.0.1 amourfeel.com
@@ -5590,7 +5535,6 @@
 127.0.0.1 analog-vandal.com
 127.0.0.1 analogbeatsai.com
 127.0.0.1 analogcatalog.xyz
-127.0.0.1 analogclock.info
 127.0.0.1 analogcody.com
 127.0.0.1 analogcomeback.info
 127.0.0.1 analogcomeback.xyz
@@ -5801,7 +5745,6 @@
 127.0.0.1 anastylos.com
 127.0.0.1 anathema.cn
 127.0.0.1 anatomikmedia.com
-127.0.0.1 anbbang.com
 127.0.0.1 ancensored.com
 127.0.0.1 ancesttyor.garden
 127.0.0.1 ancetube.com
@@ -5925,6 +5868,7 @@
 127.0.0.1 angryasianman.com
 127.0.0.1 angular.garden
 127.0.0.1 anhangbeauty.com
+127.0.0.1 anhbabexxx.online
 127.0.0.1 anhgaixxx.online
 127.0.0.1 anhnghethuatxua.com
 127.0.0.1 anhsex.app
@@ -6048,7 +5992,6 @@
 127.0.0.1 animecafe.host
 127.0.0.1 animedakimakurapillow.com
 127.0.0.1 animefurry.com
-127.0.0.1 animegayfuck.site
 127.0.0.1 animehentai.cc
 127.0.0.1 animehentaiclips.com
 127.0.0.1 animehentaihub.com
@@ -6143,7 +6086,6 @@
 127.0.0.1 ankara-cekici-oto-kurtarici.online
 127.0.0.1 ankara-escortt.com
 127.0.0.1 ankara-hooshi.rest
-127.0.0.1 ankara-istanbul-traintours1.today
 127.0.0.1 ankara-istanbul-trainvacations1.today
 127.0.0.1 ankara-izmir-rail-vacation-package.today
 127.0.0.1 ankara06eskort.com
@@ -6151,13 +6093,11 @@
 127.0.0.1 ankaraajans.website
 127.0.0.1 ankaraanlasmasivizesi.co.uk
 127.0.0.1 ankaraapparel.online
-127.0.0.1 ankaraarkadasim.com
 127.0.0.1 ankarabayan8.com
 127.0.0.1 ankarabayanbul.com
 127.0.0.1 ankarabayanescort.biz
 127.0.0.1 ankarabayanescort2.com
 127.0.0.1 ankarabayaneskort.cfd
-127.0.0.1 ankarabayanlari06.com
 127.0.0.1 ankarabayrampasanakliyat.xyz
 127.0.0.1 ankarabilgiagi.info
 127.0.0.1 ankarabilisim.info
@@ -6195,12 +6135,10 @@
 127.0.0.1 ankaraescort926.sbs
 127.0.0.1 ankaraescort947.sbs
 127.0.0.1 ankaraescortarabul.com
-127.0.0.1 ankaraescortarar.net
 127.0.0.1 ankaraescortasli.com
 127.0.0.1 ankaraescortbayan.cfd
 127.0.0.1 ankaraescortbayan.com
 127.0.0.1 ankaraescortbayan.mobi
-127.0.0.1 ankaraescortbayanilanlari.com
 127.0.0.1 ankaraescortbayankizlar.com
 127.0.0.1 ankaraescortbayanlari.com
 127.0.0.1 ankaraescortbiziz.com
@@ -6213,7 +6151,6 @@
 127.0.0.1 ankaraescortlar.com
 127.0.0.1 ankaraescortlari.cfd
 127.0.0.1 ankaraescortlariz.com
-127.0.0.1 ankaraescortlila.com
 127.0.0.1 ankaraescortmerkezi.com
 127.0.0.1 ankaraescortreklam.com
 127.0.0.1 ankaraescortsevdalisi.com
@@ -6262,7 +6199,6 @@
 127.0.0.1 ankaraguncesi.blog
 127.0.0.1 ankaragundem.live
 127.0.0.1 ankaragunlugu.blog
-127.0.0.1 ankaraguzelescort.com
 127.0.0.1 ankarahavataksi.xyz
 127.0.0.1 ankarahitescort.com
 127.0.0.1 ankarahostes.online
@@ -6270,16 +6206,13 @@
 127.0.0.1 ankarainsaat.website
 127.0.0.1 ankarainsan.sbs
 127.0.0.1 ankaraisletme.sbs
-127.0.0.1 ankaraispartahali.site
 127.0.0.1 ankaraizmirnakliyat.online
 127.0.0.1 ankarakampanya.sbs
 127.0.0.1 ankarakaportaboya.xyz
 127.0.0.1 ankarakaynak.info
-127.0.0.1 ankarakizilaycicekci.com
 127.0.0.1 ankarakizilayescortbayan.com
 127.0.0.1 ankarakizilaykurs.com
 127.0.0.1 ankarakizlar.com
-127.0.0.1 ankarakizogrenci.com
 127.0.0.1 ankarakonsept.cfd
 127.0.0.1 ankarakonser.live
 127.0.0.1 ankarakonsol.com
@@ -6291,7 +6224,6 @@
 127.0.0.1 ankaralialiototicaret.com
 127.0.0.1 ankaraliarkadas.com
 127.0.0.1 ankaralibeyler.com
-127.0.0.1 ankaralibeylere.com
 127.0.0.1 ankaraliescort.com
 127.0.0.1 ankaraliescortkizlar.com
 127.0.0.1 ankaraliescorttr.com
@@ -6299,10 +6231,8 @@
 127.0.0.1 ankaraliharun.store
 127.0.0.1 ankaraliman.cfd
 127.0.0.1 ankaralimedyum.com
-127.0.0.1 ankaralimescort.com
 127.0.0.1 ankaralisebo.com
 127.0.0.1 ankaraliseder.com
-127.0.0.1 ankaraliseli.com
 127.0.0.1 ankaralite.com
 127.0.0.1 ankaraliveplus.life
 127.0.0.1 ankaraliyasemin.net
@@ -6355,7 +6285,6 @@
 127.0.0.1 ankaraveri.info
 127.0.0.1 ankaravideo.sbs
 127.0.0.1 ankaravipmasozbayan.com
-127.0.0.1 ankaraviptasima.info
 127.0.0.1 ankaravizyoner.sbs
 127.0.0.1 ankaravizyonerlik.cfd
 127.0.0.1 ankarawebtasarimlar.online
@@ -6365,7 +6294,6 @@
 127.0.0.1 ankarayaescortlar.com
 127.0.0.1 ankarayasam.life
 127.0.0.1 ankarayatak2.xyz
-127.0.0.1 ankarayildirim14.uno
 127.0.0.1 ankarayolyardim.biz
 127.0.0.1 ankarayonetim.website
 127.0.0.1 ankaraziraatkizyurdu.com
@@ -6391,6 +6319,7 @@
 127.0.0.1 annas-angels.co.uk
 127.0.0.1 annasfunhouse.com
 127.0.0.1 annasimone.com
+127.0.0.1 annaspansdiary.com
 127.0.0.1 annatheapple.com
 127.0.0.1 annatube.club
 127.0.0.1 annatube.com
@@ -6574,7 +6503,6 @@
 127.0.0.1 anydesi.com
 127.0.0.1 anyfans.ai
 127.0.0.1 anyfever.com
-127.0.0.1 anyfuck.top
 127.0.0.1 anygay.com
 127.0.0.1 anygay.top
 127.0.0.1 anygayporn.com
@@ -6593,7 +6521,6 @@
 127.0.0.1 anyporn.mom
 127.0.0.1 anyporn.org
 127.0.0.1 anyporn.video
-127.0.0.1 anyporn.website
 127.0.0.1 anyporn.xxx
 127.0.0.1 anyporn.yachts
 127.0.0.1 anypornhub.online
@@ -6625,7 +6552,6 @@
 127.0.0.1 anyxxx.lat
 127.0.0.1 anyxxx.me
 127.0.0.1 anyxxx.org
-127.0.0.1 anyxxx.space
 127.0.0.1 anyxxx.tv
 127.0.0.1 anyxxx.video
 127.0.0.1 anyxxxvideos.com
@@ -6635,7 +6561,6 @@
 127.0.0.1 ao-girls.net
 127.0.0.1 ao-huren.to
 127.0.0.1 aoboan.com
-127.0.0.1 aocelatherapeutics.com
 127.0.0.1 aoe4analyzer.app
 127.0.0.1 aoficken.eu
 127.0.0.1 aoflix.com
@@ -6756,7 +6681,6 @@
 127.0.0.1 app5578.com
 127.0.0.1 app95yy.com
 127.0.0.1 app9696.com
-127.0.0.1 appalachianalchemia.com
 127.0.0.1 appampattueggsweet.com
 127.0.0.1 appareloverclocked.com
 127.0.0.1 apparitionsex.xyz
@@ -6798,7 +6722,6 @@
 127.0.0.1 apuesteenlinea.com
 127.0.0.1 apyar.org
 127.0.0.1 apyarywar.com
-127.0.0.1 aqaxxx.site
 127.0.0.1 aqteen.com
 127.0.0.1 aqua-aria.company
 127.0.0.1 aqua-days.ch
@@ -6975,7 +6898,6 @@
 127.0.0.1 arabysexy.com
 127.0.0.1 arabysexy.mobi
 127.0.0.1 arabysexy.org
-127.0.0.1 arackiralamaizmir.biz
 127.0.0.1 aradia.info
 127.0.0.1 araijyuku-psychoanalysis.org
 127.0.0.1 arakliescortadresi.xyz
@@ -7192,6 +7114,7 @@
 127.0.0.1 articulosdecelebracion.com
 127.0.0.1 artifacterotic.xyz
 127.0.0.1 artificialtoys.in
+127.0.0.1 artikelbokep.com
 127.0.0.1 artinstallerschicago.com
 127.0.0.1 artinude.com
 127.0.0.1 artisanalglutenfree.com
@@ -7205,12 +7128,10 @@
 127.0.0.1 artndesign.co.in
 127.0.0.1 artnudegalleries.com
 127.0.0.1 artnudeportraiture.com
-127.0.0.1 artofacial.com
 127.0.0.1 artofanalu.com
 127.0.0.1 artofcelebrationnye.com
 127.0.0.1 artoferotica.info
 127.0.0.1 artoffacial.com
-127.0.0.1 artoffacialintelligence.com
 127.0.0.1 artoffacialsculpting.com
 127.0.0.1 artofloving.ca
 127.0.0.1 artofmassage.it
@@ -7288,7 +7209,6 @@
 127.0.0.1 asaingirlsvids.com
 127.0.0.1 asatube.com
 127.0.0.1 asbeautycollective.com
-127.0.0.1 ascendantanalyticinsights.com
 127.0.0.1 ascertain.garden
 127.0.0.1 ascharlesbourg.com
 127.0.0.1 ascherebeauty.com
@@ -7312,6 +7232,7 @@
 127.0.0.1 asfilm.de
 127.0.0.1 asg.to
 127.0.0.1 asgmax.com
+127.0.0.1 ash03.cn
 127.0.0.1 ashaasweet.com
 127.0.0.1 ashakumara.com
 127.0.0.1 ashana.in
@@ -7369,12 +7290,8 @@
 127.0.0.1 asia4me.com
 127.0.0.1 asiaadultexpo.com
 127.0.0.1 asiaamuse.com
-127.0.0.1 asiaanbabesvideos.store
-127.0.0.1 asiaangaytube.site
-127.0.0.1 asiaangayxxxhd.store
 127.0.0.1 asiabest.help
 127.0.0.1 asiabf.com
-127.0.0.1 asiaboyporn.site
 127.0.0.1 asiaboypornvideo.store
 127.0.0.1 asiaboysxxxx.cam
 127.0.0.1 asiacams.xxx
@@ -7386,8 +7303,6 @@
 127.0.0.1 asiafind.com
 127.0.0.1 asiafrigs.com
 127.0.0.1 asiafuck.click
-127.0.0.1 asiagayporn.site
-127.0.0.1 asiagaytube.sbs
 127.0.0.1 asiagayxxx.store
 127.0.0.1 asiagayxxxmovies.pro
 127.0.0.1 asiagirlporno.online
@@ -7483,7 +7398,6 @@
 127.0.0.1 asianasianporn.click
 127.0.0.1 asianasspics.com
 127.0.0.1 asianastyle.com
-127.0.0.1 asianaviationinstitute.org
 127.0.0.1 asianbabecams.com
 127.0.0.1 asianbabepics.com
 127.0.0.1 asianbabestube.com
@@ -7508,12 +7422,8 @@
 127.0.0.1 asianboypornvideos.click
 127.0.0.1 asianboys.net
 127.0.0.1 asianboysex.click
-127.0.0.1 asianboysex.site
 127.0.0.1 asianboyslive.com
 127.0.0.1 asianboysporn.bond
-127.0.0.1 asianboysporno.bond
-127.0.0.1 asianboyssextube.casa
-127.0.0.1 asianboytube.store
 127.0.0.1 asianboyxxx.casa
 127.0.0.1 asianboyxxx.click
 127.0.0.1 asianboyxxxvideos.click
@@ -7578,6 +7488,7 @@
 127.0.0.1 asianfreecam.com
 127.0.0.1 asianfreep.com
 127.0.0.1 asianfuck.online
+127.0.0.1 asianfuckdates.com
 127.0.0.1 asianfucker.pro
 127.0.0.1 asianfuckers.net
 127.0.0.1 asianfuckgallery.com
@@ -7606,7 +7517,6 @@
 127.0.0.1 asiangayporn.online
 127.0.0.1 asiangaypornmovies.click
 127.0.0.1 asiangaypornvideos.click
-127.0.0.1 asiangaypornvideos.site
 127.0.0.1 asiangaysex.net
 127.0.0.1 asiangaysexclips.click
 127.0.0.1 asiangaysexedge.site
@@ -7621,10 +7531,8 @@
 127.0.0.1 asiangayxxx.cam
 127.0.0.1 asiangayxxx.click
 127.0.0.1 asiangayxxx.one
-127.0.0.1 asiangayxxx.site
 127.0.0.1 asiangayxxxclips.click
 127.0.0.1 asiangayxxxmovies.click
-127.0.0.1 asiangayxxxtube.site
 127.0.0.1 asiangayxxxvideos.click
 127.0.0.1 asiangayztv.com
 127.0.0.1 asiangfvideos.com
@@ -7924,7 +7832,6 @@
 127.0.0.1 asiansexyshemales.com
 127.0.0.1 asiansexyteen.com
 127.0.0.1 asiansforyou.net
-127.0.0.1 asiansgirlsporn.com
 127.0.0.1 asiansgonewild.hair
 127.0.0.1 asiansgonewild.tv
 127.0.0.1 asianshavers.com
@@ -8099,6 +8006,7 @@
 127.0.0.1 asiayou.net
 127.0.0.1 asiclips.com
 127.0.0.1 asifaa.com
+127.0.0.1 asilporno.cc
 127.0.0.1 asilporno.com
 127.0.0.1 asinapornglad.com
 127.0.0.1 asinglemanskitchen.com
@@ -8246,6 +8154,7 @@
 127.0.0.1 asspoint.com
 127.0.0.1 assporn.cc
 127.0.0.1 asspornhub.com
+127.0.0.1 assporntube.info
 127.0.0.1 assrt.net
 127.0.0.1 assteenmouth.com
 127.0.0.1 asstomouth.guru
@@ -8296,7 +8205,6 @@
 127.0.0.1 atakumescortgo.xyz
 127.0.0.1 ataleofcelebrations.com
 127.0.0.1 atanas-shterev.com
-127.0.0.1 atasehir-istanbul.vip
 127.0.0.1 atasehirescortadresi.xyz
 127.0.0.1 atasehirescortb.com
 127.0.0.1 atasehirescortbe.com
@@ -8544,7 +8452,6 @@
 127.0.0.1 aussiespeedoguy.org
 127.0.0.1 aussietopescorts.com
 127.0.0.1 aussiflirtz.com
-127.0.0.1 austinfascialady.com
 127.0.0.1 austintownvideo.com
 127.0.0.1 austinwilde.com
 127.0.0.1 australasianstamps.com
@@ -8662,6 +8569,7 @@
 127.0.0.1 avafuck.com
 127.0.0.1 availableangels.com.au
 127.0.0.1 avalways.com
+127.0.0.1 avamp.xyz
 127.0.0.1 avanal.com
 127.0.0.1 avantajados.com
 127.0.0.1 avantgay.xyz
@@ -8785,7 +8693,6 @@
 127.0.0.1 avjapanhdx.com
 127.0.0.1 avjavxxx.com
 127.0.0.1 avjb.com
-127.0.0.1 avjbi.cloud
 127.0.0.1 avjiali.com
 127.0.0.1 avjiali.website
 127.0.0.1 avjok.com
@@ -8801,13 +8708,13 @@
 127.0.0.1 avlangx5.com
 127.0.0.1 avldh.com
 127.0.0.1 avleenkaur.in
-127.0.0.1 avlog4.shop
 127.0.0.1 avlove28.com
 127.0.0.1 avlxx.com
 127.0.0.1 avmates.com
 127.0.0.1 avmaturevideos.click
 127.0.0.1 avmaxplay.com
 127.0.0.1 avmeme.com
+127.0.0.1 avminny.com
 127.0.0.1 avminox.com
 127.0.0.1 avmisi.com
 127.0.0.1 avmisohd.cc
@@ -8836,7 +8743,6 @@
 127.0.0.1 avple.app
 127.0.0.1 avple.living
 127.0.0.1 avple.tv
-127.0.0.1 avplei.cloud
 127.0.0.1 avpockiehd.com
 127.0.0.1 avporn.co
 127.0.0.1 avporn.com.es
@@ -8919,7 +8825,6 @@
 127.0.0.1 aw.live
 127.0.0.1 awa-monte.jp
 127.0.0.1 awakentotheloveyouare.com
-127.0.0.1 awakethegoddesswithin.com
 127.0.0.1 awanal.com
 127.0.0.1 awboobs.com
 127.0.0.1 awcamgirls.com
@@ -9061,7 +8966,6 @@
 127.0.0.1 b-v-i.com
 127.0.0.1 b06yyx.cn
 127.0.0.1 b10f.jp
-127.0.0.1 b1618.com
 127.0.0.1 b1gtits.com
 127.0.0.1 b277.com
 127.0.0.1 b2bkl.com
@@ -9187,7 +9091,6 @@
 127.0.0.1 babescort.com
 127.0.0.1 babesdatabase.com
 127.0.0.1 babesdates.com
-127.0.0.1 babesdg.com
 127.0.0.1 babesdiscounts.com
 127.0.0.1 babesenjoy.com
 127.0.0.1 babesescortamsterdam.com
@@ -9195,7 +9098,6 @@
 127.0.0.1 babesexy.com
 127.0.0.1 babesfarm.com
 127.0.0.1 babesfirst.com
-127.0.0.1 babesforboobs.com
 127.0.0.1 babesfun.click
 127.0.0.1 babesglam.net
 127.0.0.1 babesgowild.net
@@ -9786,7 +9688,6 @@
 127.0.0.1 bangyoulater.net
 127.0.0.1 banhbeo.net
 127.0.0.1 banira.org
-127.0.0.1 bankstatementanalyzer.info
 127.0.0.1 banned.porn
 127.0.0.1 bannedcelebs.com
 127.0.0.1 bannedgfs.com
@@ -9840,7 +9741,6 @@
 127.0.0.1 baregaybears.com
 127.0.0.1 barekinibythenakedarchitects.com
 127.0.0.1 barelist.com
-127.0.0.1 barely19.com
 127.0.0.1 barely8teens.com
 127.0.0.1 barelyevil.com
 127.0.0.1 barelylegal.com
@@ -9864,6 +9764,7 @@
 127.0.0.1 baroness.com
 127.0.0.1 baronporn.com
 127.0.0.1 barracksboys.com
+127.0.0.1 barracudamvc.org
 127.0.0.1 barravipsrio.com
 127.0.0.1 barrionortesexshop.com
 127.0.0.1 barrionortesexshopdelivery.com
@@ -9913,7 +9814,6 @@
 127.0.0.1 battalgaziescortgo.xyz
 127.0.0.1 batterybliss.com
 127.0.0.1 battleanalyze.xyz
-127.0.0.1 battlebikini.com
 127.0.0.1 battlebitches.com
 127.0.0.1 battlecam.com
 127.0.0.1 battlegroundbabes.com
@@ -10169,6 +10069,7 @@
 127.0.0.1 bbwsexdates.net
 127.0.0.1 bbwsexgals.com
 127.0.0.1 bbwsexmov.com
+127.0.0.1 bbwsexporn.com
 127.0.0.1 bbwsextube.org
 127.0.0.1 bbwsextuber.com
 127.0.0.1 bbwsexvideos.com
@@ -10190,7 +10091,6 @@
 127.0.0.1 bbwtubesex.com
 127.0.0.1 bbwtubesexy.com
 127.0.0.1 bbwtwat.com
-127.0.0.1 bbwvideos.net
 127.0.0.1 bbwvidz.net
 127.0.0.1 bbwwebcamnude.com
 127.0.0.1 bbwwebcams.co.uk
@@ -10530,7 +10430,6 @@
 127.0.0.1 bdsmtrainingacademy.com
 127.0.0.1 bdsmtube-xxx.com
 127.0.0.1 bdsmtube.com
-127.0.0.1 bdsmtube.pro
 127.0.0.1 bdsmtubebondage.com
 127.0.0.1 bdsmtubebox.com
 127.0.0.1 bdsmtubeclub.com
@@ -10694,7 +10593,6 @@
 127.0.0.1 beautyandroid.xyz
 127.0.0.1 beautyandsupplement.com
 127.0.0.1 beautyandthebeastmilwaukee.com
-127.0.0.1 beautyandthebubbly.com
 127.0.0.1 beautyandthefeeling.com
 127.0.0.1 beautyandthesenior.com
 127.0.0.1 beautyandyouhkia.com
@@ -10715,7 +10613,6 @@
 127.0.0.1 beautybay.com
 127.0.0.1 beautybbwtube.com
 127.0.0.1 beautybead.com
-127.0.0.1 beautybffboutique.com
 127.0.0.1 beautybigtits.com
 127.0.0.1 beautyblackedge.com
 127.0.0.1 beautyblindfoundation.org
@@ -10726,7 +10623,6 @@
 127.0.0.1 beautyboutiquebymystique.com
 127.0.0.1 beautyboxstudios.com
 127.0.0.1 beautybrainblisss.com
-127.0.0.1 beautybrainbusinesses.com
 127.0.0.1 beautybrandcoach.com
 127.0.0.1 beautybrandspr.com
 127.0.0.1 beautybrandsystem.com
@@ -10744,19 +10640,16 @@
 127.0.0.1 beautybysusy.com
 127.0.0.1 beautybytkeyah.com
 127.0.0.1 beautyca4you.de
-127.0.0.1 beautycallscumbria.com
 127.0.0.1 beautycareacademy.xyz
 127.0.0.1 beautycarton.com
 127.0.0.1 beautycentral.online
 127.0.0.1 beautycertlabs.com
-127.0.0.1 beautycheatcodes.com
 127.0.0.1 beautychinaporngirls.click
 127.0.0.1 beautycjp.com
 127.0.0.1 beautyclinicbridge.com
 127.0.0.1 beautycomparison.com
 127.0.0.1 beautyconnectconcierge.com
 127.0.0.1 beautycottagecosmetics.com
-127.0.0.1 beautycraftglobal.com
 127.0.0.1 beautycreationslandscapingfl.com
 127.0.0.1 beautycultre.com
 127.0.0.1 beautycuratorkorea.com
@@ -10822,6 +10715,7 @@
 127.0.0.1 beautykoreansex.click
 127.0.0.1 beautykoreanxxx.click
 127.0.0.1 beautykoreashop.com
+127.0.0.1 beautykorting.com
 127.0.0.1 beautylabreview.com
 127.0.0.1 beautylabuae.com
 127.0.0.1 beautylandacademy.com
@@ -10907,7 +10801,6 @@
 127.0.0.1 beautysreem.com
 127.0.0.1 beautystation.pro
 127.0.0.1 beautystoreexplore.com
-127.0.0.1 beautysystemsbyclassys.com
 127.0.0.1 beautyteachers.xyz
 127.0.0.1 beautyterminal.xyz
 127.0.0.1 beautythingsbylizette.com
@@ -11065,7 +10958,6 @@
 127.0.0.1 beegporn.buzz
 127.0.0.1 beegporn.casa
 127.0.0.1 beegporn.live
-127.0.0.1 beegporn.mom
 127.0.0.1 beegporn.name
 127.0.0.1 beegporn.net
 127.0.0.1 beegporn.sex
@@ -11155,7 +11047,6 @@
 127.0.0.1 beirutescorthome.com
 127.0.0.1 beirutescortsgirl.com
 127.0.0.1 beisbolamateur.com
-127.0.0.1 beiwodm.com
 127.0.0.1 bejeweledgirls.org
 127.0.0.1 bekanntschaften.de
 127.0.0.1 bekepindo.com
@@ -11185,7 +11076,6 @@
 127.0.0.1 bellecams.com
 127.0.0.1 bellechaud.com
 127.0.0.1 belledefrance-beautypageant.fr
-127.0.0.1 belledomme.com
 127.0.0.1 bellee-spa.com
 127.0.0.1 belleeternellebeauty.com
 127.0.0.1 bellenuitbeauty.com
@@ -11365,7 +11255,6 @@
 127.0.0.1 bestandfree.com
 127.0.0.1 bestasiaboytube.store
 127.0.0.1 bestasianbistroca.com
-127.0.0.1 bestasianboystube.site
 127.0.0.1 bestasianp.com
 127.0.0.1 bestasianpics.com
 127.0.0.1 bestasianporn.xyz
@@ -11526,6 +11415,7 @@
 127.0.0.1 bestialitysextaboo.com
 127.0.0.1 bestialitysextaboo.net
 127.0.0.1 bestialityticket.com
+127.0.0.1 bestialitytube.pro
 127.0.0.1 bestialityvideo.us
 127.0.0.1 bestialityworld.org
 127.0.0.1 bestialityxxxporn.com
@@ -11784,7 +11674,6 @@
 127.0.0.1 bestvibratorsandsextoys.com
 127.0.0.1 bestvideosex.xyz
 127.0.0.1 bestvideosxxx.com
-127.0.0.1 bestvietgaytube.store
 127.0.0.1 bestvintagep.com
 127.0.0.1 bestvintageporn.com
 127.0.0.1 bestvirginiamedia.com
@@ -12067,7 +11956,6 @@
 127.0.0.1 big7.com
 127.0.0.1 big7.de
 127.0.0.1 big7insider.com
-127.0.0.1 bigailan.com
 127.0.0.1 bigaiporn.com
 127.0.0.1 biganaltube.com
 127.0.0.1 bigaporno.com
@@ -12214,6 +12102,7 @@
 127.0.0.1 bigdogdick.com
 127.0.0.1 bigdshotbabes.com
 127.0.0.1 bigebonytube.com
+127.0.0.1 bigfatcocks.com
 127.0.0.1 bigfatcreampie.com
 127.0.0.1 bigfatporn.net
 127.0.0.1 bigfuck.tv
@@ -12232,7 +12121,6 @@
 127.0.0.1 biggesttitspics.com
 127.0.0.1 biggirls.com
 127.0.0.1 biggirlseat.com
-127.0.0.1 biggirlshh.com
 127.0.0.1 biggulpgirls.com
 127.0.0.1 bighdporntube.com
 127.0.0.1 bigindexvideos.com
@@ -12278,7 +12166,6 @@
 127.0.0.1 bigporn.cc
 127.0.0.1 bigporn.com
 127.0.0.1 bigporn.fun
-127.0.0.1 bigporn.mom
 127.0.0.1 bigporn.org
 127.0.0.1 bigporn.top
 127.0.0.1 bigpornai.com
@@ -12414,6 +12301,7 @@
 127.0.0.1 bigtitswishes.com
 127.0.0.1 bigtitsxl.com
 127.0.0.1 bigtitsxxl.com
+127.0.0.1 bigtitsxxxpics.com
 127.0.0.1 bigtitsxxxsex.com
 127.0.0.1 bigtitszone.com
 127.0.0.1 bigtitt.com
@@ -12488,7 +12376,6 @@
 127.0.0.1 bikinistudiofashion.com
 127.0.0.1 bikinisyamor.com
 127.0.0.1 bikinitryon.net
-127.0.0.1 bikiniwaxfortlauderdale.com
 127.0.0.1 bikiniworldnews.com
 127.0.0.1 biknigirls.com
 127.0.0.1 bil.su
@@ -12607,12 +12494,10 @@
 127.0.0.1 bitchat.social
 127.0.0.1 bitchaz.com
 127.0.0.1 bitchbook.pro
-127.0.0.1 bitchdieselrose.com
 127.0.0.1 bitches-feet.com
 127.0.0.1 bitchesgirls.com
 127.0.0.1 bitchesgirls.tv
 127.0.0.1 bitchesgonewild.com
-127.0.0.1 bitchesjustfishit.com
 127.0.0.1 bitchflesh.com
 127.0.0.1 bitchhd.com
 127.0.0.1 bitchingwichin.com
@@ -12648,13 +12533,10 @@
 127.0.0.1 bitporno.de
 127.0.0.1 bitterporn.com
 127.0.0.1 bittersweetgallatin.com
-127.0.0.1 bittersweetgreens.com
 127.0.0.1 biu43.xyz
-127.0.0.1 biudata.icu
 127.0.0.1 biuxxx.com
 127.0.0.1 bivids.com
 127.0.0.1 biworld.net
-127.0.0.1 bixbabe.com
 127.0.0.1 bixxbi.com
 127.0.0.1 biyingyazhouguanwang.com
 127.0.0.1 bizakuri.com
@@ -12699,7 +12581,6 @@
 127.0.0.1 bjjanalyzer.com
 127.0.0.1 bjqlruk.cn
 127.0.0.1 bjraw.com
-127.0.0.1 bjsextremesex.com
 127.0.0.1 bkindfucku.com
 127.0.0.1 bkkescortservice.com
 127.0.0.1 bkporn.com
@@ -13100,6 +12981,7 @@
 127.0.0.1 bluedominion.com
 127.0.0.1 bluedoor.com
 127.0.0.1 bluefrogchicago.com
+127.0.0.1 bluejewerotica.site
 127.0.0.1 bluelinesweetss.com
 127.0.0.1 bluemarialingerie.com
 127.0.0.1 bluemoonroleplaying.com
@@ -13280,7 +13162,6 @@
 127.0.0.1 bokepbag.com
 127.0.0.1 bokepbarat.cc
 127.0.0.1 bokepbarat.me
-127.0.0.1 bokepbarat.mobi
 127.0.0.1 bokepbarat.pro
 127.0.0.1 bokepbea.com
 127.0.0.1 bokepbocil.ink
@@ -13751,7 +13632,6 @@
 127.0.0.1 bondagepictures.net
 127.0.0.1 bondagepix.com
 127.0.0.1 bondagepornjpg.com
-127.0.0.1 bondagepornok.com
 127.0.0.1 bondagepractice.com
 127.0.0.1 bondagepredicaments.com
 127.0.0.1 bondageproject.com
@@ -13990,6 +13870,7 @@
 127.0.0.1 boobbucks.net
 127.0.0.1 boobcam.cam
 127.0.0.1 boobcam.club
+127.0.0.1 boobcamp2000.com
 127.0.0.1 boobcams.com
 127.0.0.1 boobcenter.com
 127.0.0.1 boobcritic.com
@@ -14004,9 +13885,11 @@
 127.0.0.1 boobieblog.com
 127.0.0.1 boobiecheck.com
 127.0.0.1 boobieparadise.com
+127.0.0.1 boobiesandcream.com
 127.0.0.1 boobil.com
 127.0.0.1 boobin.com
 127.0.0.1 booble.com
+127.0.0.1 booblez.com
 127.0.0.1 boobliks.pro
 127.0.0.1 boobmail.com
 127.0.0.1 boobondelli.com
@@ -14273,7 +14156,6 @@
 127.0.0.1 box2you.se
 127.0.0.1 boxapo.com
 127.0.0.1 boxav.net
-127.0.0.1 boxbabestrucking.com
 127.0.0.1 boxbangs.com
 127.0.0.1 boxbonks.com
 127.0.0.1 boxcoquine.fr
@@ -14291,7 +14173,6 @@
 127.0.0.1 boy18tube.com
 127.0.0.1 boyandtoy.com
 127.0.0.1 boyasaintube.store
-127.0.0.1 boyasianporn.site
 127.0.0.1 boyasienporn.site
 127.0.0.1 boybb.net
 127.0.0.1 boybriefs.com
@@ -14303,7 +14184,6 @@
 127.0.0.1 boycamsnsfw.com
 127.0.0.1 boychainatube.store
 127.0.0.1 boychinaporn.quest
-127.0.0.1 boychineesporn.pics
 127.0.0.1 boychinesexxx.website
 127.0.0.1 boychinesseporn.quest
 127.0.0.1 boycinaporn.website
@@ -14414,7 +14294,6 @@
 127.0.0.1 boyporn.gay
 127.0.0.1 boyporn.top
 127.0.0.1 boypornclips.com
-127.0.0.1 boypornkorean.quest
 127.0.0.1 boypornsex.com
 127.0.0.1 boyporntaiwan.pro
 127.0.0.1 boyporntube.com
@@ -14439,7 +14318,6 @@
 127.0.0.1 boyself.com
 127.0.0.1 boysex.click
 127.0.0.1 boysex.pro
-127.0.0.1 boysexasian.quest
 127.0.0.1 boysexblog.com
 127.0.0.1 boysexblog.work
 127.0.0.1 boysexchuna.pro
@@ -14469,12 +14347,12 @@
 127.0.0.1 boysviettube.website
 127.0.0.1 boyswebcam.com
 127.0.0.1 boysxclusive.com
+127.0.0.1 boytaur.net
 127.0.0.1 boyteen.com
 127.0.0.1 boytoydolls.com
 127.0.0.1 boytoyflirt.com
 127.0.0.1 boytube.tv
 127.0.0.1 boytubegay.com
-127.0.0.1 boytubeviet.pro
 127.0.0.1 boyvideotube.com
 127.0.0.1 boyvietsex.pics
 127.0.0.1 boywankblog.com
@@ -14972,7 +14850,6 @@
 127.0.0.1 bucetinhas.net
 127.0.0.1 bucho-kacho.jp
 127.0.0.1 buckangel.com
-127.0.0.1 buckeyeanalytical.org
 127.0.0.1 bucksportal.com
 127.0.0.1 bucolyse.com.br
 127.0.0.1 budapest-escort.eu
@@ -15251,7 +15128,6 @@
 127.0.0.1 bustymilfporn.com
 127.0.0.1 bustymilfs.xyz
 127.0.0.1 bustymilftube.com
-127.0.0.1 bustymilkmaid.com
 127.0.0.1 bustymistress.co.uk
 127.0.0.1 bustymomsvideo.com
 127.0.0.1 bustymummy.com
@@ -15303,7 +15179,6 @@
 127.0.0.1 buttdare.com
 127.0.0.1 butte-valley.com
 127.0.0.1 butteblocks.com
-127.0.0.1 buttecan.org
 127.0.0.1 buttefly-test.xyz
 127.0.0.1 buttefx.com
 127.0.0.1 butterandbatterbakes.com
@@ -15313,6 +15188,7 @@
 127.0.0.1 butterandmoth.online
 127.0.0.1 butterandthymerecipes.com
 127.0.0.1 butterbean.farm
+127.0.0.1 butterboats.com
 127.0.0.1 butterbounce.com
 127.0.0.1 butterbrosmoving.com
 127.0.0.1 butterchik.com
@@ -15370,7 +15246,6 @@
 127.0.0.1 butterflywithoutborders.com
 127.0.0.1 butterflywonderlands.com
 127.0.0.1 butterfri.com
-127.0.0.1 butterhairsalon.com
 127.0.0.1 butterhousejo.com
 127.0.0.1 butterloveit.xyz
 127.0.0.1 buttermebadbeauty.com
@@ -15420,7 +15295,6 @@
 127.0.0.1 button-jar.com
 127.0.0.1 button-wood.com
 127.0.0.1 buttonadmin.xyz
-127.0.0.1 buttonandbadge.com
 127.0.0.1 buttonapex.xyz
 127.0.0.1 buttonapparel.com
 127.0.0.1 buttonarchives.xyz
@@ -15515,7 +15389,6 @@
 127.0.0.1 buzzav.com
 127.0.0.1 buzzchinaxxxmovies.shop
 127.0.0.1 buzzerotic.xyz
-127.0.0.1 buzzfamily.sbs
 127.0.0.1 buzzgayhall.click
 127.0.0.1 buzzgayporn.cc
 127.0.0.1 buzzgayporn.click
@@ -15539,7 +15412,6 @@
 127.0.0.1 bwo4it.com
 127.0.0.1 bwork.net
 127.0.0.1 bworldporn.com
-127.0.0.1 bwshipin.com
 127.0.0.1 bwskinandbeauty.com
 127.0.0.1 bwsweets.com
 127.0.0.1 bwzy.tv
@@ -15631,7 +15503,6 @@
 127.0.0.1 cabaseku.jp
 127.0.0.1 cabinet-mts.ru
 127.0.0.1 cableav.tv
-127.0.0.1 cableavporn.com
 127.0.0.1 cabporn.com
 127.0.0.1 cabrini-green.com
 127.0.0.1 cacaporno.com
@@ -15896,7 +15767,6 @@
 127.0.0.1 cam-after-dark.com
 127.0.0.1 cam-cepan.com
 127.0.0.1 cam-chat.org
-127.0.0.1 cam-chats.info
 127.0.0.1 cam-click.com
 127.0.0.1 cam-content.com
 127.0.0.1 cam-crin.org
@@ -15993,7 +15863,6 @@
 127.0.0.1 camanomobilemassage.com
 127.0.0.1 camaracroata.com
 127.0.0.1 camaradecomerciosanantonio.com
-127.0.0.1 camaradopacifico.org
 127.0.0.1 camarads.com
 127.0.0.1 camaraextra.com
 127.0.0.1 camaraleonciopradina.com
@@ -16061,7 +15930,6 @@
 127.0.0.1 camberleyintl.com
 127.0.0.1 camberpine.com
 127.0.0.1 camberproductions.com
-127.0.0.1 camberskill.com
 127.0.0.1 camberstep.com
 127.0.0.1 camberwelllocksmith.tech
 127.0.0.1 camberwork.com
@@ -16105,7 +15973,6 @@
 127.0.0.1 cambrialending.xyz
 127.0.0.1 cambrian-school-college.org
 127.0.0.1 cambriancompute.com
-127.0.0.1 cambriantimes.com
 127.0.0.1 cambriareport.xyz
 127.0.0.1 cambriatoystation.com
 127.0.0.1 cambriclabs.com
@@ -16177,7 +16044,6 @@
 127.0.0.1 camchathome.com
 127.0.0.1 camchatlivesex.com
 127.0.0.1 camchatsexy.com
-127.0.0.1 camchatt.de
 127.0.0.1 camcherry.com
 127.0.0.1 camchickhub.com
 127.0.0.1 camchickscaps.com
@@ -16228,7 +16094,6 @@
 127.0.0.1 camdolls.com
 127.0.0.1 camdomsanchez.com
 127.0.0.1 camdoninsights.com
-127.0.0.1 camdorado.info
 127.0.0.1 camdownload.net
 127.0.0.1 camdriversupport.com
 127.0.0.1 camdroch.com
@@ -16389,6 +16254,7 @@
 127.0.0.1 cameratransit.xyz
 127.0.0.1 cameratype.xyz
 127.0.0.1 cameravoyeurx.com
+127.0.0.1 camerawifigiare.com
 127.0.0.1 cameraxpose.com
 127.0.0.1 camerayphotography.com
 127.0.0.1 camerbookings.com
@@ -16627,7 +16493,6 @@
 127.0.0.1 camillawejhe.com
 127.0.0.1 camillebernard.org
 127.0.0.1 camillebowlingugc.com
-127.0.0.1 camillecaters.com
 127.0.0.1 camillecds.com
 127.0.0.1 camillecozypages.com
 127.0.0.1 camilledore.com
@@ -16821,7 +16686,6 @@
 127.0.0.1 campaignmafia.xyz
 127.0.0.1 campaignmanagersurvey.com
 127.0.0.1 campaignmeadow.info
-127.0.0.1 campaignmngr.com
 127.0.0.1 campaignreadout.com
 127.0.0.1 campaignrollup.xyz
 127.0.0.1 campaignschool.xyz
@@ -16845,7 +16709,6 @@
 127.0.0.1 campariusc.com
 127.0.0.1 camparty.live
 127.0.0.1 campasalesianoscarabanchel.com
-127.0.0.1 campasure.info
 127.0.0.1 campataramd.com
 127.0.0.1 campautism.org
 127.0.0.1 campautomation.xyz
@@ -16948,7 +16811,6 @@
 127.0.0.1 camphands.com
 127.0.0.1 camphavengear.com
 127.0.0.1 camphughespty.com
-127.0.0.1 camphutch.org
 127.0.0.1 campicua.com
 127.0.0.1 campifyoutdoors.com
 127.0.0.1 campihuevos.com
@@ -16993,10 +16855,8 @@
 127.0.0.1 campitobooks.com
 127.0.0.1 campiyataka.info
 127.0.0.1 campjim.com
-127.0.0.1 campjob.org
 127.0.0.1 campjoyfulheart.com
 127.0.0.1 campkammer.com
-127.0.0.1 campkittles.com
 127.0.0.1 camplaisir.fr
 127.0.0.1 camplay.live
 127.0.0.1 campleader.xyz
@@ -17014,7 +16874,6 @@
 127.0.0.1 campnewlife.org
 127.0.0.1 campnomadr.com
 127.0.0.1 campnumber.xyz
-127.0.0.1 campo-milagro.com
 127.0.0.1 campobellotradingcompany.com
 127.0.0.1 campobetaus.com
 127.0.0.1 campoecidade.com
@@ -17034,7 +16893,6 @@
 127.0.0.1 camporno.lat
 127.0.0.1 camporny.com
 127.0.0.1 campos-excavating.com
-127.0.0.1 camposdecima.org
 127.0.0.1 camposdojordao-br.com
 127.0.0.1 camposdojordaoalpinehotels.com
 127.0.0.1 camposdojordaotophotels.com
@@ -17059,7 +16917,6 @@
 127.0.0.1 camps-sequestres.org
 127.0.0.1 campsberehyniaphotogallery.com
 127.0.0.1 campsconstructie.com
-127.0.0.1 campselevated.com
 127.0.0.1 campsforkidsfoundation.com
 127.0.0.1 campshropshire.com
 127.0.0.1 campsignupmanager.com
@@ -17227,7 +17084,6 @@
 127.0.0.1 cams.de
 127.0.0.1 cams.imagetwist.com
 127.0.0.1 cams.lu
-127.0.0.1 cams.makeup
 127.0.0.1 cams.network
 127.0.0.1 cams.org
 127.0.0.1 cams.party
@@ -17603,6 +17459,7 @@
 127.0.0.1 camwhoresbay.webcam
 127.0.0.1 camwhoresbay.wtf
 127.0.0.1 camwhorescasting.porn
+127.0.0.1 camwhorescasting.tv
 127.0.0.1 camwhorescloud.com
 127.0.0.1 camwhorescloud.net
 127.0.0.1 camwhorescloud.org
@@ -17822,7 +17679,6 @@
 127.0.0.1 cangaku.jp
 127.0.0.1 cangal-web.com
 127.0.0.1 canhs.net
-127.0.0.1 canhuashei.cloud
 127.0.0.1 cankayaescortgo.xyz
 127.0.0.1 cankayaescortkim.xyz
 127.0.0.1 cankayakadin.com
@@ -17832,7 +17688,6 @@
 127.0.0.1 canli-seks.com
 127.0.0.1 canli-sex.live
 127.0.0.1 canliporno.net
-127.0.0.1 canlisex.live
 127.0.0.1 canlisex.net
 127.0.0.1 canlisex42.site
 127.0.0.1 canlisex48.site
@@ -17853,7 +17708,6 @@
 127.0.0.1 canvasexploit.xyz
 127.0.0.1 canx2.jp
 127.0.0.1 canyontexasexteriors.com
-127.0.0.1 canyontube.com
 127.0.0.1 caoav11.lol
 127.0.0.1 caoliu.sex
 127.0.0.1 caoliuguanwang.com
@@ -17915,6 +17769,7 @@
 127.0.0.1 caribbeancom.com
 127.0.0.1 caribbeancompr.com
 127.0.0.1 caritas-donbosco.de
+127.0.0.1 carlaxxx.fun
 127.0.0.1 carlhubaystraight.xxx
 127.0.0.1 carlmillerdaniels.blogspot.com
 127.0.0.1 carlosanalysis.com
@@ -17926,6 +17781,7 @@
 127.0.0.1 carmelitaearlsforchicago.com
 127.0.0.1 carmelporno.com
 127.0.0.1 carmencleaningservicechicago.com
+127.0.0.1 carmenhayes4u.com
 127.0.0.1 carmenrivera.com
 127.0.0.1 carmenssecrets.com
 127.0.0.1 carmenvalentina.com
@@ -18019,6 +17875,7 @@
 127.0.0.1 casalara-granalacant.com
 127.0.0.1 casarosso.nl
 127.0.0.1 cascosporn.com
+127.0.0.1 caserne-gay.com
 127.0.0.1 caseycalvert.com
 127.0.0.1 caseyloves.com
 127.0.0.1 caseyporn.com
@@ -18232,6 +18089,7 @@
 127.0.0.1 cdnclouder.com
 127.0.0.1 cdndating.net
 127.0.0.1 cdngay.top
+127.0.0.1 cdnimg261015.com
 127.0.0.1 cdniz.com
 127.0.0.1 cdnjav.com
 127.0.0.1 cdnjhd.com
@@ -18314,7 +18172,6 @@
 127.0.0.1 celebjihad.live
 127.0.0.1 celebjihad.ltd
 127.0.0.1 celebjihad.me
-127.0.0.1 celebjihad.work
 127.0.0.1 celebjolt.com
 127.0.0.1 celebkizy.info
 127.0.0.1 celebkryxo.org
@@ -18516,7 +18373,6 @@
 127.0.0.1 celesexe.site
 127.0.0.1 celesteenterprisesllc.com
 127.0.0.1 celesteozonat.blogspot.com
-127.0.0.1 celestesworld.com
 127.0.0.1 celibatairesdisponibles.com
 127.0.0.1 celibatairesduweb.com
 127.0.0.1 celibest.com
@@ -18533,7 +18389,6 @@
 127.0.0.1 centcams.com
 127.0.0.1 center4porn.com
 127.0.0.1 centerfold.com
-127.0.0.1 centerfoldent.com
 127.0.0.1 centerfoldgalleries.com
 127.0.0.1 centerfoldlove.net
 127.0.0.1 centerfoldssf.com
@@ -18609,10 +18464,8 @@
 127.0.0.1 cfreeporn.com
 127.0.0.1 cfsyngasanalytics.com
 127.0.0.1 cfwives.com
-127.0.0.1 cg-51i.cloud
 127.0.0.1 cg-hentai.com
 127.0.0.1 cg442.com
-127.0.0.1 cg51i.cloud
 127.0.0.1 cgal.online
 127.0.0.1 cgcosplay.org
 127.0.0.1 cgdating.com
@@ -18685,12 +18538,10 @@
 127.0.0.1 chanko-ogaki.com
 127.0.0.1 chanko-okayamashi.com
 127.0.0.1 chanko-suzuka.com
-127.0.0.1 channel-77.com
 127.0.0.1 channel-jk.com
 127.0.0.1 channel4086.com
 127.0.0.1 channelerotica.com
 127.0.0.1 channelporn.net
-127.0.0.1 chanotube.com
 127.0.0.1 chantasbitches.com
 127.0.0.1 chaopescao.cl
 127.0.0.1 chaos-giga.com
@@ -18704,7 +18555,6 @@
 127.0.0.1 chapelgp.jp
 127.0.0.1 chapp.fun
 127.0.0.1 chapternextcelebtrations.com
-127.0.0.1 chapteronebeauty.com
 127.0.0.1 chapturist.com
 127.0.0.1 chara-stat.us
 127.0.0.1 character.ai
@@ -18784,7 +18634,6 @@
 127.0.0.1 chat2gether.com
 127.0.0.1 chatabte.com
 127.0.0.1 chatandcum.com
-127.0.0.1 chataraby.co
 127.0.0.1 chatasy.com
 127.0.0.1 chataufriss.com
 127.0.0.1 chatavenue.com
@@ -19168,8 +19017,6 @@
 127.0.0.1 chicagoccapdaycare.com
 127.0.0.1 chicagocenter.org
 127.0.0.1 chicagocharger.xyz
-127.0.0.1 chicagochristmascon.com
-127.0.0.1 chicagocitybeat.com
 127.0.0.1 chicagoclimatesolutions.com
 127.0.0.1 chicagocoachbusrental.com
 127.0.0.1 chicagoconnect.online
@@ -19208,14 +19055,12 @@
 127.0.0.1 chicagolandtrailblazers.com
 127.0.0.1 chicagolandtrailblazers.org
 127.0.0.1 chicagolightsac.com
-127.0.0.1 chicagolightssoccer.com
 127.0.0.1 chicagolincoln.com
 127.0.0.1 chicagoloadedfries.com
 127.0.0.1 chicagomac.com
 127.0.0.1 chicagomargaritafest.com
 127.0.0.1 chicagomarqueeletters.com
 127.0.0.1 chicagomartyr.com
-127.0.0.1 chicagometal-llc.com
 127.0.0.1 chicagomezzanines.com
 127.0.0.1 chicagonolimitsfishing.com
 127.0.0.1 chicagonomatterwhat.com
@@ -19358,7 +19203,6 @@
 127.0.0.1 chinababe.net
 127.0.0.1 chinaboycockhub.pro
 127.0.0.1 chinaboysextube.store
-127.0.0.1 chinaboystube.surf
 127.0.0.1 chinaescorts.org
 127.0.0.1 chinafuck.art
 127.0.0.1 chinafuckxxx.click
@@ -19373,7 +19217,6 @@
 127.0.0.1 chinagaysexmovies.click
 127.0.0.1 chinagaysexroom.online
 127.0.0.1 chinagaysexvideos.click
-127.0.0.1 chinagaytubevideo.garden
 127.0.0.1 chinagayxxx.biz
 127.0.0.1 chinagayxxxclips.click
 127.0.0.1 chinagayxxxhub.store
@@ -19502,7 +19345,6 @@
 127.0.0.1 chineseporn.tube
 127.0.0.1 chineseporn.us
 127.0.0.1 chineseporn18.live
-127.0.0.1 chineseporn8k.com
 127.0.0.1 chinesepornclip18.click
 127.0.0.1 chinesepornclips18.click
 127.0.0.1 chineseporner.click
@@ -19552,7 +19394,6 @@
 127.0.0.1 chinesexxxtube.com
 127.0.0.1 chinesexxxvideos.click
 127.0.0.1 chinesexxxvideos.shop
-127.0.0.1 chinessegaytube.space
 127.0.0.1 chingvgayt.work
 127.0.0.1 chink4u.com
 127.0.0.1 chinkerbella.vip
@@ -19763,7 +19604,6 @@
 127.0.0.1 cin-m.jp
 127.0.0.1 cin.monster
 127.0.0.1 cin.wtf
-127.0.0.1 cinaboystube.biz
 127.0.0.1 cinakedy.com
 127.0.0.1 cinarotoservisistanbul.online
 127.0.0.1 cinasex.com
@@ -19959,7 +19799,6 @@
 127.0.0.1 clickhdporn.shop
 127.0.0.1 clicklesbian.com
 127.0.0.1 clickme.net
-127.0.0.1 clickmei.cloud
 127.0.0.1 clickmeporn.com
 127.0.0.1 clickmilf.com
 127.0.0.1 clickmycam.com
@@ -19976,7 +19815,6 @@
 127.0.0.1 climaxconnection.com
 127.0.0.1 climaxcontoseroticos.com
 127.0.0.1 climaximaal.nl
-127.0.0.1 climaxmate.com
 127.0.0.1 climaxxx.com.br
 127.0.0.1 climaxxxme.com
 127.0.0.1 climbcelebrity.xyz
@@ -20173,7 +20011,6 @@
 127.0.0.1 club-globe.ch
 127.0.0.1 club-h.net
 127.0.0.1 club-jam.jp
-127.0.0.1 club-kaydenkross.com
 127.0.0.1 club-leparadis.com
 127.0.0.1 club-libertin-bretagne.com
 127.0.0.1 club-mary.ch
@@ -20202,7 +20039,6 @@
 127.0.0.1 clubai.jp
 127.0.0.1 clubalexis.com
 127.0.0.1 clubamateurusa.com
-127.0.0.1 clubamberchase.com
 127.0.0.1 clubamberrayne.com
 127.0.0.1 clubangelicasaige.com
 127.0.0.1 clubbangboys.online
@@ -20308,12 +20144,9 @@
 127.0.0.1 cnnmlc.cn
 127.0.0.1 cnpics.org
 127.0.0.1 cnporn.org
-127.0.0.1 cnporn8k.com
-127.0.0.1 cnpornmovies.com
 127.0.0.1 cnporno.com
 127.0.0.1 cnpornvideos.com
 127.0.0.1 cnsex.tv
-127.0.0.1 cnsex8k.com
 127.0.0.1 cnsexfree.com
 127.0.0.1 cnt-works.com
 127.0.0.1 cnxcamerarentals.com
@@ -20346,7 +20179,6 @@
 127.0.0.1 cock-n-dick.com
 127.0.0.1 cock.com
 127.0.0.1 cock4stepmom.com
-127.0.0.1 cockadoodlecottage.com
 127.0.0.1 cockadore.com
 127.0.0.1 cockaliersaustralia.com
 127.0.0.1 cockandtailtime.com
@@ -20533,7 +20365,6 @@
 127.0.0.1 collegepornvideo.com
 127.0.0.1 collegerula.com
 127.0.0.1 collegerules.com
-127.0.0.1 collegesexcam.net
 127.0.0.1 collegesexgames.com
 127.0.0.1 collegesugarbabes.com
 127.0.0.1 collegeteensex.net
@@ -20584,7 +20415,6 @@
 127.0.0.1 comeinside.com
 127.0.0.1 comeontube.com
 127.0.0.1 comercilizadoratrafick.com
-127.0.0.1 cometochurchgay.com
 127.0.0.1 comewithyou.com
 127.0.0.1 comfortlady.xyz
 127.0.0.1 comfuck.com
@@ -20660,7 +20490,6 @@
 127.0.0.1 commitment.garden
 127.0.0.1 commonsensual.com
 127.0.0.1 communitylovecp.info
-127.0.0.1 communitylovecp.xyz
 127.0.0.1 communitysexy.net
 127.0.0.1 comoporno.com
 127.0.0.1 companion-deluxe.de
@@ -20757,7 +20586,6 @@
 127.0.0.1 contactosgays.com
 127.0.0.1 contactosgaytenerife.es
 127.0.0.1 contactosmujeresx.es
-127.0.0.1 contactossex.co
 127.0.0.1 contactossex.com
 127.0.0.1 contactossexo.com.es
 127.0.0.1 contactossexohonduras.com
@@ -20821,7 +20649,6 @@
 127.0.0.1 coolgayxxx.click
 127.0.0.1 coolhare.com
 127.0.0.1 coolinet.net
-127.0.0.1 coolineti.cloud
 127.0.0.1 coollesbianporn.com
 127.0.0.1 coollesbo.com
 127.0.0.1 coolmature.net
@@ -20886,7 +20713,6 @@
 127.0.0.1 coreklen.com
 127.0.0.1 coresampleanalytics.com
 127.0.0.1 corexxx.com
-127.0.0.1 coreygloverplumbing.com
 127.0.0.1 corinalingerie.com
 127.0.0.1 corinnak.com
 127.0.0.1 corluescortgo.xyz
@@ -21013,13 +20839,10 @@
 127.0.0.1 cougarsexmovies.com
 127.0.0.1 cougarsforcubs.com
 127.0.0.1 cougarslut.com
-127.0.0.1 cougarsvirtual.com
-127.0.0.1 cougarsxxx.com
 127.0.0.1 cougarwind.info
 127.0.0.1 cougr.com
 127.0.0.1 counter-strike.gay
 127.0.0.1 countessdiamond.co.uk
-127.0.0.1 countingclover.com
 127.0.0.1 countrycravesweets.com
 127.0.0.1 countrygirlscottage.com
 127.0.0.1 countrygirlskin.com
@@ -21064,6 +20887,7 @@
 127.0.0.1 cowanimalsex.fun
 127.0.0.1 cowbestialitysex.com
 127.0.0.1 cowboys4angels.com
+127.0.0.1 cowgirlinpov.xyz
 127.0.0.1 cowgirlsfilm.com
 127.0.0.1 cowgirlsincsaloon.com
 127.0.0.1 cowgirlslastride.com
@@ -21085,13 +20909,13 @@
 127.0.0.1 cpafarm.com
 127.0.0.1 cpapornot.com
 127.0.0.1 cpgrepacks.site
+127.0.0.1 cplrenovationsinc.com
 127.0.0.1 cpm24.tv
 127.0.0.1 cporn.org
 127.0.0.1 cpornplanet.com
 127.0.0.1 cprolover.com
 127.0.0.1 cpschicago.org
 127.0.0.1 cpschicagoarea.org
-127.0.0.1 cpschicagoheights.org
 127.0.0.1 cpschicagoil.org
 127.0.0.1 cpxxx.cc
 127.0.0.1 cqnsfw.com
@@ -21195,7 +21019,6 @@
 127.0.0.1 crazyxxxworld.com
 127.0.0.1 crdh1.com
 127.0.0.1 crdhw.com
-127.0.0.1 creamandbutter.me
 127.0.0.1 creambee.newgrounds.com
 127.0.0.1 creamchinaxxxvideos.click
 127.0.0.1 creamed-pie.com
@@ -21269,7 +21092,6 @@
 127.0.0.1 creative3dcash.com
 127.0.0.1 creativeartschicago.org
 127.0.0.1 creativebdsm.com
-127.0.0.1 creativebitchcompany.com
 127.0.0.1 creativeboxgaming.com
 127.0.0.1 creativecelebrationparties.com
 127.0.0.1 creativeconceptions.co.uk
@@ -21291,7 +21113,6 @@
 127.0.0.1 cremz.com
 127.0.0.1 crepal.ai
 127.0.0.1 cresentcitystriping.com
-127.0.0.1 crestedbutteblack.com
 127.0.0.1 crestedbuttecrateco.com
 127.0.0.1 crestftgcaptions.blogspot.com
 127.0.0.1 crestwellbeauty.com
@@ -21392,6 +21213,7 @@
 127.0.0.1 crushflirts.com
 127.0.0.1 crushi.ai
 127.0.0.1 crushnearby.com
+127.0.0.1 crushnextdoorlive.com
 127.0.0.1 crushon.ai
 127.0.0.1 crushonbriana.com
 127.0.0.1 crushoncherie.com
@@ -21611,7 +21433,6 @@
 127.0.0.1 cumbrance.com
 127.0.0.1 cumbrefidven.com
 127.0.0.1 cumbrereligionpura.com
-127.0.0.1 cumbria-fsc.com
 127.0.0.1 cumbriacandlecompany.com
 127.0.0.1 cumbuffet.com
 127.0.0.1 cumbunker.com
@@ -21716,7 +21537,6 @@
 127.0.0.1 cumpets.com
 127.0.0.1 cumphotos.net
 127.0.0.1 cumpigmen.com
-127.0.0.1 cumpleconsultoria.com
 127.0.0.1 cumplenciamx.com
 127.0.0.1 cumplepro.pro
 127.0.0.1 cumporn.pics
@@ -21748,7 +21568,6 @@
 127.0.0.1 cumshotoasis.com
 127.0.0.1 cumshotporntrends.com
 127.0.0.1 cumshotporntubez.com
-127.0.0.1 cumshots.best
 127.0.0.1 cumshotscroller.com
 127.0.0.1 cumshotsgif.com
 127.0.0.1 cumshotsluts.com
@@ -21851,7 +21670,6 @@
 127.0.0.1 curvymaturepics.com
 127.0.0.1 curvyteenslut.com
 127.0.0.1 curvywebcam.com
-127.0.0.1 custeenamade.com
 127.0.0.1 custodiancanal.xyz
 127.0.0.1 customadultprints.com
 127.0.0.1 customaipornpro.com
@@ -21992,7 +21810,6 @@
 127.0.0.1 cutetwinksexvideos.click
 127.0.0.1 cutetwinkxxx.click
 127.0.0.1 cutetwinkxxxmovies.click
-127.0.0.1 cutevietgayporno.quest
 127.0.0.1 cutewifes.com
 127.0.0.1 cutewinkora.com
 127.0.0.1 cuteworker.xyz
@@ -22058,7 +21875,6 @@
 127.0.0.1 cyberqueens.net
 127.0.0.1 cybersex-chat.com
 127.0.0.1 cybersex.sexy
-127.0.0.1 cybersexcity.com
 127.0.0.1 cybersexgames.net
 127.0.0.1 cybersexting.com
 127.0.0.1 cybersextube.online
@@ -22136,9 +21952,9 @@
 127.0.0.1 czechwifeswap.com
 127.0.0.1 czfeiying.com
 127.0.0.1 czin.eu
-127.0.0.1 czpornohd.site
 127.0.0.1 czsav.com
 127.0.0.1 czzj.buzz
+127.0.0.1 d-agent.ru
 127.0.0.1 d-help.com
 127.0.0.1 d-hentai.net
 127.0.0.1 d-hime.net
@@ -22193,14 +22009,11 @@
 127.0.0.1 dachix.com
 127.0.0.1 dadadh.com
 127.0.0.1 dadaporn.mobi
-127.0.0.1 dadatudm.com
 127.0.0.1 dadcams.com
 127.0.0.1 dadcreep.com
 127.0.0.1 dadcrush.com
 127.0.0.1 daddieshurts.top
 127.0.0.1 daddy4k.com
-127.0.0.1 daddyasianboyxxx.biz
-127.0.0.1 daddyasiangayporn.surf
 127.0.0.1 daddyasiangaysex.online
 127.0.0.1 daddyasiangaytube.pro
 127.0.0.1 daddybearsex.com
@@ -22306,7 +22119,6 @@
 127.0.0.1 dailylesbianclips.com
 127.0.0.1 dailylesbianporn.com
 127.0.0.1 dailymp4.com
-127.0.0.1 dailynylongalleries.com
 127.0.0.1 dailyonlyfans.com
 127.0.0.1 dailyplateofcrazy.com
 127.0.0.1 dailyplusgirls.com
@@ -22316,7 +22128,6 @@
 127.0.0.1 dailyporndiscounts.com
 127.0.0.1 dailypornstories.com
 127.0.0.1 dailypornstreams.com
-127.0.0.1 dailypornstreams.de
 127.0.0.1 dailypornvid.com
 127.0.0.1 dailypw.com
 127.0.0.1 dailysexy.xyz
@@ -22358,7 +22169,6 @@
 127.0.0.1 dalookbeauty.com
 127.0.0.1 dalporn.com
 127.0.0.1 dalporn.net
-127.0.0.1 dalvlv.com
 127.0.0.1 dalxporn.com
 127.0.0.1 dam-port.com
 127.0.0.1 damasproximas.com
@@ -22399,6 +22209,7 @@
 127.0.0.1 danalexandraudio.com
 127.0.0.1 danaligacuan.xyz
 127.0.0.1 danaporn.com
+127.0.0.1 danaporn2.best
 127.0.0.1 danbooru.donmai.us
 127.0.0.1 danceandfitnesslovers.online
 127.0.0.1 dancingbear.com
@@ -22465,7 +22276,6 @@
 127.0.0.1 darekore.jp
 127.0.0.1 dareparty.com
 127.0.0.1 darescorts.com
-127.0.0.1 darians-fire.com
 127.0.0.1 daricaescortgo.xyz
 127.0.0.1 daringbikinibabes.com
 127.0.0.1 daringdorms.com
@@ -22486,7 +22296,6 @@
 127.0.0.1 darkfetishnet.com
 127.0.0.1 darkfetishtube.com
 127.0.0.1 darkfiregallery.com
-127.0.0.1 darkgg.best
 127.0.0.1 darkgoddesslilith.com
 127.0.0.1 darkindianporn.com
 127.0.0.1 darkkotv.com
@@ -22951,7 +22760,6 @@
 127.0.0.1 deinfickdate.com
 127.0.0.1 deinseitensprung.com
 127.0.0.1 deinsexdate.com
-127.0.0.1 deiraescorts.com
 127.0.0.1 dejavu.com
 127.0.0.1 dejavula.com
 127.0.0.1 dejavuloveboutique.com
@@ -23062,7 +22870,6 @@
 127.0.0.1 deliciousyoungguys.blogspot.com
 127.0.0.1 delideli.jp
 127.0.0.1 delight-vr.com
-127.0.0.1 delightfetishent.com
 127.0.0.1 delightoys.co.uk
 127.0.0.1 delighttoys.in
 127.0.0.1 delipin-hawaii.com
@@ -23070,7 +22877,6 @@
 127.0.0.1 delishmedia.com
 127.0.0.1 delishporn.com
 127.0.0.1 delishporn.net
-127.0.0.1 delivery-bg.com
 127.0.0.1 deliverysexshopmaringa.com.br
 127.0.0.1 dellaitwins.com
 127.0.0.1 deloris-ai.com
@@ -23141,7 +22947,6 @@
 127.0.0.1 denverescortsxxx.com
 127.0.0.1 denverladieslive.com
 127.0.0.1 deovr.com
-127.0.0.1 dep3x.pro
 127.0.0.1 depadas.com
 127.0.0.1 deparabia.lol
 127.0.0.1 deperrito.pe
@@ -23166,7 +22971,6 @@
 127.0.0.1 dergianalizi.com
 127.0.0.1 deri-ou.com
 127.0.0.1 dericco.com
-127.0.0.1 dericlips.com
 127.0.0.1 deriheru-1m.com
 127.0.0.1 deriherujapan.com
 127.0.0.1 derikescortadresi.xyz
@@ -23834,7 +23638,6 @@
 127.0.0.1 dickhead.com
 127.0.0.1 dickheadboy.com
 127.0.0.1 dickiedoobbq.com
-127.0.0.1 dickiejones.com
 127.0.0.1 dickievirgin.com
 127.0.0.1 dickinsoncages.com
 127.0.0.1 dickinsondelivers.com
@@ -23855,12 +23658,10 @@
 127.0.0.1 dicksfield.com
 127.0.0.1 dicksgood.com
 127.0.0.1 dicksgoodstuff.com
-127.0.0.1 dickshapedrockets.com
 127.0.0.1 dickshots.com
 127.0.0.1 dickson-ai.com
 127.0.0.1 dickson-studio.com
 127.0.0.1 dicksoncommercialroofing.com
-127.0.0.1 dicksonwellness.com
 127.0.0.1 dicksoutdoors.com
 127.0.0.1 dicksporno.com
 127.0.0.1 dicksxxx.com
@@ -24113,6 +23914,7 @@
 127.0.0.1 dirtydetroit.com
 127.0.0.1 dirtydianax.live
 127.0.0.1 dirtydicks.com
+127.0.0.1 dirtydirtyangels.com
 127.0.0.1 dirtydog.pro
 127.0.0.1 dirtydoggames.com
 127.0.0.1 dirtydoglinks.com
@@ -24177,7 +23979,6 @@
 127.0.0.1 dirtylittlesprouts.com
 127.0.0.1 dirtylivesex.net
 127.0.0.1 dirtylola.co
-127.0.0.1 dirtyloveboutique.com
 127.0.0.1 dirtyloveholes.com
 127.0.0.1 dirtymagazines.xxx
 127.0.0.1 dirtymaids.org
@@ -24199,7 +24000,6 @@
 127.0.0.1 dirtynicolex.com
 127.0.0.1 dirtynsfw.com
 127.0.0.1 dirtyof.com
-127.0.0.1 dirtyoldmantans.com
 127.0.0.1 dirtyolegrampa.com
 127.0.0.1 dirtyomegle.space
 127.0.0.1 dirtyomegle.xyz
@@ -24225,7 +24025,6 @@
 127.0.0.1 dirtyroulette.site
 127.0.0.1 dirtyroulette.vip
 127.0.0.1 dirtyroulettelive.com
-127.0.0.1 dirtyrutracing.com
 127.0.0.1 dirtysancheztube.com
 127.0.0.1 dirtysarah.com
 127.0.0.1 dirtyscleaningco.com
@@ -24271,7 +24070,6 @@
 127.0.0.1 dirtytwinksex.click
 127.0.0.1 dirtytwinkxxx.click
 127.0.0.1 dirtyvideo.fun
-127.0.0.1 dirtywater-diva.info
 127.0.0.1 dirtywaterdiva.xyz
 127.0.0.1 dirtywaterdivaofficial.info
 127.0.0.1 dirtywatertech.com
@@ -24698,7 +24496,6 @@
 127.0.0.1 domina-chat.cam
 127.0.0.1 domina-chat.ch
 127.0.0.1 domina-clips.com
-127.0.0.1 domina-djinny-hamburg.de
 127.0.0.1 domina-kontakte.ch
 127.0.0.1 domina-lady-britt.com
 127.0.0.1 domina-lilou.com
@@ -24812,7 +24609,6 @@
 127.0.0.1 donghentai.app
 127.0.0.1 donghentai.vip
 127.0.0.1 donghuapian365.cn
-127.0.0.1 dongkangsheng.com
 127.0.0.1 dongman365.cn
 127.0.0.1 dongman5.cc
 127.0.0.1 dongmanmanhua.cn
@@ -25392,7 +25188,6 @@
 127.0.0.1 duckyducky.net
 127.0.0.1 ductporn.com
 127.0.0.1 dudeai.click
-127.0.0.1 dudeandbabe.com
 127.0.0.1 dudedump.com
 127.0.0.1 dudeporn69.com
 127.0.0.1 dudes.com
@@ -25520,7 +25315,6 @@
 127.0.0.1 dxlive.com
 127.0.0.1 dxp1230.com
 127.0.0.1 dyanalytical.com
-127.0.0.1 dycg66i.cloud
 127.0.0.1 dycgweb.com
 127.0.0.1 dyemr.com
 127.0.0.1 dygod.com
@@ -25901,6 +25695,7 @@
 127.0.0.1 ecoporn.shop
 127.0.0.1 ecopornhub.xyz
 127.0.0.1 ecoporno.cc
+127.0.0.1 ecoporno.org
 127.0.0.1 ecoporno.ru
 127.0.0.1 ecpatindonesia.org
 127.0.0.1 ecporno.shop
@@ -25975,7 +25770,6 @@
 127.0.0.1 efukt.com
 127.0.0.1 egbbsjp.com
 127.0.0.1 egfvwei6875483.blogspot.com
-127.0.0.1 eggbutterbun.com
 127.0.0.1 eggporncomics.com
 127.0.0.1 eggsbonk.com
 127.0.0.1 eggsfrig.com
@@ -26036,7 +25830,6 @@
 127.0.0.1 eighteenmedicalsystems.com
 127.0.0.1 eighteenmedicalteam.com
 127.0.0.1 eighteensearch.xyz
-127.0.0.1 eighteenwheeleraccidentlawyers.com
 127.0.0.1 eightteen.net
 127.0.0.1 eiliyah.in
 127.0.0.1 eimangate.com
@@ -26193,8 +25986,6 @@
 127.0.0.1 eliza.fans
 127.0.0.1 elizabethardenbeautyco.com
 127.0.0.1 elizevirginia.com
-127.0.0.1 elkjerkyforsale.com
-127.0.0.1 elkjerkyrecipe.com
 127.0.0.1 elktube.com
 127.0.0.1 ellaporno.com
 127.0.0.1 ellaserotic.com
@@ -26219,7 +26010,6 @@
 127.0.0.1 elonlove.com
 127.0.0.1 elonoraporntube.com
 127.0.0.1 elopicante.com
-127.0.0.1 elovealife.org
 127.0.0.1 eloveawellness.com
 127.0.0.1 elovedates.com
 127.0.0.1 elovedolls.com
@@ -26231,6 +26021,7 @@
 127.0.0.1 elrincondeamadana.blogspot.com
 127.0.0.1 elsecinema.com
 127.0.0.1 elunoviabeautyhouse.com
+127.0.0.1 eluporn.com
 127.0.0.1 elustsexblogs.com
 127.0.0.1 elxcomplete.com
 127.0.0.1 elysa-exhib.com
@@ -26789,6 +26580,7 @@
 127.0.0.1 erojavtv.com
 127.0.0.1 erojoy.com
 127.0.0.1 erokaeru.jp
+127.0.0.1 erokatter.com
 127.0.0.1 erokazka.com.ua
 127.0.0.1 erokin.com
 127.0.0.1 erokinks.com
@@ -27112,7 +26904,6 @@
 127.0.0.1 eroticartxx.com
 127.0.0.1 eroticasbogota.com
 127.0.0.1 eroticasearch.net
-127.0.0.1 eroticasmarter.com
 127.0.0.1 eroticastory.ca
 127.0.0.1 eroticatale.com
 127.0.0.1 eroticaudio.ru
@@ -27351,7 +27142,6 @@
 127.0.0.1 erotikchatlive.com
 127.0.0.1 erotikclub-interlaken.ch
 127.0.0.1 erotikdating.ro
-127.0.0.1 erotikdeluxe.de
 127.0.0.1 erotikdream.com
 127.0.0.1 erotiken.org
 127.0.0.1 erotiker.sk
@@ -27558,7 +27348,6 @@
 127.0.0.1 escort-bln.com
 127.0.0.1 escort-book.com
 127.0.0.1 escort-breda.com
-127.0.0.1 escort-cannes.com
 127.0.0.1 escort-club.com
 127.0.0.1 escort-cologne.com
 127.0.0.1 escort-company.nl
@@ -27702,7 +27491,6 @@
 127.0.0.1 escort247.co.uk
 127.0.0.1 escort24h.co.il
 127.0.0.1 escort254.com
-127.0.0.1 escort35izmir.com
 127.0.0.1 escort365.xxx
 127.0.0.1 escort46.co.uk
 127.0.0.1 escort46.dk
@@ -27883,7 +27671,6 @@
 127.0.0.1 escortgenk.be
 127.0.0.1 escortgenting.com
 127.0.0.1 escortgerl.com
-127.0.0.1 escortgids.net
 127.0.0.1 escortgirl.au
 127.0.0.1 escortgirl.co
 127.0.0.1 escortgirl.jp
@@ -27990,7 +27777,9 @@
 127.0.0.1 escortlar334.xyz
 127.0.0.1 escortlar344.xyz
 127.0.0.1 escortlar355.xyz
+127.0.0.1 escortlar360.xyz
 127.0.0.1 escortlar364.xyz
+127.0.0.1 escortlar395.xyz
 127.0.0.1 escortlar397.xyz
 127.0.0.1 escortlar412.xyz
 127.0.0.1 escortlar420.xyz
@@ -28140,6 +27929,7 @@
 127.0.0.1 escortsadda.com
 127.0.0.1 escortsaffair.com
 127.0.0.1 escortsaffairsmgt.com
+127.0.0.1 escortsakarya.net
 127.0.0.1 escortsakarya.org
 127.0.0.1 escortsandbabes.club
 127.0.0.1 escortsandbabes.com.au
@@ -28417,6 +28207,7 @@
 127.0.0.1 escortsservice.in
 127.0.0.1 escortsserviceindelhi.in
 127.0.0.1 escortsserviceindubai.com
+127.0.0.1 escortsserviceingoa.org
 127.0.0.1 escortsserviceingurugram.co.in
 127.0.0.1 escortsserviceingurugram.net
 127.0.0.1 escortsserviceinjaipur.in
@@ -28579,14 +28370,12 @@
 127.0.0.1 essmm.com
 127.0.0.1 estarasianbuffet.com
 127.0.0.1 estcams.ee
-127.0.0.1 esteemfacialesthetics.com
 127.0.0.1 estell-massage.ch
 127.0.0.1 esteticailmiotempo.com
 127.0.0.1 esthe-link.com
 127.0.0.1 estheticsmarrsbeauty.com
 127.0.0.1 estikanal.online
 127.0.0.1 estiloporno.com
-127.0.0.1 estporn.com
 127.0.0.1 estuarybiotherapeutics.com
 127.0.0.1 estuarytherapeutics.com
 127.0.0.1 esxx.xyz
@@ -29094,7 +28883,6 @@
 127.0.0.1 eyeteeth.club
 127.0.0.1 eyny.store
 127.0.0.1 eynyapp.com
-127.0.0.1 eynyi.cloud
 127.0.0.1 eynyy4.com
 127.0.0.1 eyoladyhurricanes.com
 127.0.0.1 eyu566.com
@@ -29231,7 +29019,6 @@
 127.0.0.1 fahlalarab.com
 127.0.0.1 fahlawy.com
 127.0.0.1 fair-asianporn.com
-127.0.0.1 fairaabeauty.com
 127.0.0.1 fairasian.com
 127.0.0.1 fairasianporn.com
 127.0.0.1 fairasiansex.com
@@ -30027,7 +29814,6 @@
 127.0.0.1 fcyj.live
 127.0.0.1 fd2ppv.cc
 127.0.0.1 fdating.com
-127.0.0.1 fdf521x.top
 127.0.0.1 fdjr.shop
 127.0.0.1 fdotleonora.com
 127.0.0.1 fearlesssupremeleader.com
@@ -30082,6 +29868,7 @@
 127.0.0.1 feetplaza.com
 127.0.0.1 feetporno.com
 127.0.0.1 feetpower.de
+127.0.0.1 feetsexworld.com
 127.0.0.1 feetshows.com
 127.0.0.1 feetsociety.com
 127.0.0.1 feettube.com
@@ -30247,7 +30034,6 @@
 127.0.0.1 femdomporn.wiki
 127.0.0.1 femdomportal.com
 127.0.0.1 femdomqueen.com
-127.0.0.1 femdomrecording.com
 127.0.0.1 femdomroyalty.com
 127.0.0.1 femdoms.at
 127.0.0.1 femdoms.com
@@ -30545,6 +30331,7 @@
 127.0.0.1 fetishporn-event.com
 127.0.0.1 fetishporn-go.com
 127.0.0.1 fetishporn-hap.com
+127.0.0.1 fetishporn-hit.com
 127.0.0.1 fetishporn-hot.com
 127.0.0.1 fetishporn-like.com
 127.0.0.1 fetishporn-on.com
@@ -30562,6 +30349,7 @@
 127.0.0.1 fetishporngen.com
 127.0.0.1 fetishpornlikes.com
 127.0.0.1 fetishpornmedia.com
+127.0.0.1 fetishpornok.com
 127.0.0.1 fetishpornon.com
 127.0.0.1 fetishpornpass.com
 127.0.0.1 fetishpornpic.com
@@ -30576,13 +30364,13 @@
 127.0.0.1 fetishpvt.com
 127.0.0.1 fetishradar.com
 127.0.0.1 fetishreviwers.com
-127.0.0.1 fetishscout.com
 127.0.0.1 fetishscreen.com
 127.0.0.1 fetishscroller.com
 127.0.0.1 fetishsets.com
 127.0.0.1 fetishsex-app.com
 127.0.0.1 fetishsex-clips.com
 127.0.0.1 fetishsex-day.com
+127.0.0.1 fetishsex-hit.com
 127.0.0.1 fetishsex-mode.com
 127.0.0.1 fetishsex-pot.com
 127.0.0.1 fetishsex-race.com
@@ -30616,6 +30404,7 @@
 127.0.0.1 fetishweek.com
 127.0.0.1 fetishweekend.cz
 127.0.0.1 fetishweekendlondon.com
+127.0.0.1 fetishxxx-clips.com
 127.0.0.1 fetishxxx.org
 127.0.0.1 fetishxxx.tube
 127.0.0.1 fetishxxxmovies.com
@@ -30687,7 +30476,6 @@
 127.0.0.1 fiberporn.com
 127.0.0.1 fibotube.com
 127.0.0.1 fibtube.com
-127.0.0.1 fick-chat.com
 127.0.0.1 fick-inserate.com
 127.0.0.1 fick-markt.net
 127.0.0.1 fickanzeige.eu
@@ -30720,7 +30508,6 @@
 127.0.0.1 fieldtherapeutics.com
 127.0.0.1 fiercetechnology.net
 127.0.0.1 fieryplayslovenia.com
-127.0.0.1 fieryporntube.com
 127.0.0.1 fiestapv.cz
 127.0.0.1 fifa2018updates.live
 127.0.0.1 fifteen-fit.com
@@ -31019,7 +30806,6 @@
 127.0.0.1 findfans.com
 127.0.0.1 findfemdom.com
 127.0.0.1 findfree.xxx
-127.0.0.1 findgals.com
 127.0.0.1 findgayporn.fyi
 127.0.0.1 findgaytube.com
 127.0.0.1 findhername.net
@@ -31135,9 +30921,9 @@
 127.0.0.1 firmboobs.tube
 127.0.0.1 firmfannyssweettemptations.com
 127.0.0.1 firmhandspanking.com
-127.0.0.1 firmitasanalytics.com
 127.0.0.1 first-lady.jp
 127.0.0.1 firstaffair.com
+127.0.0.1 firstaidbeautyus.com
 127.0.0.1 firstamateurporn.com
 127.0.0.1 firstanaldate.com
 127.0.0.1 firstanalquest.com
@@ -31229,7 +31015,6 @@
 127.0.0.1 fixdim.com
 127.0.0.1 fixxxed.net
 127.0.0.1 fjortis.se
-127.0.0.1 fjqgt.com
 127.0.0.1 fjvids.com
 127.0.0.1 fjyzsm.com
 127.0.0.1 fk-maid.com
@@ -31264,7 +31049,6 @@
 127.0.0.1 flameporn.com
 127.0.0.1 flameupdonladiesflamingdamenterprises.com
 127.0.0.1 flamypornmovs.com
-127.0.0.1 flamypornmovz.com
 127.0.0.1 flamypornvidz.com
 127.0.0.1 flarepornx.com
 127.0.0.1 flash-porno.com
@@ -31503,7 +31287,6 @@
 127.0.0.1 fluidsaz.com
 127.0.0.1 flusterfuck.com
 127.0.0.1 flutterfixes.com
-127.0.0.1 fluxchaty.com
 127.0.0.1 fluxfun.ai
 127.0.0.1 fluxnsfw.ai
 127.0.0.1 flw.wtf
@@ -31692,7 +31475,6 @@
 127.0.0.1 forplayfilms.com
 127.0.0.1 forsex.info
 127.0.0.1 forshemale.com
-127.0.0.1 forsinglemomsbysinglemoms.com
 127.0.0.1 fortainebeauty.com
 127.0.0.1 forteenage.org
 127.0.0.1 fortessebeauty.com
@@ -31729,8 +31511,6 @@
 127.0.0.1 forzaarab.com
 127.0.0.1 fosterreg.eu
 127.0.0.1 fostertapes.com
-127.0.0.1 fosyou.icu
-127.0.0.1 fosyou.mom
 127.0.0.1 fotki-zrelyx.ru
 127.0.0.1 fotkyzdarma.cz
 127.0.0.1 foto-flora.ru
@@ -31798,6 +31578,7 @@
 127.0.0.1 foxnxx.com
 127.0.0.1 foxporn.me
 127.0.0.1 foxporn.tv
+127.0.0.1 foxporno.com
 127.0.0.1 foxpornos.com
 127.0.0.1 foxporns.com
 127.0.0.1 foxporns.info
@@ -31935,7 +31716,6 @@
 127.0.0.1 free-fuck.net
 127.0.0.1 free-gay.org
 127.0.0.1 free-gays-porn.net
-127.0.0.1 free-gayvideos.net
 127.0.0.1 free-hairypussy.com
 127.0.0.1 free-hd-porn.xyz
 127.0.0.1 free-hentai.com
@@ -31975,7 +31755,6 @@
 127.0.0.1 free-pornos.org
 127.0.0.1 free-porntrials.com
 127.0.0.1 free-pornxxx.com
-127.0.0.1 free-retro-tube.com
 127.0.0.1 free-scat-porn.org
 127.0.0.1 free-scat-sex.com
 127.0.0.1 free-sex-apps.com
@@ -32112,6 +31891,7 @@
 127.0.0.1 freebearvideo.click
 127.0.0.1 freebestporn.cc
 127.0.0.1 freebestpornsites.com
+127.0.0.1 freebhabhisex.com
 127.0.0.1 freebiexxx.com
 127.0.0.1 freebigass.net
 127.0.0.1 freebigassporn.org
@@ -32444,7 +32224,6 @@
 127.0.0.1 freeones.it
 127.0.0.1 freeones.nl
 127.0.0.1 freeones.ru
-127.0.0.1 freeones.se
 127.0.0.1 freeoneslive.com
 127.0.0.1 freeonesondemand.com
 127.0.0.1 freeonestube.com
@@ -32468,7 +32247,6 @@
 127.0.0.1 freepicsofboobs.com
 127.0.0.1 freepicspornvknch.blogspot.com
 127.0.0.1 freepirn.pro
-127.0.0.1 freeplands.com
 127.0.0.1 freeporn-24.com
 127.0.0.1 freeporn-3d.com
 127.0.0.1 freeporn-ace.com
@@ -32745,7 +32523,6 @@
 127.0.0.1 freepornxxxvids.com
 127.0.0.1 freepornzoo.com
 127.0.0.1 freeprivatesexcam.com
-127.0.0.1 freeprn.sbs
 127.0.0.1 freeprn.video
 127.0.0.1 freepron.xyz
 127.0.0.1 freepron24.beauty
@@ -32758,7 +32535,6 @@
 127.0.0.1 freerapexxx.com
 127.0.0.1 freerealitysex.com
 127.0.0.1 freerealvideo.com
-127.0.0.1 freeredtube.net
 127.0.0.1 freeretropics.com
 127.0.0.1 freeroughporn.com
 127.0.0.1 freesafeporn.com
@@ -32794,6 +32570,7 @@
 127.0.0.1 freesexchat.biz
 127.0.0.1 freesexchat.live
 127.0.0.1 freesexchat.one
+127.0.0.1 freesexchat.org
 127.0.0.1 freesexchat.sex
 127.0.0.1 freesexchat.su
 127.0.0.1 freesexchaty.ru
@@ -32819,8 +32596,10 @@
 127.0.0.1 freesexlive.org
 127.0.0.1 freesexmovies.rodeo
 127.0.0.1 freesexnight.com
+127.0.0.1 freesexonline.me
 127.0.0.1 freesexpics.hu
 127.0.0.1 freesexpics.pro
+127.0.0.1 freesexpornhd.com
 127.0.0.1 freesexpornwebcam.com
 127.0.0.1 freesexroom.com
 127.0.0.1 freesexrooms.com
@@ -32966,7 +32745,6 @@
 127.0.0.1 freexxx.cfd
 127.0.0.1 freexxx.io
 127.0.0.1 freexxx.lol
-127.0.0.1 freexxx.mom
 127.0.0.1 freexxx.photos
 127.0.0.1 freexxx.pw
 127.0.0.1 freexxx.to
@@ -33306,6 +33084,7 @@
 127.0.0.1 fuck-xnxx-videos.com
 127.0.0.1 fuck-xnxx.com
 127.0.0.1 fuck-xxx-tube.com
+127.0.0.1 fuck-xxx-tubes.com
 127.0.0.1 fuck-you.tv
 127.0.0.1 fuck-young.com
 127.0.0.1 fuck.co.uk
@@ -33501,6 +33280,7 @@
 127.0.0.1 fuckinglivevideo.com
 127.0.0.1 fuckingmachineporn.com
 127.0.0.1 fuckingmachines.com
+127.0.0.1 fuckingmaturepussy.com
 127.0.0.1 fuckingmaturetube.com
 127.0.0.1 fuckingmovies.xyz
 127.0.0.1 fuckingnylons.com
@@ -33527,7 +33307,6 @@
 127.0.0.1 fuckisex.com
 127.0.0.1 fuckishouldveheld.com
 127.0.0.1 fuckit.cc
-127.0.0.1 fuckitai.com
 127.0.0.1 fuckitall.pro
 127.0.0.1 fuckitindustries.com
 127.0.0.1 fuckitjustcookit.com
@@ -33568,7 +33347,6 @@
 127.0.0.1 fuckmeblack.com
 127.0.0.1 fuckmeets.com
 127.0.0.1 fuckmehard.vip
-127.0.0.1 fuckmeiamhigh.com
 127.0.0.1 fuckmentube.com
 127.0.0.1 fuckmestud.com
 127.0.0.1 fuckmilf.club
@@ -33735,7 +33513,6 @@
 127.0.0.1 fukxl.com
 127.0.0.1 fukxx.com
 127.0.0.1 fuliba2023.net
-127.0.0.1 fuliba2023i.cloud
 127.0.0.1 fuliba2025.net
 127.0.0.1 fulijiav.sbs
 127.0.0.1 fulixx.com
@@ -33897,7 +33674,6 @@
 127.0.0.1 funkeln.eu
 127.0.0.1 funker530.com
 127.0.0.1 funkycams.com
-127.0.0.1 funkyfetish.com
 127.0.0.1 funkypornos.com
 127.0.0.1 funlove.info
 127.0.0.1 funlovetoys.com
@@ -33906,7 +33682,6 @@
 127.0.0.1 funmovies.at
 127.0.0.1 funnyadultgamesplay.com
 127.0.0.1 funnycam.buzz
-127.0.0.1 funnydirtycreepy.com
 127.0.0.1 funnyfreeporn.com
 127.0.0.1 funnyporn.life
 127.0.0.1 funnyteens.lol
@@ -34060,7 +33835,6 @@
 127.0.0.1 fynsygames.net
 127.0.0.1 fypbeautyshop.com
 127.0.0.1 fyporn.com
-127.0.0.1 fyptt.mom
 127.0.0.1 fyptt.to
 127.0.0.1 fyrxia.com
 127.0.0.1 fyxporn.co
@@ -34167,6 +33941,7 @@
 127.0.0.1 game.com
 127.0.0.1 gamecax.com
 127.0.0.1 gamechanginganalytics.com
+127.0.0.1 gamefunbox.com
 127.0.0.1 gamefyloft.com
 127.0.0.1 gamegirladvance.com
 127.0.0.1 gamelady.net
@@ -34373,7 +34148,6 @@
 127.0.0.1 gay-meetups.com
 127.0.0.1 gay-mega-store.ch
 127.0.0.1 gay-moscow.com
-127.0.0.1 gay-movies.com
 127.0.0.1 gay-movs.com
 127.0.0.1 gay-parties.com
 127.0.0.1 gay-pervs.com
@@ -34459,6 +34233,7 @@
 127.0.0.1 gay3x.com
 127.0.0.1 gay4.net
 127.0.0.1 gay411.com
+127.0.0.1 gay48.com
 127.0.0.1 gay4asian.com
 127.0.0.1 gay4cam.com
 127.0.0.1 gay4paytube.com
@@ -34501,7 +34276,6 @@
 127.0.0.1 gayandlesbianhomestays.com
 127.0.0.1 gayanexus.org
 127.0.0.1 gayanigarrison.com
-127.0.0.1 gayanimeporn.website
 127.0.0.1 gayanweeratunga.com
 127.0.0.1 gayarabclub.com
 127.0.0.1 gayarchive.com
@@ -34517,7 +34291,6 @@
 127.0.0.1 gayasianvideos.one
 127.0.0.1 gayasianz.com
 127.0.0.1 gayasianzh.com
-127.0.0.1 gayasiaporn.sbs
 127.0.0.1 gayasiaporno.site
 127.0.0.1 gayasiasex.store
 127.0.0.1 gayassfucktube.com
@@ -34763,6 +34536,7 @@
 127.0.0.1 gaydvdempire.com
 127.0.0.1 gaydvdeuro.com
 127.0.0.1 gaydvds.co.uk
+127.0.0.1 gayeakademi.com
 127.0.0.1 gayeasy.click
 127.0.0.1 gayedo.cn
 127.0.0.1 gayel.com
@@ -34932,7 +34706,6 @@
 127.0.0.1 gayincestporn.net
 127.0.0.1 gayindonesian.com
 127.0.0.1 gayinterracialxxx.com
-127.0.0.1 gayistanbul.info
 127.0.0.1 gayistic.biz
 127.0.0.1 gayitslive.com
 127.0.0.1 gayjack.com
@@ -35528,7 +35301,6 @@
 127.0.0.1 gayrayjay.click
 127.0.0.1 gayreal.click
 127.0.0.1 gayrecs.com
-127.0.0.1 gayreleases.com
 127.0.0.1 gayretbimsblok.com
 127.0.0.1 gayretgeridonusum.com
 127.0.0.1 gayrevenge.org
@@ -35555,7 +35327,6 @@
 127.0.0.1 gayscape.com
 127.0.0.1 gayscom.world
 127.0.0.1 gaysdoors.com
-127.0.0.1 gaysdrama.com
 127.0.0.1 gaysdream.com
 127.0.0.1 gayse.com
 127.0.0.1 gaysearch.com
@@ -35638,7 +35409,6 @@
 127.0.0.1 gaysexsearch.net
 127.0.0.1 gaysextaiwan.store
 127.0.0.1 gaysextaiwn.pro
-127.0.0.1 gaysextaiwsn.space
 127.0.0.1 gaysextour.com
 127.0.0.1 gaysextube.com
 127.0.0.1 gaysextube.pro
@@ -35660,7 +35430,6 @@
 127.0.0.1 gaysexytwink.com
 127.0.0.1 gaysexyxxx.com
 127.0.0.1 gaysgobble.com
-127.0.0.1 gaysgroup.com
 127.0.0.1 gayshamesf.org
 127.0.0.1 gayshop-xxx.nl
 127.0.0.1 gayshop.com
@@ -35836,8 +35605,8 @@
 127.0.0.1 gayvidsclub.com
 127.0.0.1 gayvidster.cc
 127.0.0.1 gayvidster.click
+127.0.0.1 gayvidster.com
 127.0.0.1 gayvidsxxx.click
-127.0.0.1 gayvietporn.site
 127.0.0.1 gayviolations.com
 127.0.0.1 gayvodclub.com
 127.0.0.1 gayvsex.com
@@ -35859,7 +35628,6 @@
 127.0.0.1 gayworldhd.com
 127.0.0.1 gayx.com
 127.0.0.1 gayxai.com
-127.0.0.1 gayxanimu.casa
 127.0.0.1 gayxfans.com
 127.0.0.1 gayxhub.com
 127.0.0.1 gayxmovies.cc
@@ -35959,6 +35727,7 @@
 127.0.0.1 gazeandfuck.com
 127.0.0.1 gaziantepailedanismanligi.com
 127.0.0.1 gaziantepbayan.com
+127.0.0.1 gaziantepbayanescort.com
 127.0.0.1 gaziantepemlakci.com
 127.0.0.1 gaziantepescort.com
 127.0.0.1 gaziantepescort.net
@@ -36295,7 +36064,6 @@
 127.0.0.1 getkarmahairbeauty.com
 127.0.0.1 getkinky.nl
 127.0.0.1 getlaidfinder.com
-127.0.0.1 getletitsear.com
 127.0.0.1 getlivesex.com
 127.0.0.1 getlovesolutionbabaji.com
 127.0.0.1 getlovex.net
@@ -36507,7 +36275,6 @@
 127.0.0.1 giftgaybox.click
 127.0.0.1 giftgaysexvideos.click
 127.0.0.1 giftgayxxxvideos.click
-127.0.0.1 giftgrandma.com
 127.0.0.1 gifts4.mom
 127.0.0.1 gifttwinkpornvideos.click
 127.0.0.1 gifttwinksex.click
@@ -36603,7 +36370,6 @@
 127.0.0.1 ginzaclub.com.au
 127.0.0.1 giobeautyskin.com
 127.0.0.1 giochiporno.net
-127.0.0.1 giodolls.com
 127.0.0.1 giorgiograndi.com
 127.0.0.1 gipsybartulum.com
 127.0.0.1 giresunescort.net
@@ -36647,7 +36413,6 @@
 127.0.0.1 girlfriendfilms.com
 127.0.0.1 girlfriendgalleries.net
 127.0.0.1 girlfriendgpt.com
-127.0.0.1 girlfriendgpt.wiki
 127.0.0.1 girlfriendly.ai
 127.0.0.1 girlfriendporn.life
 127.0.0.1 girlfriendpornpics.com
@@ -36745,7 +36510,6 @@
 127.0.0.1 girlsaremean.com
 127.0.0.1 girlsasian.net
 127.0.0.1 girlsasianfuck.store
-127.0.0.1 girlsasianvideos.casa
 127.0.0.1 girlsbandaparty.com
 127.0.0.1 girlsbarcelona.com
 127.0.0.1 girlsbcn.com
@@ -36898,7 +36662,6 @@
 127.0.0.1 girlsway.net
 127.0.0.1 girlswhodunit.com
 127.0.0.1 girlswholikeporno.com
-127.0.0.1 girlswithballs.xyz
 127.0.0.1 girlswithmuscle.com
 127.0.0.1 girlsworldbd.com
 127.0.0.1 girlswpnumbers.com
@@ -36947,10 +36710,8 @@
 127.0.0.1 gksexdolls.com
 127.0.0.1 gladcam.com
 127.0.0.1 gladeclover.com
-127.0.0.1 gladyoucancelled.com
 127.0.0.1 gladyourealive.com
 127.0.0.1 gladys-hope-foundation-inc.org
-127.0.0.1 gladyshealth.com
 127.0.0.1 gladysmartins.com
 127.0.0.1 gladysndelgado.com
 127.0.0.1 gladysopong.com
@@ -37001,7 +36762,6 @@
 127.0.0.1 glavmatures.com
 127.0.0.1 glavtube.com
 127.0.0.1 glavxxx.com
-127.0.0.1 gleamingsluts.com
 127.0.0.1 gleeden.com
 127.0.0.1 glenngirlspress.com
 127.0.0.1 glialtrionline.it
@@ -37012,7 +36772,6 @@
 127.0.0.1 globaladpost.com
 127.0.0.1 globaladultcare.com
 127.0.0.1 globalanalogco.com
-127.0.0.1 globalanalogdigital.com
 127.0.0.1 globalbdsm.com
 127.0.0.1 globaldatingrevolution.com
 127.0.0.1 globaldigital.info
@@ -37265,6 +37024,7 @@
 127.0.0.1 gogotube.tv
 127.0.0.1 gogoworldporn.com
 127.0.0.1 gohanxtrunks.net
+127.0.0.1 gohard.lol
 127.0.0.1 gohookup.org
 127.0.0.1 goindian2.com
 127.0.0.1 gokkoya.com
@@ -37302,7 +37062,6 @@
 127.0.0.1 goldenshowe.com
 127.0.0.1 goldenslut.com
 127.0.0.1 goldenstreetsinglememberpc.com
-127.0.0.1 goldenyouthbeauty.com
 127.0.0.1 goldfaps.com
 127.0.0.1 goldgay.com
 127.0.0.1 goldgay.tv
@@ -37629,7 +37388,6 @@
 127.0.0.1 gpgloves.com
 127.0.0.1 gpointestonia.com
 127.0.0.1 gporn.hu
-127.0.0.1 gporng.mom
 127.0.0.1 gporno.hu
 127.0.0.1 gpornx.lol
 127.0.0.1 gproject-rc.com
@@ -38358,7 +38116,6 @@
 127.0.0.1 gvfreefuck.click
 127.0.0.1 gvfreegaysex.click
 127.0.0.1 gvfreegayvideo.click
-127.0.0.1 gvfuckboy.casa
 127.0.0.1 gvgayboy.click
 127.0.0.1 gvgaysite.cam
 127.0.0.1 gvgayxgay.click
@@ -38368,10 +38125,8 @@
 127.0.0.1 gvideo2-terabox-video.lat
 127.0.0.1 gvideos.net
 127.0.0.1 gvids.cc
-127.0.0.1 gvmaleboy.site
 127.0.0.1 gvmaletube.casa
 127.0.0.1 gvmangay.click
-127.0.0.1 gvtube.site
 127.0.0.1 gvtwinkgay.click
 127.0.0.1 gvvmalesite.click
 127.0.0.1 gw76h.com
@@ -38636,7 +38391,6 @@
 127.0.0.1 halloporno.com
 127.0.0.1 halloporno.net
 127.0.0.1 halloweensextoy.com
-127.0.0.1 halohairbeauty.com
 127.0.0.1 halohul.com
 127.0.0.1 hama-boin.com
 127.0.0.1 hamajim.com
@@ -38733,7 +38487,6 @@
 127.0.0.1 hanime.xxx
 127.0.0.1 hanime.xyz
 127.0.0.1 hanime1.asia
-127.0.0.1 hanime1.biz
 127.0.0.1 hanime1.me
 127.0.0.1 hanime1.wiki
 127.0.0.1 hanime24.com
@@ -38772,7 +38525,6 @@
 127.0.0.1 haomengwang.net
 127.0.0.1 haopianwang.com
 127.0.0.1 haoporn.com
-127.0.0.1 haosexianren.com
 127.0.0.1 haoy69.com
 127.0.0.1 haoyunbang.cn
 127.0.0.1 hapgirls.top
@@ -38808,7 +38560,6 @@
 127.0.0.1 happymail.co.jp
 127.0.0.1 happyn.jp
 127.0.0.1 happyporn7.com
-127.0.0.1 happyporn7i.cloud
 127.0.0.1 happypornlist.top
 127.0.0.1 happyrod.com
 127.0.0.1 happysex.ch
@@ -38916,6 +38667,7 @@
 127.0.0.1 hardcoretubeporn.com
 127.0.0.1 hardcorevideotube.com
 127.0.0.1 hardcoreville.com
+127.0.0.1 hardcoreworld.com
 127.0.0.1 hardcorexxx.top
 127.0.0.1 hardcre.com
 127.0.0.1 hardebonyfuck.com
@@ -39299,6 +39051,7 @@
 127.0.0.1 hdindianporn.com
 127.0.0.1 hdindianporno.com
 127.0.0.1 hdindianxvideos.com
+127.0.0.1 hdixxx.mobi
 127.0.0.1 hdjapanporn.click
 127.0.0.1 hdjapfuck.com
 127.0.0.1 hdjav.cfd
@@ -39340,11 +39093,9 @@
 127.0.0.1 hdnewporn.xyz
 127.0.0.1 hdnubilessex.com
 127.0.0.1 hdones.com
-127.0.0.1 hdonlineizle.com
 127.0.0.1 hdouga.com
 127.0.0.1 hdoujin.com
 127.0.0.1 hdoujin.org
-127.0.0.1 hdpcfilmizle.com
 127.0.0.1 hdporn.baby
 127.0.0.1 hdporn.biz
 127.0.0.1 hdporn.casa
@@ -39671,7 +39422,6 @@
 127.0.0.1 hearsaybeauty.com
 127.0.0.1 heartbeatmoment.love
 127.0.0.1 heartlandchicago.org
-127.0.0.1 heartlandgirlsacademy.org
 127.0.0.1 heartvids.com
 127.0.0.1 heatclip.xyz
 127.0.0.1 heatedaffairs.com
@@ -39992,6 +39742,7 @@
 127.0.0.1 hentaibaza.com
 127.0.0.1 hentaibe.com
 127.0.0.1 hentaibedta.net
+127.0.0.1 hentaibitches.com
 127.0.0.1 hentaiblade.com
 127.0.0.1 hentaiblue.net
 127.0.0.1 hentaiboner.com
@@ -40037,7 +39788,6 @@
 127.0.0.1 hentaicop.com
 127.0.0.1 hentaicore.com
 127.0.0.1 hentaicore.net
-127.0.0.1 hentaicos.com
 127.0.0.1 hentaicovid.com
 127.0.0.1 hentaicovid.org
 127.0.0.1 hentaicovid.vip
@@ -40348,6 +40098,7 @@
 127.0.0.1 hentaitoday.com
 127.0.0.1 hentaitokyo.com
 127.0.0.1 hentaitokyo.net
+127.0.0.1 hentaitoon.net
 127.0.0.1 hentaitoon.tv
 127.0.0.1 hentaitop.org
 127.0.0.1 hentaitorrents.com
@@ -40584,7 +40335,6 @@
 127.0.0.1 heyseoulbeautyhub.com
 127.0.0.1 heysexbot.com
 127.0.0.1 heytai.com
-127.0.0.1 heytesting.com
 127.0.0.1 heyuri.net
 127.0.0.1 heyyoufucks.com
 127.0.0.1 heyzo.com
@@ -40660,7 +40410,6 @@
 127.0.0.1 hidden.com
 127.0.0.1 hidden.pics
 127.0.0.1 hiddenbeautyphoto.com
-127.0.0.1 hiddenbeautywithin.com
 127.0.0.1 hiddencam.tv
 127.0.0.1 hiddencamhd.com
 127.0.0.1 hiddencamporn.net
@@ -40698,7 +40447,6 @@
 127.0.0.1 highclassescortsmelbourne.com.au
 127.0.0.1 highclassescortspoland.pl
 127.0.0.1 highcunt.com
-127.0.0.1 highendvagina.com
 127.0.0.1 highgat.com
 127.0.0.1 highgfs.com
 127.0.0.1 highheelsbootslatex.com
@@ -40855,8 +40603,6 @@
 127.0.0.1 hindisexxxvideos.gay
 127.0.0.1 hindisexxxvideos.makeup
 127.0.0.1 hindisexxxvideos.motorcycles
-127.0.0.1 hindisexxxvideos.online
-127.0.0.1 hindisexxxvideos.skin
 127.0.0.1 hindisexxxvideos.space
 127.0.0.1 hindisexxxvideos.store
 127.0.0.1 hindisexxxvideos.today
@@ -40938,13 +40684,11 @@
 127.0.0.1 hinyaribeauty.com
 127.0.0.1 hip.porn
 127.0.0.1 hipa.pl
-127.0.0.1 hipcomix.com
 127.0.0.1 hiperdex.com
 127.0.0.1 hiperdex.top
 127.0.0.1 hiperdex.tv
 127.0.0.1 hipersexshop.com.br
 127.0.0.1 hipertoon.com
-127.0.0.1 hiphimsex.com
 127.0.0.1 hiporn.cc
 127.0.0.1 hiporn.net
 127.0.0.1 hippiegod.com
@@ -41291,7 +41035,6 @@
 127.0.0.1 homespyvideo.com
 127.0.0.1 homesweetanswers.com
 127.0.0.1 homesweethome-store.com
-127.0.0.1 homesweethomerealtors.com
 127.0.0.1 homesweethomerepairs.com
 127.0.0.1 homesweetjewelsboutique.com
 127.0.0.1 homesweetohana.com
@@ -41572,7 +41315,6 @@
 127.0.0.1 hornynudemom.com
 127.0.0.1 hornyofficebabes.com
 127.0.0.1 hornyomegle.quest
-127.0.0.1 hornyomeglechat.site
 127.0.0.1 hornypharaoh.com
 127.0.0.1 hornyporn.online
 127.0.0.1 hornyporner.com
@@ -41650,8 +41392,6 @@
 127.0.0.1 horusanalytics.org
 127.0.0.1 hoschtonasiangarden.com
 127.0.0.1 hosetoes.com
-127.0.0.1 hoso.wiki
-127.0.0.1 hospitalcmsexposure.com
 127.0.0.1 host4cams.com
 127.0.0.1 host4fap.com
 127.0.0.1 host4porn.com
@@ -41865,7 +41605,6 @@
 127.0.0.1 hotchinasex.click
 127.0.0.1 hotchinesegaycock.quest
 127.0.0.1 hotchinesegayporn.store
-127.0.0.1 hotchocolateallovertheglobe.com
 127.0.0.1 hotchyx.com
 127.0.0.1 hotclassicfuck.com
 127.0.0.1 hotclassicporn.com
@@ -42048,7 +41787,6 @@
 127.0.0.1 hothindixxx.com
 127.0.0.1 hothive.co
 127.0.0.1 hothive.lol
-127.0.0.1 hothive.sbs
 127.0.0.1 hothole.tv
 127.0.0.1 hothomemade.com
 127.0.0.1 hothookup.org
@@ -42495,7 +42233,6 @@
 127.0.0.1 hotwetpussypics.com
 127.0.0.1 hotwhoresxxx.com
 127.0.0.1 hotwife-stories.com
-127.0.0.1 hotwifeapparel.com
 127.0.0.1 hotwifecaps.com
 127.0.0.1 hotwifecommunity.com
 127.0.0.1 hotwifedaily.com
@@ -42867,6 +42604,7 @@
 127.0.0.1 hubetubex.com
 127.0.0.1 hubff.com
 127.0.0.1 hubgfe.com
+127.0.0.1 hubhdporn.com
 127.0.0.1 hubite.com
 127.0.0.1 hubmasa.net
 127.0.0.1 hubpeople.ai
@@ -42884,7 +42622,6 @@
 127.0.0.1 hubzter.com
 127.0.0.1 hubzter.live
 127.0.0.1 hubzter.pro
-127.0.0.1 hucloud.icu
 127.0.0.1 huddyaffair.com
 127.0.0.1 hudieqing.com
 127.0.0.1 huebaecoloranalysis.com
@@ -42932,6 +42669,7 @@
 127.0.0.1 hugetitsfucks.com
 127.0.0.1 hugetitslist.com
 127.0.0.1 hugetitsmom.com
+127.0.0.1 hugetitspass.com
 127.0.0.1 hugetitsphotos.com
 127.0.0.1 hugetitspics.net
 127.0.0.1 hugetitsporn.pics
@@ -42968,7 +42706,6 @@
 127.0.0.1 hulacams.com
 127.0.0.1 huldralingerie.com
 127.0.0.1 huluzy.com
-127.0.0.1 human-premium-artisanal.com
 127.0.0.1 human-toilets.com
 127.0.0.1 humanalchemymethod.com
 127.0.0.1 humanalignmentdoctor.com
@@ -42992,7 +42729,6 @@
 127.0.0.1 humpzy.com
 127.0.0.1 hun.pl
 127.0.0.1 hun.run
-127.0.0.1 hunancloud.cn
 127.0.0.1 hung-ya.com
 127.0.0.1 hung.com
 127.0.0.1 hungama.com
@@ -43290,6 +43026,7 @@
 127.0.0.1 icamzlive.com
 127.0.0.1 icanbe.gay
 127.0.0.1 icanhazchat.com
+127.0.0.1 icapitals.net
 127.0.0.1 ice-gay.com
 127.0.0.1 iceflix.tv
 127.0.0.1 icegay.tv
@@ -43407,7 +43144,6 @@
 127.0.0.1 ifeelmyself.com
 127.0.0.1 ifitshipitshere.blogspot.com
 127.0.0.1 iflix18.com
-127.0.0.1 iflixxx.com
 127.0.0.1 iflporn.com
 127.0.0.1 iforeverloveyou.com
 127.0.0.1 iforeverloveyou.info
@@ -43514,7 +43250,6 @@
 127.0.0.1 ikisoda.com
 127.0.0.1 ikisoda.site
 127.0.0.1 ikissgirls.com
-127.0.0.1 iknowcams.com
 127.0.0.1 iknowthatgirl.com
 127.0.0.1 ikomsdesign.com
 127.0.0.1 iktoos.com
@@ -43611,7 +43346,6 @@
 127.0.0.1 ilovegwangju.com
 127.0.0.1 ilovehairypussy.com
 127.0.0.1 ilovehaystackrock.com
-127.0.0.1 ilovehollywould.com
 127.0.0.1 ilovehousemusicshirt.com
 127.0.0.1 ilovehousemusicshirts.com
 127.0.0.1 iloveig.xyz
@@ -43631,7 +43365,6 @@
 127.0.0.1 iloveliberia.org
 127.0.0.1 ilovelibya.org
 127.0.0.1 ilovelilbabyshop.com
-127.0.0.1 ilovelittlebaby.com
 127.0.0.1 ilovelive.xyz
 127.0.0.1 ilovelivecams.com
 127.0.0.1 ilovelivinginlincolnca.com
@@ -43717,7 +43450,6 @@
 127.0.0.1 iloveyoudatamex.com
 127.0.0.1 iloveyouharvard.com
 127.0.0.1 iloveyoumorris.com
-127.0.0.1 iloveyounato.com
 127.0.0.1 iloveyounewyorkcity.com
 127.0.0.1 iloveyourwork.net
 127.0.0.1 iloveyoutatti.com
@@ -43825,7 +43557,6 @@
 127.0.0.1 improvyourself.fr
 127.0.0.1 impulse247.co.uk
 127.0.0.1 impulsiondaffaires.com
-127.0.0.1 imsextube.com
 127.0.0.1 imustreallyloveyou.com
 127.0.0.1 imxxxvideos.com
 127.0.0.1 imzog.com
@@ -43845,7 +43576,6 @@
 127.0.0.1 inaturist.com
 127.0.0.1 inbangaloreescorts.com
 127.0.0.1 inbdsm.com
-127.0.0.1 inboxaffairs.com
 127.0.0.1 inbuttwetrust.xyz
 127.0.0.1 incabd.com
 127.0.0.1 incaseart.blogspot.com
@@ -43900,8 +43630,10 @@
 127.0.0.1 incestoporno.com
 127.0.0.1 incestos.online
 127.0.0.1 incestosx.me
+127.0.0.1 incestporn.bid
 127.0.0.1 incestporn.name
 127.0.0.1 incestporn.org
+127.0.0.1 incestporn.party
 127.0.0.1 incestporn.xxx
 127.0.0.1 incestpornhere.com
 127.0.0.1 incestporno.vip
@@ -43944,6 +43676,7 @@
 127.0.0.1 incofoods.com
 127.0.0.1 incognitomode.app
 127.0.0.1 incognitoplay.app
+127.0.0.1 incognitosex.com
 127.0.0.1 incompetentflavour-girlsdoor.com
 127.0.0.1 incontriamoci.xxx
 127.0.0.1 incontribakeka.it
@@ -43958,7 +43691,6 @@
 127.0.0.1 independent-escorts-delhi.com
 127.0.0.1 independent-escorts-site.com
 127.0.0.1 independent-istanbul-escorts.biz
-127.0.0.1 independentchicago.com
 127.0.0.1 independentdelhiescort.in
 127.0.0.1 independentescort.in
 127.0.0.1 independentescortbangalore.com
@@ -44189,7 +43921,6 @@
 127.0.0.1 indianpornpics.pro
 127.0.0.1 indianpornplace.com
 127.0.0.1 indianpornpussy.com
-127.0.0.1 indianpornq.com
 127.0.0.1 indianpornqueens.com
 127.0.0.1 indianpornset.com
 127.0.0.1 indianpornsex.xyz
@@ -44327,7 +44058,6 @@
 127.0.0.1 indianxxn.club
 127.0.0.1 indianxxx.asia
 127.0.0.1 indianxxx.casa
-127.0.0.1 indianxxx.club
 127.0.0.1 indianxxx.co.im
 127.0.0.1 indianxxx.guru
 127.0.0.1 indianxxx.im
@@ -44484,7 +44214,6 @@
 127.0.0.1 influencersgonewild.net
 127.0.0.1 influencersgonewild.org
 127.0.0.1 influencerwife.xyz
-127.0.0.1 info-customers.com
 127.0.0.1 info-instacams.com
 127.0.0.1 info-rawanalsharif.com
 127.0.0.1 info-rencontre.com
@@ -44496,6 +44225,7 @@
 127.0.0.1 infoenbolas.com
 127.0.0.1 infomatch.com
 127.0.0.1 inforgay.com
+127.0.0.1 infoworldmobile.com
 127.0.0.1 ingobeauty.com
 127.0.0.1 ingolstadt-models.com
 127.0.0.1 ingrandmaporn.com
@@ -44624,7 +44354,6 @@
 127.0.0.1 integratedtherapeuticflow.org
 127.0.0.1 integrityglove.com
 127.0.0.1 integrityinc.org
-127.0.0.1 intellianalyticssolutions.com
 127.0.0.1 intelligentphonefantasy.com
 127.0.0.1 intelligentphonesexcalls.com
 127.0.0.1 intensefuck.life
@@ -44994,7 +44723,6 @@
 127.0.0.1 istanbul-airport-transfer.co.uk
 127.0.0.1 istanbul-escort-directory2.com
 127.0.0.1 istanbul-escorts.org
-127.0.0.1 istanbul-flight-packages-ro.sbs
 127.0.0.1 istanbuladres.com
 127.0.0.1 istanbulaksaray.online
 127.0.0.1 istanbularel.com
@@ -45131,7 +44859,6 @@
 127.0.0.1 itpornit.com
 127.0.0.1 itporno.com
 127.0.0.1 itporntube.com
-127.0.0.1 itrullylovesex.icu
 127.0.0.1 its-kokura.love
 127.0.0.1 its.porn
 127.0.0.1 its028.blogspot.com
@@ -45202,7 +44929,6 @@
 127.0.0.1 iwannafuckmy.computer
 127.0.0.1 iwannasex.life
 127.0.0.1 iwant-sex.com
-127.0.0.1 iwant-sexi.cloud
 127.0.0.1 iwant2cum.com
 127.0.0.1 iwantanikafall.com
 127.0.0.1 iwantclips.com
@@ -45304,7 +45030,6 @@
 127.0.0.1 izispicy.com
 127.0.0.1 izknmnj.cn
 127.0.0.1 izle.blogspot.com
-127.0.0.1 izledoe.sbs
 127.0.0.1 izleporno.biz
 127.0.0.1 izleporno.mom
 127.0.0.1 izlesimdiporno.com
@@ -45322,23 +45047,20 @@
 127.0.0.1 izmirescortdunyasi.xyz
 127.0.0.1 izmirescortgo.com
 127.0.0.1 izmirescortilanlari.com
-127.0.0.1 izmirescortkarsiyaka.com
 127.0.0.1 izmirescortkizlar.club
 127.0.0.1 izmirescortkrali.com
 127.0.0.1 izmirescortnews.xyz
 127.0.0.1 izmirescorts.win
 127.0.0.1 izmirescorttuz.com
-127.0.0.1 izmirescortyeniozgr.com
 127.0.0.1 izmirevdenevenakliye.site
 127.0.0.1 izmirgrupescort.com
-127.0.0.1 izmirguide.info
 127.0.0.1 izmirilanlari.com
+127.0.0.1 izmirkuaforleri.com
 127.0.0.1 izmirmerkez1.store
 127.0.0.1 izmirrestaurant.co.uk
 127.0.0.1 izmirsebocum2.store
 127.0.0.1 izmirsolist.com
 127.0.0.1 izmirtoptanci.online
-127.0.0.1 izmirtownrentacar.site
 127.0.0.1 izmirturbanliesco.xyz
 127.0.0.1 izmirvitokiralama.xyz
 127.0.0.1 izmiryakasi.com
@@ -45356,6 +45078,7 @@
 127.0.0.1 izmitescortlady.online
 127.0.0.1 izmitescortlar.com
 127.0.0.1 izmitescortlarim.com
+127.0.0.1 izmitforum.net
 127.0.0.1 izmitgercekescort.com
 127.0.0.1 izmitgucsistemleri.com
 127.0.0.1 izumchik.com
@@ -46046,7 +45769,6 @@
 127.0.0.1 javbla.com
 127.0.0.1 javblog.mobi
 127.0.0.1 javbobo.com
-127.0.0.1 javboboi.cloud
 127.0.0.1 javbondage.com
 127.0.0.1 javboob.com
 127.0.0.1 javboobs.com
@@ -46185,6 +45907,7 @@
 127.0.0.1 javhay.net
 127.0.0.1 javhay.tv
 127.0.0.1 javhd.beauty
+127.0.0.1 javhd.casa
 127.0.0.1 javhd.com
 127.0.0.1 javhd.icu
 127.0.0.1 javhd.im
@@ -46304,12 +46027,12 @@
 127.0.0.1 javmama.me
 127.0.0.1 javmami.com
 127.0.0.1 javmap.com
-127.0.0.1 javmaturenude.site
 127.0.0.1 javmatureporn.click
 127.0.0.1 javmaturexxx.click
 127.0.0.1 javmenu.app
 127.0.0.1 javmenu.click
 127.0.0.1 javmenu.com
+127.0.0.1 javmenu.cyou
 127.0.0.1 javmenu.life
 127.0.0.1 javmenu.link
 127.0.0.1 javmenu.live
@@ -46559,7 +46282,6 @@
 127.0.0.1 javvids.com
 127.0.0.1 javvids.net
 127.0.0.1 javvmoi.xyz
-127.0.0.1 javwifetube.website
 127.0.0.1 javwind.com
 127.0.0.1 javwine.shop
 127.0.0.1 javwow.com
@@ -46666,7 +46388,6 @@
 127.0.0.1 jecontacte.com
 127.0.0.1 jeedoo.com
 127.0.0.1 jeevmangal.com
-127.0.0.1 jefeindio.com
 127.0.0.1 jeffsmodels.com
 127.0.0.1 jefftube.net
 127.0.0.1 jehih2z.xyz
@@ -46815,7 +46536,6 @@
 127.0.0.1 jetztflirten-de.click
 127.0.0.1 jetztlive.com
 127.0.0.1 jeune-gay.fr
-127.0.0.1 jeune-julie.com
 127.0.0.1 jeuneetsexy.fr
 127.0.0.1 jeux-porno.b-cdn.net
 127.0.0.1 jeuxporno.eu
@@ -46905,8 +46625,6 @@
 127.0.0.1 jipinvipimage.com
 127.0.0.1 jiriruzek.net
 127.0.0.1 jisexiazai.com
-127.0.0.1 jisoocute.info
-127.0.0.1 jisoocutegirl.com
 127.0.0.1 jissbon.com
 127.0.0.1 jiu8898.com
 127.0.0.1 jiuaiav.vip
@@ -47223,7 +46941,6 @@
 127.0.0.1 joyfun.ai
 127.0.0.1 joygroup.jp
 127.0.0.1 joyhome.my
-127.0.0.1 joyhousex.com
 127.0.0.1 joyking.kr
 127.0.0.1 joyland.ai
 127.0.0.1 joyland.eu
@@ -47286,12 +47003,12 @@
 127.0.0.1 jpornaccess.com
 127.0.0.1 jporno.pro
 127.0.0.1 jpporn.net
+127.0.0.1 jpporn.pro
 127.0.0.1 jppornstars.com
 127.0.0.1 jppornvideo.com
 127.0.0.1 jppornxxx.pro
 127.0.0.1 jpsex-xxx.com
 127.0.0.1 jpsex24.com
-127.0.0.1 jpsft.com
 127.0.0.1 jpsfu.com
 127.0.0.1 jpshavers.com
 127.0.0.1 jpshemale.com
@@ -47311,6 +47028,7 @@
 127.0.0.1 jqty0755.com
 127.0.0.1 jrants.com
 127.0.0.1 jrgirls.pw
+127.0.0.1 jrjx999.com
 127.0.0.1 jrpop.com
 127.0.0.1 jrvids.com
 127.0.0.1 jrvidsx.top
@@ -47341,7 +47059,6 @@
 127.0.0.1 judgesweet.xyz
 127.0.0.1 judgmentanalyze.xyz
 127.0.0.1 judgmentcanal.xyz
-127.0.0.1 judh.mom
 127.0.0.1 judicialoverhaul.org
 127.0.0.1 judithmphotography.com
 127.0.0.1 juedgemem.de
@@ -47615,7 +47332,6 @@
 127.0.0.1 jwwxx.pics
 127.0.0.1 jxmjyl.com
 127.0.0.1 jxnlgh.com
-127.0.0.1 jxporn.biz
 127.0.0.1 jxporn.net
 127.0.0.1 jxporni.cloud
 127.0.0.1 jxsenmu.com
@@ -47634,7 +47350,6 @@
 127.0.0.1 jzcjwl.com
 127.0.0.1 jzdh.cc
 127.0.0.1 jzeyuhw.cn
-127.0.0.1 jzfbs.top
 127.0.0.1 jzzo.com
 127.0.0.1 k-beautydermatech.com
 127.0.0.1 k-beautymalta.com
@@ -47712,7 +47427,6 @@
 127.0.0.1 kagizmanescortadresi.xyz
 127.0.0.1 kaguragames.com
 127.0.0.1 kaguyahonpo.com
-127.0.0.1 kah279.com
 127.0.0.1 kah783.com
 127.0.0.1 kahanisex.net
 127.0.0.1 kahfguard.com
@@ -47872,7 +47586,6 @@
 127.0.0.1 kanliao18.com
 127.0.0.1 kanliao20.cyou
 127.0.0.1 kanliao20.net
-127.0.0.1 kanliao20i.cloud
 127.0.0.1 kanliao25.com
 127.0.0.1 kanliao26.com
 127.0.0.1 kanliao27.com
@@ -47928,6 +47641,7 @@
 127.0.0.1 kanyingw.com
 127.0.0.1 kanzenin.info
 127.0.0.1 kanzhun.com
+127.0.0.1 kaopuma.com.cn
 127.0.0.1 kaotic.com
 127.0.0.1 kapimdanal.com
 127.0.0.1 kaplog.com
@@ -48233,12 +47947,12 @@
 127.0.0.1 kelshustlerecords.com
 127.0.0.1 keltainenruusu.fi
 127.0.0.1 kelv47.xyz
-127.0.0.1 kelyana.com
 127.0.0.1 kemalgaya.com
 127.0.0.1 kemerescortgo.xyz
 127.0.0.1 kemerescortkim.xyz
 127.0.0.1 kemono.cr
 127.0.0.1 kemono.party
+127.0.0.1 kempercm.com
 127.0.0.1 kenbutterworth.org
 127.0.0.1 kendra-sunderland.com
 127.0.0.1 kendrajames.com
@@ -48320,6 +48034,7 @@
 127.0.0.1 khg276.com
 127.0.0.1 khkk32.com
 127.0.0.1 khkk33.com
+127.0.0.1 khloekay.xxx
 127.0.0.1 khm526.com
 127.0.0.1 khopal.com
 127.0.0.1 khosex.cc
@@ -49038,7 +48753,6 @@
 127.0.0.1 korea-beauty.info
 127.0.0.1 koreabeautyritual.com
 127.0.0.1 koreagayporn.store
-127.0.0.1 koreagirlsex.site
 127.0.0.1 koreamilftube.online
 127.0.0.1 korean-bj-legend.com
 127.0.0.1 koreanamateurclips.site
@@ -49267,7 +48981,6 @@
 127.0.0.1 kuhuaihuai.org
 127.0.0.1 kuhumov.cc
 127.0.0.1 kujitv.cc
-127.0.0.1 kukkka.com
 127.0.0.1 kuklanvt.info
 127.0.0.1 kukuruyo.com
 127.0.0.1 kulis8.com
@@ -49336,7 +49049,6 @@
 127.0.0.1 kw-unpretei.com
 127.0.0.1 kwentongmalilibog.blogspot.com
 127.0.0.1 kwicktug.com
-127.0.0.1 kwikiai.com
 127.0.0.1 kwiky.com
 127.0.0.1 kwikylive.com
 127.0.0.1 kwvprfcr.xyz
@@ -49344,6 +49056,7 @@
 127.0.0.1 kxsex.com
 127.0.0.1 kxx7777.com
 127.0.0.1 kxyx365.cn
+127.0.0.1 ky020.com
 127.0.0.1 ky38m.com
 127.0.0.1 kya98.com
 127.0.0.1 kyawgyi.com
@@ -49439,7 +49152,6 @@
 127.0.0.1 lacymate.com
 127.0.0.1 ladama-escort.ch
 127.0.0.1 ladanceducul.fr
-127.0.0.1 ladatube.com
 127.0.0.1 laddraperydesigns.com
 127.0.0.1 ladies-anzeigen.com
 127.0.0.1 ladies-cdn.de
@@ -49782,7 +49494,6 @@
 127.0.0.1 lamianx.com
 127.0.0.1 lamor.nl
 127.0.0.1 lamosqueperra.blogspot.com
-127.0.0.1 lamosslady.com
 127.0.0.1 lampshadelaj.gay
 127.0.0.1 lamsasiancuisinekildare.com
 127.0.0.1 lana-andersson.ch
@@ -49804,7 +49515,6 @@
 127.0.0.1 landladyinfravertex.com
 127.0.0.1 landladyrealty.com
 127.0.0.1 landladyrealtyandauction.com
-127.0.0.1 landlifeloveart.com
 127.0.0.1 landofvenus.com
 127.0.0.1 landsex.top
 127.0.0.1 landsmb.ru
@@ -50024,7 +49734,6 @@
 127.0.0.1 latinasof.com
 127.0.0.1 latinaspy.com
 127.0.0.1 latinassbigbutt.com
-127.0.0.1 latinasurveys.com
 127.0.0.1 latinateam.com
 127.0.0.1 latinateenanal.com
 127.0.0.1 latinateenhardcoreanalpussyfuck.blogspot.com
@@ -50034,7 +49743,6 @@
 127.0.0.1 latinatubehd.com
 127.0.0.1 latinawayfi.com
 127.0.0.1 latinawomennetwork.com
-127.0.0.1 latinawomensnetwork.xyz
 127.0.0.1 latinaxxx.fun
 127.0.0.1 latinboyz.com
 127.0.0.1 latinboyz.webcam
@@ -50598,6 +50306,7 @@
 127.0.0.1 lesbianza.com
 127.0.0.1 lesbiemates.com
 127.0.0.1 lesbify.com
+127.0.0.1 lesbigays.net
 127.0.0.1 lesbigo.com
 127.0.0.1 lesbihd.com
 127.0.0.1 lesbiosity.com
@@ -50687,6 +50396,7 @@
 127.0.0.1 letmejerk.net
 127.0.0.1 letmejizz.co
 127.0.0.1 letmejizz.com
+127.0.0.1 letonneaudessaveurs.com
 127.0.0.1 letoxlatinaled.com
 127.0.0.1 lets-casual-dating.com
 127.0.0.1 lets-porn.com
@@ -50703,7 +50413,6 @@
 127.0.0.1 letspanks.xyz
 127.0.0.1 letspopsweets.com
 127.0.0.1 letsporn.com
-127.0.0.1 letsporn.de
 127.0.0.1 letspostit.com
 127.0.0.1 letstalkcelebrityriver.com
 127.0.0.1 letstalksex.net
@@ -50805,6 +50514,7 @@
 127.0.0.1 lezkey.com
 127.0.0.1 lezkiss.com
 127.0.0.1 lezlezlez.com
+127.0.0.1 lezmate.com
 127.0.0.1 lezpoo.com
 127.0.0.1 lezporno.com
 127.0.0.1 lezzietown.com
@@ -50903,7 +50613,6 @@
 127.0.0.1 liens-sexe.com
 127.0.0.1 liens2sexe.com
 127.0.0.1 liensdecul.com
-127.0.0.1 liensdeq.com
 127.0.0.1 liesexasian.com
 127.0.0.1 lieux.sex
 127.0.0.1 lieuxcoquins.fr
@@ -50994,7 +50703,6 @@
 127.0.0.1 lilcandy.com
 127.0.0.1 lilcocks.com
 127.0.0.1 lildickens.com
-127.0.0.1 lildickensdonuts.com
 127.0.0.1 lilfucks.com
 127.0.0.1 lilgirlpunishment.blogspot.com
 127.0.0.1 lilhumpers.com
@@ -51066,9 +50774,9 @@
 127.0.0.1 lineaseroticas.org
 127.0.0.1 lineaseroticas.tv
 127.0.0.1 lineebollenti.it
-127.0.0.1 lineedohlovers.com
 127.0.0.1 lineparkinglotstripingtucson.com
 127.0.0.1 lineporn.net
+127.0.0.1 lingayatboarding.org
 127.0.0.1 lingbokep.com
 127.0.0.1 lingerie-beauties.com
 127.0.0.1 lingerie-supplies.com
@@ -51120,6 +50828,7 @@
 127.0.0.1 linknude.com
 127.0.0.1 linkooerdoll.com
 127.0.0.1 linkparty.info
+127.0.0.1 linkporn.net
 127.0.0.1 linkpornhub.com
 127.0.0.1 links07.com
 127.0.0.1 links18.com
@@ -51183,7 +50892,6 @@
 127.0.0.1 listoffreepornsites.com
 127.0.0.1 listofporn.com
 127.0.0.1 listofsexcams.com
-127.0.0.1 listporn.net
 127.0.0.1 listporn.top
 127.0.0.1 listporno.com
 127.0.0.1 listripple.com
@@ -51194,7 +50902,6 @@
 127.0.0.1 literotic.com
 127.0.0.1 literotica.com
 127.0.0.1 literotica.net
-127.0.0.1 literoticavo.com
 127.0.0.1 literoticavod.com
 127.0.0.1 literoticon.net
 127.0.0.1 litesexstories.com
@@ -51487,7 +51194,6 @@
 127.0.0.1 livejaxxx.com
 127.0.0.1 livejessamin.com
 127.0.0.1 livejetzt.com
-127.0.0.1 livejmn.com
 127.0.0.1 livekrida.com
 127.0.0.1 livelifeinanalog.com
 127.0.0.1 livelove-miami.com
@@ -51509,6 +51215,7 @@
 127.0.0.1 livenastya.com
 127.0.0.1 livenaughtycam.com
 127.0.0.1 livenude.be
+127.0.0.1 livenude.com
 127.0.0.1 livenude.one
 127.0.0.1 livenude.porn
 127.0.0.1 livenude.xxx
@@ -51602,7 +51309,6 @@
 127.0.0.1 livesexagent.com
 127.0.0.1 livesexai.org
 127.0.0.1 livesexaian.com
-127.0.0.1 livesexaiing.com
 127.0.0.1 livesexarena.com
 127.0.0.1 livesexasian.com
 127.0.0.1 livesexasiancams.com
@@ -51651,6 +51357,7 @@
 127.0.0.1 livesexchatinc.com
 127.0.0.1 livesexchatusa.com
 127.0.0.1 livesexcontact.online
+127.0.0.1 livesexdate.com
 127.0.0.1 livesexe.xyz
 127.0.0.1 livesexecam.net
 127.0.0.1 livesexfans.org
@@ -52044,7 +51751,6 @@
 127.0.0.1 longtwinksex.click
 127.0.0.1 longxxxfilms.com
 127.0.0.1 longxxxporn.com
-127.0.0.1 lonilegend.net
 127.0.0.1 lonto18.com
 127.0.0.1 lontv.cc
 127.0.0.1 lontv.mobi
@@ -52372,7 +52078,6 @@
 127.0.0.1 lovedollcompass.com
 127.0.0.1 lovedolltorso.com
 127.0.0.1 lovedonnamarie.com
-127.0.0.1 lovedontlivehereanymore.com
 127.0.0.1 lovedrafthq.com
 127.0.0.1 lovedream.online
 127.0.0.1 lovedreamer.com
@@ -52464,7 +52169,6 @@
 127.0.0.1 lovehub.com
 127.0.0.1 lovehubmilano.com
 127.0.0.1 loveiamliving.com
-127.0.0.1 loveiloilo.com
 127.0.0.1 loveimmersion.xyz
 127.0.0.1 loveinactioncambodia.com
 127.0.0.1 loveinberea.com
@@ -52481,7 +52185,6 @@
 127.0.0.1 loveinlayersdesserts.com
 127.0.0.1 loveinnewport.com
 127.0.0.1 loveinspanglish.com
-127.0.0.1 loveinspiredbylove.com
 127.0.0.1 loveinthebody.com
 127.0.0.1 loveinthehillsrp.com
 127.0.0.1 loveisfurever.com
@@ -52504,7 +52207,6 @@
 127.0.0.1 lovejournalist.xyz
 127.0.0.1 lovejovee.org
 127.0.0.1 lovejoychiromedspa.com
-127.0.0.1 lovejoydiaries.com
 127.0.0.1 lovejuice.xyz
 127.0.0.1 lovekoala.com
 127.0.0.1 lovelab.ai
@@ -52837,7 +52539,6 @@
 127.0.0.1 lovespace.ua
 127.0.0.1 lovespells-psychicmastervasudev.com
 127.0.0.1 lovespells-psychicsaiganesh.com
-127.0.0.1 lovespellsforyou.com
 127.0.0.1 lovespiralsdownwards.info
 127.0.0.1 lovesponsor.xyz
 127.0.0.1 lovespurt.xyz
@@ -52990,7 +52691,6 @@
 127.0.0.1 lowbudgetamandavagina.com
 127.0.0.1 lowbudgetsex.com
 127.0.0.1 lowbudgetvagina.biz
-127.0.0.1 lowbudgetvaginaamanda.com
 127.0.0.1 lowbudgetvaginas.com
 127.0.0.1 lowcountryisforlovers.com
 127.0.0.1 lowenfeld.org
@@ -53025,11 +52725,9 @@
 127.0.0.1 lturl.net
 127.0.0.1 lu-angea.com
 127.0.0.1 lu.scio.us
-127.0.0.1 lu991.live
 127.0.0.1 lu992.live
 127.0.0.1 luanaleokalem.com
 127.0.0.1 luanalopesraizes.com
-127.0.0.1 luangtaboonma.com
 127.0.0.1 luanlun.org
 127.0.0.1 luanlunnver01.cfd
 127.0.0.1 luanxv.com
@@ -53048,6 +52746,7 @@
 127.0.0.1 lucasporn.com
 127.0.0.1 lucasraunch.com
 127.0.0.1 lucidflix.com
+127.0.0.1 lucie-sexyblog.com
 127.0.0.1 luciesex.com
 127.0.0.1 luciesex3.blog
 127.0.0.1 lucifer.com
@@ -53065,7 +52764,6 @@
 127.0.0.1 luckyandfriendschicago.com
 127.0.0.1 luckybutterapothecary.com
 127.0.0.1 luckycatbkk.com
-127.0.0.1 luckycrush.com
 127.0.0.1 luckycrush.live
 127.0.0.1 luckycums.com
 127.0.0.1 luckyescorts.co.in
@@ -53125,6 +52823,7 @@
 127.0.0.1 lukespankley.com
 127.0.0.1 lukespov.com
 127.0.0.1 lukespov.vip
+127.0.0.1 lukessfriends.com
 127.0.0.1 lukisex.com
 127.0.0.1 lulapink.pl
 127.0.0.1 lulaporn.blog
@@ -53193,6 +52892,7 @@
 127.0.0.1 luscio.jp
 127.0.0.1 luscious.net
 127.0.0.1 lusciouslopez.net
+127.0.0.1 lush-animeporn.com
 127.0.0.1 lushense.com
 127.0.0.1 lushfreeporn.com
 127.0.0.1 lushpalace.com
@@ -53216,6 +52916,7 @@
 127.0.0.1 lustagentur.ch
 127.0.0.1 lustalluria.com
 127.0.0.1 lustant.com
+127.0.0.1 lustbang.com
 127.0.0.1 lustbb.com
 127.0.0.1 lustbed.com
 127.0.0.1 lustbulb.com
@@ -53390,6 +53091,7 @@
 127.0.0.1 luxxx.co
 127.0.0.1 luxxx.hu
 127.0.0.1 luxxx.me
+127.0.0.1 luxyescort.com
 127.0.0.1 luyilume.com
 127.0.0.1 luzern-sex.ch
 127.0.0.1 luzernmodels.ch
@@ -53400,7 +53102,6 @@
 127.0.0.1 lx9x.net
 127.0.0.1 lxax.com
 127.0.0.1 lxpop.com
-127.0.0.1 lxsrb.com
 127.0.0.1 lxtube.com
 127.0.0.1 lxxl.tv
 127.0.0.1 lxxlx.com
@@ -53423,8 +53124,8 @@
 127.0.0.1 lynxxx.com
 127.0.0.1 lyssahumana.blogspot.com
 127.0.0.1 lystbz.com
-127.0.0.1 lytinis.site
 127.0.0.1 lytsex.com
+127.0.0.1 lyxcjsjt.com
 127.0.0.1 lyzlovecxt.xyz
 127.0.0.1 lzpco.com
 127.0.0.1 lzzos7clo5.execute-api.us-east-1.amazonaws.com
@@ -53438,6 +53139,7 @@
 127.0.0.1 m-otokom.com
 127.0.0.1 m-porn.xxx
 127.0.0.1 m-pornhub.com
+127.0.0.1 m-porns.com
 127.0.0.1 m-rouge.com
 127.0.0.1 m-s-capa.com
 127.0.0.1 m-s.gr
@@ -53571,7 +53273,6 @@
 127.0.0.1 madou18h.com
 127.0.0.1 madou365.cc
 127.0.0.1 madou91.live
-127.0.0.1 madoui.cloud
 127.0.0.1 madoujingpin.com.cn
 127.0.0.1 madoujukan-app.cn
 127.0.0.1 madouplus.com
@@ -53698,9 +53399,7 @@
 127.0.0.1 mailloveok.com
 127.0.0.1 mailnow.idv.tw
 127.0.0.1 mailorderbrides.net
-127.0.0.1 mailordergirlfriend.net
 127.0.0.1 mailovedoll.com
-127.0.0.1 mailovibeauty.com
 127.0.0.1 mailsonjacobpsicanalista.com
 127.0.0.1 mailysweetcloud.com
 127.0.0.1 main-xxxvideos.com
@@ -53865,7 +53564,6 @@
 127.0.0.1 malefreegayporn.com
 127.0.0.1 malefuckvideo.store
 127.0.0.1 malegayvideo.store
-127.0.0.1 malehotjapan.casa
 127.0.0.1 malehotmovies.com
 127.0.0.1 malejapanesxxx.store
 127.0.0.1 malelivechat.com
@@ -53910,7 +53608,6 @@
 127.0.0.1 malluporn.center
 127.0.0.1 malluporn.city
 127.0.0.1 malluporn.digital
-127.0.0.1 malluporn.live
 127.0.0.1 malluporn.media
 127.0.0.1 malluporn.mobi
 127.0.0.1 malluporn.mom
@@ -54003,7 +53700,6 @@
 127.0.0.1 manamaescorts.com
 127.0.0.1 manaraw.art
 127.0.0.1 manassfuck.com
-127.0.0.1 manateelivecam.com
 127.0.0.1 manavgatcokescort.com
 127.0.0.1 manavgatescort.xyz
 127.0.0.1 manavgatescortadresi.xyz
@@ -54099,7 +53795,6 @@
 127.0.0.1 mangalathopticals.com
 127.0.0.1 mangalbhatujjain.com
 127.0.0.1 mangaldoshpujaexpertinujjain.com
-127.0.0.1 mangaldwar.com
 127.0.0.1 mangalear.blog
 127.0.0.1 mangalearning.xyz
 127.0.0.1 mangaleek.com
@@ -54176,12 +53871,10 @@
 127.0.0.1 mangaworldadult.net
 127.0.0.1 mangay.click
 127.0.0.1 mangayaoi.net
-127.0.0.1 mangayoku.site
 127.0.0.1 mangayugen.com
 127.0.0.1 mangayy.com
 127.0.0.1 mangazavr.ru
 127.0.0.1 mangazoneth.com
-127.0.0.1 mangero.xyz
 127.0.0.1 mango57.com
 127.0.0.1 mangocam.club
 127.0.0.1 mangohdporno.com
@@ -54555,6 +54248,7 @@
 127.0.0.1 massageporn.net
 127.0.0.1 massageporn.top
 127.0.0.1 massageporno.fr
+127.0.0.1 massagepornsex.com
 127.0.0.1 massagepornx.com
 127.0.0.1 massagerepublic.com
 127.0.0.1 massagerepublic.tk
@@ -55203,7 +54897,6 @@
 127.0.0.1 maturewebcams.nl
 127.0.0.1 matureweekdays.com
 127.0.0.1 maturewifefuck.com
-127.0.0.1 maturewifefucker.com
 127.0.0.1 maturewifes.net
 127.0.0.1 maturewifeshare.com
 127.0.0.1 maturewildwomen.com
@@ -55379,7 +55072,6 @@
 127.0.0.1 mb-redshoes.com
 127.0.0.1 mbbg.space
 127.0.0.1 mbbg.store
-127.0.0.1 mbdh.mom
 127.0.0.1 mbeautyizmir.com
 127.0.0.1 mbhstudios.com
 127.0.0.1 mbqjs868.com
@@ -55414,7 +55106,6 @@
 127.0.0.1 mddhw.com
 127.0.0.1 mddhx.com
 127.0.0.1 mdeebeautysignaturesalonsuites.com
-127.0.0.1 mdgwi.cloud
 127.0.0.1 mdh-pornos.com
 127.0.0.1 mdh.to
 127.0.0.1 mdhcdn.com
@@ -55422,7 +55113,6 @@
 127.0.0.1 mdhstreams.com
 127.0.0.1 mdir.cc
 127.0.0.1 mdksex.com
-127.0.0.1 mdnytsly.com
 127.0.0.1 mdporn.com
 127.0.0.1 mdqp.itch.io
 127.0.0.1 mdsdh.com
@@ -55486,7 +55176,6 @@
 127.0.0.1 mediumanalytics.xyz
 127.0.0.1 medpracticeanalytics.com
 127.0.0.1 medsexpress.shop
-127.0.0.1 medspaaffairs.com
 127.0.0.1 medspadynasty.com
 127.0.0.1 medusadildo.com
 127.0.0.1 medusadirtybuns.com
@@ -55718,7 +55407,6 @@
 127.0.0.1 meikyu-tsuma.com
 127.0.0.1 meili9.com
 127.0.0.1 meilianbeauty.com
-127.0.0.1 meilleur-site-bdsm.info
 127.0.0.1 meilleurdusexe.com
 127.0.0.1 meilleurpornos.com
 127.0.0.1 meilleursjeuxporno.fr
@@ -55775,7 +55463,6 @@
 127.0.0.1 melarapex-tw.com
 127.0.0.1 melaviglia.com
 127.0.0.1 melayuescortkl.com
-127.0.0.1 melblife.com
 127.0.0.1 melbournecocktailweekend.com
 127.0.0.1 meldavi-beauty.com
 127.0.0.1 melesthetique.com
@@ -55971,6 +55658,7 @@
 127.0.0.1 mestresadic.com.br
 127.0.0.1 mestrip.com
 127.0.0.1 mesudoreidaisuki.com
+127.0.0.1 mesum69.org
 127.0.0.1 met-art.com
 127.0.0.1 met-arti.com
 127.0.0.1 met-erotica.com
@@ -56119,7 +55807,6 @@
 127.0.0.1 michaeltodd-beauty.com
 127.0.0.1 michealdollson.store
 127.0.0.1 michehot.blogspot.com
-127.0.0.1 michellebeautylead.com
 127.0.0.1 michellesbouquet.com
 127.0.0.1 michellethorne.co.uk
 127.0.0.1 michellethornexxxposed.com
@@ -56358,7 +56045,6 @@
 127.0.0.1 milffindr.org
 127.0.0.1 milffindrchat.org
 127.0.0.1 milffoton.com
-127.0.0.1 milffox.co
 127.0.0.1 milffox.com
 127.0.0.1 milffox.mobi
 127.0.0.1 milffuck.fun
@@ -56391,7 +56077,6 @@
 127.0.0.1 milfixxx.com
 127.0.0.1 milfjam.com
 127.0.0.1 milfjerk.com
-127.0.0.1 milfjungle.com
 127.0.0.1 milfkiss.com
 127.0.0.1 milfkontakte.org
 127.0.0.1 milfladypics.com
@@ -56445,7 +56130,6 @@
 127.0.0.1 milfotube.com
 127.0.0.1 milfover50.fun
 127.0.0.1 milfoverload.net
-127.0.0.1 milfpaysites.com
 127.0.0.1 milfpics.net
 127.0.0.1 milfpicsarchive.com
 127.0.0.1 milfpicsclub.com
@@ -56552,7 +56236,6 @@
 127.0.0.1 milfsgame.com
 127.0.0.1 milfsgilfsplus.com
 127.0.0.1 milfsinyourneighborhood.com
-127.0.0.1 milfslayerhats.com
 127.0.0.1 milfslocal.com
 127.0.0.1 milfslut.com
 127.0.0.1 milfsmanifesto.org
@@ -56686,6 +56369,7 @@
 127.0.0.1 milkyteenboys.com
 127.0.0.1 milkyvideo.com
 127.0.0.1 millenniallifehacker.com
+127.0.0.1 millennialsexperts.com
 127.0.0.1 millenniumdolls.com
 127.0.0.1 milliol.com
 127.0.0.1 millionairedatingplanet.com
@@ -56697,7 +56381,6 @@
 127.0.0.1 millybeautycounter.com
 127.0.0.1 milovana.com
 127.0.0.1 milpasiones.com
-127.0.0.1 milsimbizarre.com
 127.0.0.1 miman.jp
 127.0.0.1 mimaslutongbahay.com
 127.0.0.1 mimeitv.com
@@ -56877,6 +56560,7 @@
 127.0.0.1 missdipika.com
 127.0.0.1 missdx.info
 127.0.0.1 missed-encounters.com
+127.0.0.1 misses-xxx.com
 127.0.0.1 missestelle.ch
 127.0.0.1 missex.lol
 127.0.0.1 missfemdom.li
@@ -57011,7 +56695,6 @@
 127.0.0.1 mistressofmindfuck.co
 127.0.0.1 mistressregina.com
 127.0.0.1 mistressrola.com
-127.0.0.1 mistresssloanesinclair.com
 127.0.0.1 mistresssusi.com
 127.0.0.1 mistresssusi.live
 127.0.0.1 mistresst.net
@@ -57027,7 +56710,6 @@
 127.0.0.1 mistrezz.ai
 127.0.0.1 mistripk.com
 127.0.0.1 mistripple.com
-127.0.0.1 mistydynastydtc.com
 127.0.0.1 mistykolkata.com
 127.0.0.1 mistylovelace.com
 127.0.0.1 mitaku.net
@@ -57564,6 +57246,7 @@
 127.0.0.1 momo1007.com
 127.0.0.1 momoiroadult.com
 127.0.0.1 momojob.net
+127.0.0.1 momon-ga.com
 127.0.0.1 momonga-km.com
 127.0.0.1 momoniji.com
 127.0.0.1 momoporn.com
@@ -57745,7 +57428,6 @@
 127.0.0.1 monikapandey.com
 127.0.0.1 monikatalwar.com
 127.0.0.1 monikatiwari.in
-127.0.0.1 monikavesela.fr
 127.0.0.1 monitoringwife.xyz
 127.0.0.1 moniturbate.com
 127.0.0.1 monkeyanimalporn.com
@@ -57834,7 +57516,6 @@
 127.0.0.1 moresexvideo.com
 127.0.0.1 moreshemales.com
 127.0.0.1 moresunny.com
-127.0.0.1 morethanalabel.info
 127.0.0.1 morethannylons.com
 127.0.0.1 morethanteens.com
 127.0.0.1 morette.mom
@@ -57876,6 +57557,7 @@
 127.0.0.1 moshiduma.com
 127.0.0.1 moshimosh.ai
 127.0.0.1 mosiwang.com
+127.0.0.1 moskva-sex.com
 127.0.0.1 moskva.sex
 127.0.0.1 mossflower.com
 127.0.0.1 most.lv
@@ -58069,8 +57751,6 @@
 127.0.0.1 mrdeepfakes.xyz
 127.0.0.1 mrds.lat
 127.0.0.1 mrds66.com
-127.0.0.1 mrds66i.cloud
-127.0.0.1 mrdski.cloud
 127.0.0.1 mrforeskin.com
 127.0.0.1 mrgay.click
 127.0.0.1 mrgay.com
@@ -58081,7 +57761,6 @@
 127.0.0.1 mrhotter.newgrounds.com
 127.0.0.1 mrindianporn.com
 127.0.0.1 mrjav.net
-127.0.0.1 mrjerkson.com
 127.0.0.1 mrldoll.com
 127.0.0.1 mrldolls.com
 127.0.0.1 mrlemonade.xxx
@@ -58251,6 +57930,7 @@
 127.0.0.1 muchohentai.tv
 127.0.0.1 muchoporno.xxx
 127.0.0.1 mudaijp.com
+127.0.0.1 mudak.net
 127.0.0.1 mudanzastangamanga.com
 127.0.0.1 muffia.com
 127.0.0.1 muffin-soft.jp
@@ -58399,7 +58079,6 @@
 127.0.0.1 muschiporn.com
 127.0.0.1 muschis.cc
 127.0.0.1 muschitube.com
-127.0.0.1 muscleasianboystube.sbs
 127.0.0.1 muscleboners.com
 127.0.0.1 musclebulls.sex
 127.0.0.1 musclebulls.xxx
@@ -58451,7 +58130,6 @@
 127.0.0.1 muskdynasty.com
 127.0.0.1 muslimdatingplanet.com
 127.0.0.1 muslims.mom
-127.0.0.1 musoft.mom
 127.0.0.1 mustangranchbrothel.com
 127.0.0.1 mustaquico.blog
 127.0.0.1 mustardporn.com
@@ -58479,6 +58157,7 @@
 127.0.0.1 muyzorras.xxx
 127.0.0.1 muyzorrasx.com
 127.0.0.1 mv.health
+127.0.0.1 mv660.com
 127.0.0.1 mvflx.cn
 127.0.0.1 mvg.jp
 127.0.0.1 mvideoporno.xxx
@@ -58555,7 +58234,6 @@
 127.0.0.1 myadultdir.com
 127.0.0.1 myadultreviews.com
 127.0.0.1 myadultstar.com
-127.0.0.1 myaffairsonline.com
 127.0.0.1 myafterglowbeauty.com
 127.0.0.1 myagedmatures.com
 127.0.0.1 myaibabes.com
@@ -58639,7 +58317,6 @@
 127.0.0.1 myboobsite.com
 127.0.0.1 myboobsuncensored.com
 127.0.0.1 myboobunny.com
-127.0.0.1 myboyfriendband.com
 127.0.0.1 myboyfriendtv.cc
 127.0.0.1 mybrides.net
 127.0.0.1 mybro.tv
@@ -58912,6 +58589,7 @@
 127.0.0.1 mygrannypics.info
 127.0.0.1 mygrannyporn.com
 127.0.0.1 mygrannysattic.com
+127.0.0.1 mygreatworld.com
 127.0.0.1 myhairygirls.net
 127.0.0.1 myhairylady.com
 127.0.0.1 myhairyteen.com
@@ -59228,6 +58906,7 @@
 127.0.0.1 mysexycamera.com
 127.0.0.1 mysexycouple.com
 127.0.0.1 mysexydivya.com
+127.0.0.1 mysexyebook.com
 127.0.0.1 mysexyjasmine.com
 127.0.0.1 mysexylily.com
 127.0.0.1 mysexymatures.com
@@ -59278,7 +58957,6 @@
 127.0.0.1 mysweetonlinecompany.com
 127.0.0.1 mysweetrage.com
 127.0.0.1 mysweetsiri.com
-127.0.0.1 mysweetspot.org
 127.0.0.1 mysweetvickie.com
 127.0.0.1 mysweetvida.org
 127.0.0.1 mytaboo.net
@@ -59752,6 +59430,7 @@
 127.0.0.1 nakonec.com
 127.0.0.1 nakuruhot.com
 127.0.0.1 nakururaha.com
+127.0.0.1 nalwater.com
 127.0.0.1 nameav.com
 127.0.0.1 namethatadporn.com
 127.0.0.1 namethatporn.com
@@ -60226,6 +59905,7 @@
 127.0.0.1 nenyda.com
 127.0.0.1 neo-xclub.org
 127.0.0.1 neoagency.de
+127.0.0.1 neon-webcam.com
 127.0.0.1 neonclub.cz
 127.0.0.1 neonostalgia.com
 127.0.0.1 neonpussy.com
@@ -60310,7 +59990,6 @@
 127.0.0.1 networkpornxxx.com
 127.0.0.1 netxxx.nl
 127.0.0.1 netyda.com
-127.0.0.1 neuedeutschepornos.com
 127.0.0.1 neueporn.com
 127.0.0.1 neuepornofilme.biz
 127.0.0.1 neuerasse.com
@@ -60666,7 +60345,9 @@
 127.0.0.1 ngcc.works
 127.0.0.1 ngejav.pro
 127.0.0.1 ngentub.cc
+127.0.0.1 ngesex.org
 127.0.0.1 ngicliks.com
+127.0.0.1 ngocoks.com
 127.0.0.1 ngoimaurovi.com
 127.0.0.1 ngonsex.com
 127.0.0.1 nguonsex.net
@@ -60976,6 +60657,7 @@
 127.0.0.1 nirbeautyfacebody.com
 127.0.0.1 niren.net.cn
 127.0.0.1 nirvanaliferoyale.com
+127.0.0.1 nirvanaporn.com
 127.0.0.1 nirvanasydney.com.au
 127.0.0.1 nisantasiescort.com
 127.0.0.1 nisantasiescort.vip
@@ -61026,6 +60708,7 @@
 127.0.0.1 njcxsggq.com
 127.0.0.1 njjwjs.com
 127.0.0.1 njpacoop.org
+127.0.0.1 njpaiai.cn
 127.0.0.1 nk-cs.ru
 127.0.0.1 nk-fivestar.com
 127.0.0.1 nk-mermaid.net
@@ -61214,7 +60897,6 @@
 127.0.0.1 norevebeauty.com
 127.0.0.1 norfolkcelebrations.info
 127.0.0.1 norfolksweets.com
-127.0.0.1 norgaybhutan.com
 127.0.0.1 normalanalytics.xyz
 127.0.0.1 normaugustinus.com
 127.0.0.1 norrlandskontakten.se
@@ -61480,7 +61162,6 @@
 127.0.0.1 nsfwyoutube.com
 127.0.0.1 nsg835.com
 127.0.0.1 nsgalleries.com
-127.0.0.1 nshensi.cloud
 127.0.0.1 nsibal.com
 127.0.0.1 nsimg.net
 127.0.0.1 nsladies.de
@@ -61552,7 +61233,6 @@
 127.0.0.1 nude-moon.me
 127.0.0.1 nude-moon.net
 127.0.0.1 nude-moon.org
-127.0.0.1 nude-muse.com
 127.0.0.1 nude-photos.online
 127.0.0.1 nude-pics.net
 127.0.0.1 nude-pics.org
@@ -61947,6 +61627,7 @@
 127.0.0.1 nudevista.tw
 127.0.0.1 nudevista.vip
 127.0.0.1 nudevista.yachts
+127.0.0.1 nudevoyeurpics.net
 127.0.0.1 nudewaxing.com.hk
 127.0.0.1 nudeweb.com
 127.0.0.1 nudewebcam.me
@@ -62200,7 +61881,6 @@
 127.0.0.1 nxxx.one
 127.0.0.1 nxxx.website
 127.0.0.1 nya.one
-127.0.0.1 nyaai.cloud
 127.0.0.1 nyaal.com
 127.0.0.1 nyahentai.one
 127.0.0.1 nyahentai.re
@@ -62239,6 +61919,7 @@
 127.0.0.1 nyloncunts.com
 127.0.0.1 nylondaily.com
 127.0.0.1 nylondolls.com
+127.0.0.1 nylonempire.com
 127.0.0.1 nyloner.com
 127.0.0.1 nylonfeetlove.com
 127.0.0.1 nylongevityweek.com
@@ -62287,7 +61968,6 @@
 127.0.0.1 o-be.com
 127.0.0.1 o-ili-v.ru
 127.0.0.1 o-la.la
-127.0.0.1 o-my.co.uk
 127.0.0.1 o-okan.com
 127.0.0.1 o-ren-group.com
 127.0.0.1 o.school
@@ -62409,7 +62089,6 @@
 127.0.0.1 ofmbusiness.com
 127.0.0.1 ofpins.com
 127.0.0.1 ofporntube.com
-127.0.0.1 ofpornvideos.com
 127.0.0.1 ofreeporn.com
 127.0.0.1 ofsexandlove.com
 127.0.0.1 ofsfreak.com
@@ -62520,7 +62199,6 @@
 127.0.0.1 ok-xxx.com
 127.0.0.1 ok.porn
 127.0.0.1 ok.xxx
-127.0.0.1 okaidoku-kawaraban.com
 127.0.0.1 okanalitik.com
 127.0.0.1 okashinaeste.com
 127.0.0.1 okavdvd.com
@@ -62981,7 +62659,6 @@
 127.0.0.1 onemore-tachikawa.com
 127.0.0.1 onemore.porn
 127.0.0.1 onemorecoming.com
-127.0.0.1 onenesschicago.com
 127.0.0.1 onenewsexpress.com
 127.0.0.1 onenightescort.com
 127.0.0.1 onenightescort.in
@@ -63076,10 +62753,8 @@
 127.0.0.1 onlinematuretube.com
 127.0.0.1 onlinemomtube.com
 127.0.0.1 onlineneha.com
-127.0.0.1 onlineporn-vids.com
 127.0.0.1 onlineporn.stream
 127.0.0.1 onlineporn.tube
-127.0.0.1 onlineporn24.com
 127.0.0.1 onlinepornhub.net
 127.0.0.1 onlineporno.cc
 127.0.0.1 onlineporno.link
@@ -63467,7 +63142,6 @@
 127.0.0.1 ooxxx-porn.online
 127.0.0.1 ooxxx.com
 127.0.0.1 ooxxx.vip
-127.0.0.1 ooxxx.xyz
 127.0.0.1 op4sex.com
 127.0.0.1 opafickmich.com
 127.0.0.1 opaporno.net
@@ -63564,7 +63238,6 @@
 127.0.0.1 oral.sk
 127.0.0.1 oralblow.com
 127.0.0.1 oralhoes.com
-127.0.0.1 oralmedstrips.com
 127.0.0.1 oraloverdose.com
 127.0.0.1 oralporn-videos.com
 127.0.0.1 oralporn.top
@@ -63678,6 +63351,7 @@
 127.0.0.1 orientaljam.com
 127.0.0.1 orientalkink.com
 127.0.0.1 orientalporn.com
+127.0.0.1 orientalpornmov.com
 127.0.0.1 orientalpornzone.com
 127.0.0.1 orientalptv.com
 127.0.0.1 orientalsexmov.com
@@ -63741,7 +63415,6 @@
 127.0.0.1 osreformados.com
 127.0.0.1 osteenassistant.com
 127.0.0.1 osteoporosislady.com
-127.0.0.1 osteoporosislady.info
 127.0.0.1 osteriacattaneo.com
 127.0.0.1 ostlove.com
 127.0.0.1 ostroeporno.com
@@ -63967,7 +63640,6 @@
 127.0.0.1 pacificbeautyandhair.com
 127.0.0.1 pacifickeysbookkeeping.com
 127.0.0.1 pacificolive.com
-127.0.0.1 pack811.com
 127.0.0.1 packagedstories.net
 127.0.0.1 packs.link
 127.0.0.1 packs.today
@@ -64031,7 +63703,6 @@
 127.0.0.1 paintworld.ru
 127.0.0.1 paipancon.com
 127.0.0.1 paipinc.com
-127.0.0.1 paipyixiaxia.icu
 127.0.0.1 pajasentrecolegas.es
 127.0.0.1 pajatube.com
 127.0.0.1 pajeri.com
@@ -64197,7 +63868,6 @@
 127.0.0.1 pantyman.com
 127.0.0.1 pantymoms.com
 127.0.0.1 pantynetwork.com
-127.0.0.1 pantyoffers.com
 127.0.0.1 pantypervert.net
 127.0.0.1 pantypit.com
 127.0.0.1 pantypops.com
@@ -64217,7 +63887,6 @@
 127.0.0.1 papagayaclub.com
 127.0.0.1 papagayosclub.com
 127.0.0.1 papalah.com
-127.0.0.1 papalahi.cloud
 127.0.0.1 papayy.com
 127.0.0.1 paperdollsproductions.com
 127.0.0.1 paperstreetcash.com
@@ -64248,6 +63917,7 @@
 127.0.0.1 paraescorts.com
 127.0.0.1 paragayx.com
 127.0.0.1 parallel-soft.net
+127.0.0.1 parallel57.com
 127.0.0.1 paramhospital.net
 127.0.0.1 paranal.xyz
 127.0.0.1 parantezofis.com
@@ -64287,6 +63957,7 @@
 127.0.0.1 parkplatz-sex.net
 127.0.0.1 parkplatz-treff.biz
 127.0.0.1 parkplatzkartei.com
+127.0.0.1 parkplatzsex-forum.org
 127.0.0.1 parkplatzsex.co
 127.0.0.1 parkplatzsexforum.org
 127.0.0.1 parkplatztreffpunkte.com
@@ -64462,7 +64133,6 @@
 127.0.0.1 pc.tvoe-porno1.click
 127.0.0.1 pc161021.com
 127.0.0.1 pcdognannies.com
-127.0.0.1 pchi.cloud
 127.0.0.1 pcjyj.com
 127.0.0.1 pcmax.jp
 127.0.0.1 pcmccallgirls.com
@@ -64756,6 +64426,7 @@
 127.0.0.1 persiankitty.com
 127.0.0.1 persiansexvideos.com
 127.0.0.1 personalbutton.xyz
+127.0.0.1 personalcams.com
 127.0.0.1 personaldatingagent.com
 127.0.0.1 personalerotics.com
 127.0.0.1 personalescort.ch
@@ -64927,7 +64598,6 @@
 127.0.0.1 phil-flash.com
 127.0.0.1 philadelphiaplaneto.com
 127.0.0.1 philemagazine.com
-127.0.0.1 philipinaladiesporn.site
 127.0.0.1 philippinebargirl.com
 127.0.0.1 philippinecams.com
 127.0.0.1 philippineporn.net
@@ -65002,8 +64672,6 @@
 127.0.0.1 phimsexba.net
 127.0.0.1 phimsexbucu.com
 127.0.0.1 phimsexcafe.com
-127.0.0.1 phimsexchaua.club
-127.0.0.1 phimsexchaua.pro
 127.0.0.1 phimsexchichnhau.net
 127.0.0.1 phimsexchina.co.uk
 127.0.0.1 phimsexchina.net
@@ -65064,7 +64732,6 @@
 127.0.0.1 phimsexhota69.com
 127.0.0.1 phimsexhotae.com
 127.0.0.1 phimsexhotxxx.com
-127.0.0.1 phimsexjav.net
 127.0.0.1 phimsexjav.vip
 127.0.0.1 phimsexkche.top
 127.0.0.1 phimsexlauxanh.com
@@ -65097,7 +64764,6 @@
 127.0.0.1 phimsexsub.sex
 127.0.0.1 phimsexsubs.vip
 127.0.0.1 phimsexsubxxx.com
-127.0.0.1 phimsexsubz.com
 127.0.0.1 phimsexsuong.blog
 127.0.0.1 phimsexsuong3x.net
 127.0.0.1 phimsextapthe.pro
@@ -65149,7 +64815,6 @@
 127.0.0.1 phimsexvietmoa.com
 127.0.0.1 phimsexvietmoi.com
 127.0.0.1 phimsexvietnam.online
-127.0.0.1 phimsexvietnamhd.pro
 127.0.0.1 phimsexvietngon.com
 127.0.0.1 phimsexvietnha.com
 127.0.0.1 phimsexvietnhanh.com
@@ -65194,7 +64859,6 @@
 127.0.0.1 phimsexzz.net
 127.0.0.1 phimvnxx.com
 127.0.0.1 phimvu.app
-127.0.0.1 phimxexx.net
 127.0.0.1 phimxinh.com
 127.0.0.1 phimxsex.com
 127.0.0.1 phimxvideo.com
@@ -65291,7 +64955,6 @@
 127.0.0.1 phxx.cc
 127.0.0.1 phxx.shop
 127.0.0.1 phylms.com
-127.0.0.1 phymsex.pro
 127.0.0.1 phyrexianalterz.com
 127.0.0.1 physicalsianalytics.com
 127.0.0.1 pianbays.cn
@@ -65309,7 +64972,6 @@
 127.0.0.1 picante.com.br
 127.0.0.1 picapple.de
 127.0.0.1 picasso-club.jp
-127.0.0.1 picavideo.com
 127.0.0.1 picawang.com
 127.0.0.1 picazor.com
 127.0.0.1 picazor.to
@@ -65594,6 +65256,7 @@
 127.0.0.1 pinkrocket.top
 127.0.0.1 pinkrozy.com
 127.0.0.1 pinks-kobe.com
+127.0.0.1 pinkseeker.com
 127.0.0.1 pinkseekercams.com
 127.0.0.1 pinksextoy.in
 127.0.0.1 pinksheets.eu
@@ -65705,6 +65368,7 @@
 127.0.0.1 pixeldojo.ai
 127.0.0.1 pixelgamesx.itch.io
 127.0.0.1 pixelgirls.cc
+127.0.0.1 pixelmaniya.com
 127.0.0.1 pixelsingle.xyz
 127.0.0.1 pixhentai.com
 127.0.0.1 pixibb.com
@@ -65877,7 +65541,6 @@
 127.0.0.1 playboyph.com
 127.0.0.1 playboyplus.com
 127.0.0.1 playboyrussia.com
-127.0.0.1 playboytube.com
 127.0.0.1 playboytv.com
 127.0.0.1 playbun.com
 127.0.0.1 playcamlive.com
@@ -65934,6 +65597,7 @@
 127.0.0.1 playporngames.com
 127.0.0.1 playroom.pl
 127.0.0.1 playrotd.com
+127.0.0.1 playsexfilm.com
 127.0.0.1 playsextube.com
 127.0.0.1 playsexvideo.com
 127.0.0.1 playshot.ai
@@ -65976,9 +65640,7 @@
 127.0.0.1 plotitsendit.com
 127.0.0.1 plotlightstudios.com
 127.0.0.1 plotx.info
-127.0.0.1 ploverdwellings.com
 127.0.0.1 ploverlaneworks.com
-127.0.0.1 ploverlawn.com
 127.0.0.1 ploverwatch.com
 127.0.0.1 ploverworks.com
 127.0.0.1 plpl9973.com
@@ -66241,7 +65903,6 @@
 127.0.0.1 porn-clips.video
 127.0.0.1 porn-clips.xyz
 127.0.0.1 porn-comic.com
-127.0.0.1 porn-comic.de
 127.0.0.1 porn-comix.com
 127.0.0.1 porn-comix2.com
 127.0.0.1 porn-cosplay.com
@@ -66491,6 +66152,7 @@
 127.0.0.1 porn2022.biz
 127.0.0.1 porn2024.com
 127.0.0.1 porn2026.com
+127.0.0.1 porn2027.com
 127.0.0.1 porn203.com
 127.0.0.1 porn204.com
 127.0.0.1 porn205.com
@@ -66613,7 +66275,6 @@
 127.0.0.1 porn80s.top
 127.0.0.1 porn87.com
 127.0.0.1 porn87.tv
-127.0.0.1 porn87i.cloud
 127.0.0.1 porn9.info
 127.0.0.1 porn900.com
 127.0.0.1 porn909.com
@@ -67021,7 +66682,6 @@
 127.0.0.1 porncut.ai
 127.0.0.1 porncute.net
 127.0.0.1 porncvd.com
-127.0.0.1 porncvdi.cloud
 127.0.0.1 porncz.com
 127.0.0.1 pornd.cc
 127.0.0.1 pornd.info
@@ -67148,6 +66808,7 @@
 127.0.0.1 porndude.bitbucket.io
 127.0.0.1 porndude.co
 127.0.0.1 porndude.com
+127.0.0.1 porndude.icu
 127.0.0.1 porndude.info
 127.0.0.1 porndude.io
 127.0.0.1 porndude.link
@@ -67476,9 +67137,6 @@
 127.0.0.1 porngay.shop
 127.0.0.1 porngay.site
 127.0.0.1 porngay.skin
-127.0.0.1 porngayanime.store
-127.0.0.1 porngayasia.space
-127.0.0.1 porngayasian.store
 127.0.0.1 porngayasien.casa
 127.0.0.1 porngaybox.click
 127.0.0.1 porngaychaina.space
@@ -67498,7 +67156,6 @@
 127.0.0.1 porngaysexmovies.click
 127.0.0.1 porngaytube.net
 127.0.0.1 porngayvideos.click
-127.0.0.1 porngayxxx.com
 127.0.0.1 porngayxxxmovies.click
 127.0.0.1 porngayxxxvideos.click
 127.0.0.1 porngecko.com
@@ -67585,10 +67242,6 @@
 127.0.0.1 porngutter.com
 127.0.0.1 pornguz.com
 127.0.0.1 porngw.com
-127.0.0.1 pornh.cfd
-127.0.0.1 pornh.mom
-127.0.0.1 pornh.pics
-127.0.0.1 pornh.quest
 127.0.0.1 pornh.sbs
 127.0.0.1 pornh7b.best
 127.0.0.1 pornh7b.com
@@ -67743,7 +67396,6 @@
 127.0.0.1 pornhotlist.com
 127.0.0.1 pornhotmovs.com
 127.0.0.1 pornhotzo.com
-127.0.0.1 pornhouse.asia
 127.0.0.1 pornhouse.me
 127.0.0.1 pornhouse.tv
 127.0.0.1 pornhouseq.com
@@ -67940,7 +67592,6 @@
 127.0.0.1 pornhubs.pro
 127.0.0.1 pornhubs.video
 127.0.0.1 pornhubs.vip
-127.0.0.1 pornhubs.work
 127.0.0.1 pornhubselect.com
 127.0.0.1 pornhubsex.de
 127.0.0.1 pornhubsex.xyz
@@ -68000,7 +67651,6 @@
 127.0.0.1 porniandr.net
 127.0.0.1 porniax.com
 127.0.0.1 pornication.com
-127.0.0.1 pornichetport.com
 127.0.0.1 pornichka.org
 127.0.0.1 pornici.monster
 127.0.0.1 pornicipornici.com
@@ -68010,7 +67660,6 @@
 127.0.0.1 pornid.name
 127.0.0.1 pornid.tv
 127.0.0.1 pornid.xxx
-127.0.0.1 porniere.com
 127.0.0.1 pornify.cc
 127.0.0.1 pornify999.com
 127.0.0.1 pornifyme.com
@@ -68543,7 +68192,6 @@
 127.0.0.1 porno-brazzers.cam
 127.0.0.1 porno-cams.biz
 127.0.0.1 porno-casting.hu
-127.0.0.1 porno-casting.net
 127.0.0.1 porno-cdn.com
 127.0.0.1 porno-chaman.com
 127.0.0.1 porno-chan.com
@@ -68588,7 +68236,6 @@
 127.0.0.1 porno-incest.tv
 127.0.0.1 porno-island.site
 127.0.0.1 porno-izlemesitesi.website
-127.0.0.1 porno-karliki.com
 127.0.0.1 porno-karliki0.top
 127.0.0.1 porno-karliki2.top
 127.0.0.1 porno-kavkaz.top
@@ -68791,7 +68438,6 @@
 127.0.0.1 porno365.gold
 127.0.0.1 porno365.how
 127.0.0.1 porno365.icu
-127.0.0.1 porno365.id
 127.0.0.1 porno365.in
 127.0.0.1 porno365.la
 127.0.0.1 porno365.land
@@ -68819,7 +68465,6 @@
 127.0.0.1 porno365.wine
 127.0.0.1 porno365.work
 127.0.0.1 porno365.xxx
-127.0.0.1 porno365c.ru
 127.0.0.1 porno365hd.xyz
 127.0.0.1 porno365lol.name
 127.0.0.1 porno365love.com
@@ -68871,9 +68516,7 @@
 127.0.0.1 porno366.run
 127.0.0.1 porno366.team
 127.0.0.1 porno366.vip
-127.0.0.1 porno366.work
 127.0.0.1 porno366.world
-127.0.0.1 porno366.wtf
 127.0.0.1 porno367.com
 127.0.0.1 porno38.autos
 127.0.0.1 porno399.shop
@@ -68946,9 +68589,7 @@
 127.0.0.1 porno80te.site
 127.0.0.1 porno80tp.site
 127.0.0.1 porno80tq.site
-127.0.0.1 porno80tu.org
 127.0.0.1 porno80tw.site
-127.0.0.1 porno80ty.site
 127.0.0.1 porno80x.org
 127.0.0.1 porno80xs.online
 127.0.0.1 porno80xs.site
@@ -68970,7 +68611,6 @@
 127.0.0.1 pornoaer.fan
 127.0.0.1 pornoaffe.com
 127.0.0.1 pornoaffe.net
-127.0.0.1 pornoafisha.work
 127.0.0.1 pornoafisha.xyz
 127.0.0.1 pornoafricain.com
 127.0.0.1 pornoafricano.net
@@ -69130,7 +68770,6 @@
 127.0.0.1 pornobrasileiro.vlog.br
 127.0.0.1 pornobrazzers.biz
 127.0.0.1 pornobriz.com
-127.0.0.1 pornobriz.onl
 127.0.0.1 pornobrooke.com
 127.0.0.1 pornobrot.com
 127.0.0.1 pornobudu.cc
@@ -69360,7 +68999,6 @@
 127.0.0.1 pornofilmyhd.pl
 127.0.0.1 pornofilmyonline.info
 127.0.0.1 pornofilmyxxx.cc
-127.0.0.1 pornofinanzas.com
 127.0.0.1 pornofint.com
 127.0.0.1 pornofint.net
 127.0.0.1 pornofisch.com
@@ -69397,7 +69035,6 @@
 127.0.0.1 pornofree.click
 127.0.0.1 pornofree.pro
 127.0.0.1 pornofreetrials.com
-127.0.0.1 pornofreude.com
 127.0.0.1 pornofritze.com
 127.0.0.1 pornofrog.com
 127.0.0.1 pornofucks.com
@@ -69414,7 +69051,6 @@
 127.0.0.1 pornogay.gay
 127.0.0.1 pornogay.ru
 127.0.0.1 pornogay.tv
-127.0.0.1 pornogayanime.shop
 127.0.0.1 pornogaybrasileiro.com
 127.0.0.1 pornogayenvivo.lat
 127.0.0.1 pornogaylatino.com
@@ -69467,7 +69103,9 @@
 127.0.0.1 pornograph.jp
 127.0.0.1 pornographiqueextreme.com
 127.0.0.1 pornographydiscounts.com
+127.0.0.1 pornographystories.com
 127.0.0.1 pornographytaboo.com
+127.0.0.1 pornographyvideos.com
 127.0.0.1 pornogratis.click
 127.0.0.1 pornogratis.com
 127.0.0.1 pornogratis.com.br
@@ -69584,7 +69222,6 @@
 127.0.0.1 pornohype.org
 127.0.0.1 pornohypnosis.com
 127.0.0.1 pornoid.cz
-127.0.0.1 pornoid.eu
 127.0.0.1 pornoimages.de
 127.0.0.1 pornoimages.net
 127.0.0.1 pornoimperia.com
@@ -70199,7 +69836,6 @@
 127.0.0.1 pornospider.com
 127.0.0.1 pornospiele.eu
 127.0.0.1 pornospisok.com
-127.0.0.1 pornostarblog.net
 127.0.0.1 pornostares.click
 127.0.0.1 pornostarfilm.net
 127.0.0.1 pornostars-online.org
@@ -70250,14 +69886,12 @@
 127.0.0.1 pornosveta24.watch
 127.0.0.1 pornosveta24.world
 127.0.0.1 pornosveta7.ru
-127.0.0.1 pornosvetaa.ru
 127.0.0.1 pornoswank.name
 127.0.0.1 pornosweet.com
 127.0.0.1 pornoswing.com
 127.0.0.1 pornosx.world
 127.0.0.1 pornosyp.com
 127.0.0.1 pornosystem.com
-127.0.0.1 pornota.net
 127.0.0.1 pornotable.com
 127.0.0.1 pornotabletka.net
 127.0.0.1 pornotag.com
@@ -70625,7 +70259,6 @@
 127.0.0.1 pornpicsnow.com
 127.0.0.1 pornpicspass.com
 127.0.0.1 pornpicsweb.com
-127.0.0.1 pornpicsxxx.com
 127.0.0.1 pornpicszbvspo.blogspot.com
 127.0.0.1 pornpictures.pro
 127.0.0.1 pornpictureshq.com
@@ -70965,6 +70598,7 @@
 127.0.0.1 pornsok.com
 127.0.0.1 pornsok.info
 127.0.0.1 pornsok.org
+127.0.0.1 pornsoon.com
 127.0.0.1 pornsos-com.ru
 127.0.0.1 pornsos.asia
 127.0.0.1 pornsos.com
@@ -71047,7 +70681,6 @@
 127.0.0.1 pornstars4webcam.com
 127.0.0.1 pornstars4you.com
 127.0.0.1 pornstarsathome.com
-127.0.0.1 pornstarsdirectory.com
 127.0.0.1 pornstarse.com
 127.0.0.1 pornstarsexmagazines.com
 127.0.0.1 pornstarsexplorer.com
@@ -71239,7 +70872,6 @@
 127.0.0.1 porntrex.com
 127.0.0.1 porntrex.hu
 127.0.0.1 porntrex.live
-127.0.0.1 porntrex.makeup
 127.0.0.1 porntrex.porn
 127.0.0.1 porntrex.site
 127.0.0.1 porntrex.skin
@@ -71252,6 +70884,7 @@
 127.0.0.1 pornts.com
 127.0.0.1 porntsunami.com
 127.0.0.1 porntth.com
+127.0.0.1 porntub.com
 127.0.0.1 porntub8k.com
 127.0.0.1 porntube.bet
 127.0.0.1 porntube.cc
@@ -72040,7 +71673,6 @@
 127.0.0.1 powpornhub.xyz
 127.0.0.1 powuta.com
 127.0.0.1 poxren.com
-127.0.0.1 poxuy.ru
 127.0.0.1 poxyu.org
 127.0.0.1 poyopara.com
 127.0.0.1 poza.az
@@ -72060,7 +71692,6 @@
 127.0.0.1 ppornn.com
 127.0.0.1 ppornworks.com
 127.0.0.1 ppp.porn
-127.0.0.1 pppi.cloud
 127.0.0.1 pptube.org
 127.0.0.1 ppxxa.com
 127.0.0.1 ppxxx.top
@@ -72080,6 +71711,7 @@
 127.0.0.1 pragueadults.com
 127.0.0.1 pragueescorts.org
 127.0.0.1 prahabeautyfestival.online
+127.0.0.1 pramanaartharaharja.com
 127.0.0.1 pranalar.com
 127.0.0.1 pranalunaclinic.com
 127.0.0.1 pravdanaroda.info
@@ -72096,7 +71728,6 @@
 127.0.0.1 predicktable.com
 127.0.0.1 predictleadsanalytics.com
 127.0.0.1 prediksihk.beauty
-127.0.0.1 predominantlyai.com
 127.0.0.1 predominantlysi.com
 127.0.0.1 preetarora.in
 127.0.0.1 preeti-patel.com
@@ -72263,14 +71894,12 @@
 127.0.0.1 primalpleasure.com
 127.0.0.1 primaverapetrolera.com
 127.0.0.1 primeasian.com
-127.0.0.1 primebeautysuites.info
 127.0.0.1 primecurves.com
 127.0.0.1 primecurveslive.com
 127.0.0.1 primedating.com
 127.0.0.1 primeescort.in
 127.0.0.1 primeescorthub.com
 127.0.0.1 primefetishporn.com
-127.0.0.1 primefoxes.com
 127.0.0.1 primefreeporn.com
 127.0.0.1 primehentai.com
 127.0.0.1 primeindianporn.com
@@ -72868,7 +72497,6 @@
 127.0.0.1 protectingwife.xyz
 127.0.0.1 protegetufamilialatina.com
 127.0.0.1 proteinalatina.com
-127.0.0.1 proteinporn.com
 127.0.0.1 prothots.com
 127.0.0.1 protinokk.click
 127.0.0.1 protoporn.com
@@ -72930,7 +72558,6 @@
 127.0.0.1 ptclassic.com
 127.0.0.1 ptencontros.com
 127.0.0.1 ptibook.com
-127.0.0.1 ptluxebeautycourier.com
 127.0.0.1 ptmitraperkasa.com
 127.0.0.1 ptnn.bz
 127.0.0.1 ptool.ai
@@ -72949,6 +72576,7 @@
 127.0.0.1 pub.xxx
 127.0.0.1 puba.com
 127.0.0.1 pubbangs.com
+127.0.0.1 pubgescorts.com
 127.0.0.1 pubjav.com
 127.0.0.1 public-porn.art
 127.0.0.1 public-porn.asia
@@ -72963,7 +72591,6 @@
 127.0.0.1 publicaffairsroundtable.com
 127.0.0.1 publicagent.com
 127.0.0.1 publicagentxxx.com
-127.0.0.1 publicdisgrace.info
 127.0.0.1 publicflashing.me
 127.0.0.1 publichandjobs.com
 127.0.0.1 publicjerker.com
@@ -73139,7 +72766,6 @@
 127.0.0.1 pureromance.com
 127.0.0.1 purerotik.de
 127.0.0.1 puresedux.com
-127.0.0.1 puresexycelebs.com
 127.0.0.1 puresmoking.com
 127.0.0.1 puretaboo.com
 127.0.0.1 puretaboo.org
@@ -73349,6 +72975,7 @@
 127.0.0.1 putishorts.com
 127.0.0.1 putitas69.com
 127.0.0.1 putrajayaescortagency.com
+127.0.0.1 putri77.com
 127.0.0.1 putricinta.com
 127.0.0.1 puttanahd.com
 127.0.0.1 puttybeauty.com
@@ -73593,7 +73220,6 @@
 127.0.0.1 quartier-rouge.be
 127.0.0.1 quatvn.boats
 127.0.0.1 quatvn.fit
-127.0.0.1 que42.com
 127.0.0.1 quebecescorts.ch
 127.0.0.1 quebechot.com
 127.0.0.1 quebecproductions.com
@@ -74064,6 +73690,7 @@
 127.0.0.1 rawfuckingsex.net
 127.0.0.1 rawgayfuck.com
 127.0.0.1 rawgif.com
+127.0.0.1 rawguyslive.com
 127.0.0.1 rawhentaisex.com
 127.0.0.1 rawhole.com
 127.0.0.1 rawlustxxx.com
@@ -74391,6 +74018,7 @@
 127.0.0.1 realrapeporn.pro
 127.0.0.1 realrapevideos.com
 127.0.0.1 realrestraint.blogspot.com
+127.0.0.1 realrussianbrides.net
 127.0.0.1 realscat.com
 127.0.0.1 realsensual.com
 127.0.0.1 realsex.nl
@@ -74400,6 +74028,7 @@
 127.0.0.1 realsexdoll.it
 127.0.0.1 realsexdollpuppen.de
 127.0.0.1 realsexdollstore.com
+127.0.0.1 realsexfree.com
 127.0.0.1 realsexlovedoll.com
 127.0.0.1 realsexmomandson.com
 127.0.0.1 realsexmovies.pro
@@ -74883,10 +74512,7 @@
 127.0.0.1 rencontresanslendemain.net
 127.0.0.1 rencontresecrete.ca
 127.0.0.1 rencontresexedirecte.info
-127.0.0.1 rencontresexefribourg.ch
-127.0.0.1 rencontresexegeneve.ch
 127.0.0.1 rencontresexegratuite.com
-127.0.0.1 rencontresexeneuchatel.ch
 127.0.0.1 rencontresexenligne.info
 127.0.0.1 rencontresexy.info
 127.0.0.1 rencontreunemilf.com
@@ -74906,7 +74532,6 @@
 127.0.0.1 renkporno.com
 127.0.0.1 rennadelryder.com
 127.0.0.1 renole.com
-127.0.0.1 renshinkankarate-horsham.org.uk
 127.0.0.1 rent.love
 127.0.0.1 rent.men
 127.0.0.1 rentabeauties.com
@@ -74950,7 +74575,6 @@
 127.0.0.1 resimci.org
 127.0.0.1 resistancehro.org
 127.0.0.1 resminair.net
-127.0.0.1 resoudh.co
 127.0.0.1 resoulo.vip
 127.0.0.1 respectblackgirls.com
 127.0.0.1 respectfulbondage.com
@@ -74960,7 +74584,6 @@
 127.0.0.1 restartgayrimenkul.com
 127.0.0.1 restaurant-la-chapelle.com
 127.0.0.1 restaurant-services.com
-127.0.0.1 restedbitchface.com
 127.0.0.1 resteficken.com
 127.0.0.1 restmature.com
 127.0.0.1 restorestrips.com
@@ -74971,7 +74594,6 @@
 127.0.0.1 retardmaxxx.com
 127.0.0.1 retatrutidestrips.com
 127.0.0.1 rethinkporn.com
-127.0.0.1 retiabeauty.com
 127.0.0.1 retika.in
 127.0.0.1 retouchpics.com
 127.0.0.1 retributeentertainment.com
@@ -75022,7 +74644,6 @@
 127.0.0.1 reveal.me
 127.0.0.1 revealme.com
 127.0.0.1 revelcocktailandsocialhouse.com
-127.0.0.1 revelcocktailsocial.com
 127.0.0.1 revengeworld.com
 127.0.0.1 reverseinterracial.net
 127.0.0.1 revesdefemme.fr
@@ -75054,7 +74675,6 @@
 127.0.0.1 reycomix.com
 127.0.0.1 reykjavikeyes.com
 127.0.0.1 reynabeautysupply.com
-127.0.0.1 rezgirlsclub.com
 127.0.0.1 rezmoa.com
 127.0.0.1 rezo-bazar.com
 127.0.0.1 rezocoquin.com
@@ -75160,7 +74780,6 @@
 127.0.0.1 rikitapatel.com
 127.0.0.1 rile34.xxx
 127.0.0.1 rileypm.nl
-127.0.0.1 rileyreid.site
 127.0.0.1 rileysheaven.com
 127.0.0.1 rim4k.com
 127.0.0.1 rimba.eu
@@ -75357,7 +74976,6 @@
 127.0.0.1 roll4me.com
 127.0.0.1 rollhd.com
 127.0.0.1 rollosfaciles.com
-127.0.0.1 rolloverreels.com
 127.0.0.1 rolloverroadmapbook.com
 127.0.0.1 roloflix.com
 127.0.0.1 roloxxx.com
@@ -75408,6 +75026,7 @@
 127.0.0.1 roofingdominance.info
 127.0.0.1 rookie-av.jp
 127.0.0.1 room.it
+127.0.0.1 room9.eu
 127.0.0.1 roomadult.net
 127.0.0.1 roomav.me
 127.0.0.1 roombokep.com
@@ -75521,7 +75140,6 @@
 127.0.0.1 roughporn.xyz
 127.0.0.1 roughpornhardcore.com
 127.0.0.1 roughpornhub.com
-127.0.0.1 roughporntube.net
 127.0.0.1 roughsex.me
 127.0.0.1 roughsex.vip
 127.0.0.1 roughsexpic.com
@@ -75529,7 +75147,6 @@
 127.0.0.1 roughsexualvideos.com
 127.0.0.1 roughstraightmen.com
 127.0.0.1 roughtube.org
-127.0.0.1 roui.cloud
 127.0.0.1 roujiamo.cc
 127.0.0.1 roulete.chat
 127.0.0.1 roulette.chat
@@ -75612,6 +75229,7 @@
 127.0.0.1 rs-sakaecho.com
 127.0.0.1 rs.pornsok.tv
 127.0.0.1 rs2k.ch
+127.0.0.1 rscxwki.cn
 127.0.0.1 rsexhibitcollective.com
 127.0.0.1 rsexpoworks.com
 127.0.0.1 rsp-network.com
@@ -75623,7 +75241,6 @@
 127.0.0.1 rsvp.com.au
 127.0.0.1 rtgallery.net
 127.0.0.1 rthbn341.com
-127.0.0.1 rtpornmovz.com
 127.0.0.1 rtxporn.com
 127.0.0.1 rtxporn.net
 127.0.0.1 ru-brides.com
@@ -75763,7 +75380,6 @@
 127.0.0.1 rules34.net
 127.0.0.1 rulet-18.com
 127.0.0.1 rulet18.com
-127.0.0.1 ruletarelampagoxxxtreme.com
 127.0.0.1 ruletka-18.com
 127.0.0.1 ruletka-888.com
 127.0.0.1 ruletka-chat.com
@@ -76122,7 +75738,6 @@
 127.0.0.1 sabungayamsv388a.com
 127.0.0.1 sabysiren.vip
 127.0.0.1 sac-app.com
-127.0.0.1 sacekimiankara.biz
 127.0.0.1 sacredtemplearts.com
 127.0.0.1 sacuties.com
 127.0.0.1 sadafemale.com
@@ -76249,7 +75864,6 @@
 127.0.0.1 saltycams.com
 127.0.0.1 saltycarpet.icu
 127.0.0.1 saltyvixenstories.com
-127.0.0.1 saludenestambul.com
 127.0.0.1 saludentuvida.com
 127.0.0.1 salutmoms.com
 127.0.0.1 saluvite.com
@@ -76275,10 +75889,7 @@
 127.0.0.1 sameone.xyz
 127.0.0.1 samesexblessing.info
 127.0.0.1 samesexcoupless.blogspot.com
-127.0.0.1 samesextravel.com
 127.0.0.1 samexhibit.com
-127.0.0.1 samh126.com
-127.0.0.1 samh128.com
 127.0.0.1 samiiksha.in
 127.0.0.1 samisextoys.com
 127.0.0.1 samitarana.com
@@ -76611,6 +76222,7 @@
 127.0.0.1 scarletblue.com.au
 127.0.0.1 scarleteen.com
 127.0.0.1 scarletrosebeauty.com
+127.0.0.1 scarletsearch.com
 127.0.0.1 scarletsera.com
 127.0.0.1 scarlettbellecams.com
 127.0.0.1 scarletvenus.com
@@ -76655,7 +76267,6 @@
 127.0.0.1 scatfile.com
 127.0.0.1 scatgirls.org
 127.0.0.1 scatgirls4you.com
-127.0.0.1 scatgo.com
 127.0.0.1 scatgoon.com
 127.0.0.1 scathd.com
 127.0.0.1 scathd.org
@@ -76739,7 +76350,6 @@
 127.0.0.1 schule-des-bdsm.ch
 127.0.0.1 schwangerdating.com
 127.0.0.1 schwangere-ficken.com
-127.0.0.1 schwank-it.net
 127.0.0.1 schwarze-rose.cc
 127.0.0.1 schwarzpornobilder.com
 127.0.0.1 schweizer-callboys.ch
@@ -77291,6 +76901,7 @@
 127.0.0.1 sentimente.ro
 127.0.0.1 senvibeauty.com
 127.0.0.1 seny.in
+127.0.0.1 senym.net
 127.0.0.1 senzaregole.com
 127.0.0.1 senzoriq.com
 127.0.0.1 senzualx.ro
@@ -77345,6 +76956,7 @@
 127.0.0.1 serverporno4.xyz
 127.0.0.1 serverprobot.com
 127.0.0.1 servidor-imagenes.com
+127.0.0.1 servimor.com
 127.0.0.1 servinghistory.com
 127.0.0.1 serviporno.com
 127.0.0.1 servishizmetleriizmir.xyz
@@ -77696,7 +77308,6 @@
 127.0.0.1 sex-toplisten.com
 127.0.0.1 sex-town.info
 127.0.0.1 sex-toy.com.au
-127.0.0.1 sex-toy.org
 127.0.0.1 sex-tranny.net
 127.0.0.1 sex-treffen.com
 127.0.0.1 sex-trungquoc.info
@@ -77996,6 +77607,7 @@
 127.0.0.1 sexbase.org
 127.0.0.1 sexbay.net
 127.0.0.1 sexbayern.net
+127.0.0.1 sexbaytop41.xyz
 127.0.0.1 sexbaza.pl
 127.0.0.1 sexbazar.org
 127.0.0.1 sexbdsmtube.com
@@ -78045,6 +77657,7 @@
 127.0.0.1 sexbutler.de
 127.0.0.1 sexbw.net
 127.0.0.1 sexcadr.com
+127.0.0.1 sexcaffe.com
 127.0.0.1 sexcall.org
 127.0.0.1 sexcallgirlkl.com
 127.0.0.1 sexcallie.com
@@ -78093,6 +77706,7 @@
 127.0.0.1 sexcam2000.com
 127.0.0.1 sexcam3d.net
 127.0.0.1 sexcam4you.net
+127.0.0.1 sexcamasian.com
 127.0.0.1 sexcamcast.com
 127.0.0.1 sexcamcentre.com
 127.0.0.1 sexcamchat.cc
@@ -78319,6 +77933,7 @@
 127.0.0.1 sexdala3.com
 127.0.0.1 sexdamdam.online
 127.0.0.1 sexdamvc.pro
+127.0.0.1 sexdamvl26.com
 127.0.0.1 sexdamvn.com
 127.0.0.1 sexdamz-hd.com
 127.0.0.1 sexdansk.com
@@ -78448,7 +78063,6 @@
 127.0.0.1 sexdug.net
 127.0.0.1 sexdukke.dk
 127.0.0.1 sexdump.net
-127.0.0.1 sexe-a.com
 127.0.0.1 sexe-amateur-contributions.fr
 127.0.0.1 sexe-amateur.biz
 127.0.0.1 sexe-amateur.net
@@ -78492,6 +78106,7 @@
 127.0.0.1 sexeggs.org
 127.0.0.1 sexegrandest.eu
 127.0.0.1 sexegrandmerelocale.com
+127.0.0.1 sexegratuit30mn.com
 127.0.0.1 sexeintime.com
 127.0.0.1 sexekat.cc
 127.0.0.1 sexelarab.com
@@ -78615,7 +78230,6 @@
 127.0.0.1 sexflood.com
 127.0.0.1 sexfluids.com
 127.0.0.1 sexfoodandwriting.donnageorgestorey.com
-127.0.0.1 sexfool.com
 127.0.0.1 sexforeverybody.com
 127.0.0.1 sexforos.com
 127.0.0.1 sexforsingles.com
@@ -78656,6 +78270,7 @@
 127.0.0.1 sexgaidam.pro
 127.0.0.1 sexgaigoi.cc
 127.0.0.1 sexgaigoi.info
+127.0.0.1 sexgaitay07.xyz
 127.0.0.1 sexgaixinh123.com
 127.0.0.1 sexgalaxy.net
 127.0.0.1 sexgamedevil.com
@@ -78720,7 +78335,6 @@
 127.0.0.1 sexgirlpron.shop
 127.0.0.1 sexgirls-live.com
 127.0.0.1 sexgofree.com
-127.0.0.1 sexgogame.click
 127.0.0.1 sexgogo.top
 127.0.0.1 sexgolpo.org
 127.0.0.1 sexgood.com
@@ -79010,14 +78624,12 @@
 127.0.0.1 sexlan.ru
 127.0.0.1 sexlan.top
 127.0.0.1 sexlana.com
-127.0.0.1 sexland.sk
 127.0.0.1 sexlar.link
 127.0.0.1 sexlara.com
 127.0.0.1 sexlard.com
 127.0.0.1 sexlarder.com
 127.0.0.1 sexlargest.com
 127.0.0.1 sexlargetube.com
-127.0.0.1 sexlayer.com
 127.0.0.1 sexleave.com
 127.0.0.1 sexleila.com
 127.0.0.1 sexlek.nl
@@ -79161,7 +78773,6 @@
 127.0.0.1 sexmotarjem.com
 127.0.0.1 sexmotherson.net
 127.0.0.1 sexmotors.com
-127.0.0.1 sexmotors.net
 127.0.0.1 sexmovie.cam
 127.0.0.1 sexmovie.cfd
 127.0.0.1 sexmovie.co.il
@@ -79378,7 +78989,6 @@
 127.0.0.1 sexokiev.love
 127.0.0.1 sexokiev.mobi
 127.0.0.1 sexokno.ru
-127.0.0.1 sexola.com
 127.0.0.1 sexolatinahd.site
 127.0.0.1 sexolatinovideos.com
 127.0.0.1 sexole.com
@@ -79695,7 +79305,6 @@
 127.0.0.1 sexsef.com
 127.0.0.1 sexseiten.cc
 127.0.0.1 sexselector.com
-127.0.0.1 sexserie.com
 127.0.0.1 sexservice-europa.eu
 127.0.0.1 sexservice.nl
 127.0.0.1 sexsev.one
@@ -79930,7 +79539,6 @@
 127.0.0.1 sexsurgut.online
 127.0.0.1 sexsurgut.sex
 127.0.0.1 sexsw.cc
-127.0.0.1 sexswing.ca
 127.0.0.1 sexswing.com
 127.0.0.1 sexswingers.nl
 127.0.0.1 sext-gpt.com
@@ -80012,6 +79620,7 @@
 127.0.0.1 sextingforums.com
 127.0.0.1 sextingonline.net
 127.0.0.1 sextingpics.com
+127.0.0.1 sextingsite.com
 127.0.0.1 sextingwelt.com
 127.0.0.1 sextipcams.com
 127.0.0.1 sextipps.org
@@ -80022,7 +79631,6 @@
 127.0.0.1 sexto.it
 127.0.0.1 sexto.me
 127.0.0.1 sexto.mobi
-127.0.0.1 sextock.net
 127.0.0.1 sextoico.blog
 127.0.0.1 sextoico.live
 127.0.0.1 sextonight.org
@@ -80261,6 +79869,7 @@
 127.0.0.1 sexuitutrecht.nl
 127.0.0.1 sexumahat.com
 127.0.0.1 sexunderwater.com
+127.0.0.1 sexuni.com
 127.0.0.1 sexupied.com
 127.0.0.1 sexuporn.com
 127.0.0.1 sexureka.com
@@ -80408,10 +80017,11 @@
 127.0.0.1 sexvie.blog
 127.0.0.1 sexviet.co.uk
 127.0.0.1 sexviet.company
-127.0.0.1 sexviet.fit
 127.0.0.1 sexviet.one
+127.0.0.1 sexviet.site
 127.0.0.1 sexviet1.blog
 127.0.0.1 sexviet18.ink
+127.0.0.1 sexviet19.com
 127.0.0.1 sexviet20.com
 127.0.0.1 sexviet2s.blog
 127.0.0.1 sexviet35.com
@@ -80433,8 +80043,10 @@
 127.0.0.1 sexviethd.site
 127.0.0.1 sexviethd.xyz
 127.0.0.1 sexvietlive.com
+127.0.0.1 sexvietmoi.blog
 127.0.0.1 sexvietmoi.net
 127.0.0.1 sexvietmoi.xyz
+127.0.0.1 sexvietnam.fun
 127.0.0.1 sexvietnam.online
 127.0.0.1 sexvietnam.shop
 127.0.0.1 sexvietnam.store
@@ -80483,6 +80095,7 @@
 127.0.0.1 sexvn18.com
 127.0.0.1 sexvn2.blog
 127.0.0.1 sexvn3.blog
+127.0.0.1 sexvn69.xyz
 127.0.0.1 sexvn99.com
 127.0.0.1 sexvnhd.vip
 127.0.0.1 sexvnme.com
@@ -80588,6 +80201,7 @@
 127.0.0.1 sexxusev.one
 127.0.0.1 sexxvn.com
 127.0.0.1 sexxvolg.tel
+127.0.0.1 sexxx.cfd
 127.0.0.1 sexxx.city
 127.0.0.1 sexxx18.com
 127.0.0.1 sexxx2-vn.com
@@ -80614,6 +80228,7 @@
 127.0.0.1 sexxxsimf.one
 127.0.0.1 sexxxsurgt.life
 127.0.0.1 sexxxtape.net
+127.0.0.1 sexxxting.com
 127.0.0.1 sexxxtube.net
 127.0.0.1 sexxxtubes.cam
 127.0.0.1 sexxxturyclub.com
@@ -80623,6 +80238,7 @@
 127.0.0.1 sexxxvideos.fans
 127.0.0.1 sexxxvideos.net
 127.0.0.1 sexxxvolg.cc
+127.0.0.1 sexxxvolg.vip
 127.0.0.1 sexxxx-vn.com
 127.0.0.1 sexxxx.click
 127.0.0.1 sexxxx.icu
@@ -80672,7 +80288,6 @@
 127.0.0.1 sexy-cat-k.jp
 127.0.0.1 sexy-cat-m.jp
 127.0.0.1 sexy-cindy.com
-127.0.0.1 sexy-classic.com
 127.0.0.1 sexy-comix.com
 127.0.0.1 sexy-costume.com
 127.0.0.1 sexy-daters.com
@@ -80750,6 +80365,7 @@
 127.0.0.1 sexy880.com
 127.0.0.1 sexyabani.com
 127.0.0.1 sexyads.com
+127.0.0.1 sexyadult.org
 127.0.0.1 sexyadultdirectory.com
 127.0.0.1 sexyadultlinks.com
 127.0.0.1 sexyadventures.info
@@ -80814,9 +80430,9 @@
 127.0.0.1 sexyboyz.com
 127.0.0.1 sexyboyz.net
 127.0.0.1 sexybritishbabes.com
+127.0.0.1 sexybubblebutts.com
 127.0.0.1 sexybunny.cc
 127.0.0.1 sexybuttpics.com
-127.0.0.1 sexybuttpics.net
 127.0.0.1 sexybuy.it
 127.0.0.1 sexycabin.com
 127.0.0.1 sexycalia.com
@@ -80841,7 +80457,6 @@
 127.0.0.1 sexychatwebcam.com
 127.0.0.1 sexychicas.cl
 127.0.0.1 sexychinagirlporn.space
-127.0.0.1 sexychinessgirlav.website
 127.0.0.1 sexyclips.online
 127.0.0.1 sexyclips.top
 127.0.0.1 sexyclubx.com
@@ -80952,6 +80567,7 @@
 127.0.0.1 sexyhikaye.com
 127.0.0.1 sexyhindistories.in
 127.0.0.1 sexyhindivideos.com
+127.0.0.1 sexyhits.com
 127.0.0.1 sexyhive.com
 127.0.0.1 sexyhomewife.com
 127.0.0.1 sexyhomewives.com
@@ -81175,7 +80791,6 @@
 127.0.0.1 sexyteenexgf.com
 127.0.0.1 sexyteengfs.com
 127.0.0.1 sexyteenheat.com
-127.0.0.1 sexyteens.pro
 127.0.0.1 sexyteensclips.com
 127.0.0.1 sexyteensex.net
 127.0.0.1 sexyteensfucking.net
@@ -81357,7 +80972,6 @@
 127.0.0.1 shametube.com
 127.0.0.1 shamoxia.com
 127.0.0.1 shamrockinked.tumblr.com
-127.0.0.1 shamsscamsandscammers.com
 127.0.0.1 shanalafayette.com
 127.0.0.1 shanedieselxxx.com
 127.0.0.1 shanequagay.com
@@ -81756,8 +81370,6 @@
 127.0.0.1 shemalezoom.com
 127.0.0.1 shemax.com
 127.0.0.1 shemaxnetwork.com
-127.0.0.1 shenmadayingyuan.com
-127.0.0.1 shenmashiju.com
 127.0.0.1 shenqimanhua.cc
 127.0.0.1 shenqimanhua.com
 127.0.0.1 shenqizhe.com
@@ -81903,7 +81515,6 @@
 127.0.0.1 shop-milkyway.jp
 127.0.0.1 shop3x.com
 127.0.0.1 shopadam.vn
-127.0.0.1 shopanke.com
 127.0.0.1 shopbigbooty.com
 127.0.0.1 shopchicandsavvy.com
 127.0.0.1 shopcloverie.com
@@ -81949,7 +81560,6 @@
 127.0.0.1 shotporn.net
 127.0.0.1 shots.nl
 127.0.0.1 shoujuan.net.cn
-127.0.0.1 shouyoutvi.cloud
 127.0.0.1 show-299.com
 127.0.0.1 show-640.com
 127.0.0.1 show-861.com
@@ -81961,13 +81571,7 @@
 127.0.0.1 showaway-manga.com
 127.0.0.1 showboxmovies.top
 127.0.0.1 showcamporn.com
-127.0.0.1 showcamprips.com
-127.0.0.1 showcamripa.com
 127.0.0.1 showcamrips.com
-127.0.0.1 showcamrops.com
-127.0.0.1 showcamsrips.com
-127.0.0.1 showcanrips.com
-127.0.0.1 showcsmrips.com
 127.0.0.1 showerbait.com
 127.0.0.1 showerlads.blogspot.com
 127.0.0.1 showerteasex.com
@@ -82022,15 +81626,14 @@
 127.0.0.1 shuaito.love
 127.0.0.1 shuangshuangyy.cn
 127.0.0.1 shubh.club
-127.0.0.1 shubhaarambamcelebrationsilks.com
 127.0.0.1 shudhdesiporn.com
 127.0.0.1 shufflecam.com
 127.0.0.1 shufflecams.com
 127.0.0.1 shuhaixs.com
 127.0.0.1 shumiao.lat
 127.0.0.1 shunvhui8.cyou
-127.0.0.1 shuodakeji.cn
 127.0.0.1 shupogaki.moe
+127.0.0.1 shuqiys.com
 127.0.0.1 shurenederland.com
 127.0.0.1 shushescorts.co.uk
 127.0.0.1 shuwu2025.com
@@ -82101,7 +81704,6 @@
 127.0.0.1 signups.online
 127.0.0.1 signupsluts.com
 127.0.0.1 signxxx.com
-127.0.0.1 sigtour.com
 127.0.0.1 sihpromatum.com
 127.0.0.1 siirt.club
 127.0.0.1 siirtescortara.xyz
@@ -82136,6 +81738,7 @@
 127.0.0.1 silisines.lol
 127.0.0.1 silivri-escort10.lol
 127.0.0.1 silivriescortgo.xyz
+127.0.0.1 silivriescorton.xyz
 127.0.0.1 silkafter.com
 127.0.0.1 silkallurex.com
 127.0.0.1 silkcams.com
@@ -82246,6 +81849,7 @@
 127.0.0.1 sincats.com
 127.0.0.1 sincensuradeportiva.com
 127.0.0.1 sinceretherapeuticmassage.com
+127.0.0.1 sincest.com
 127.0.0.1 sincityexperience.com
 127.0.0.1 sincitystriping.com
 127.0.0.1 sinclub.nl
@@ -82430,7 +82034,6 @@
 127.0.0.1 sis.porn
 127.0.0.1 sis.xxx
 127.0.0.1 sis001.com
-127.0.0.1 sis001i.cloud
 127.0.0.1 sisav.club
 127.0.0.1 siscest.com
 127.0.0.1 sisenok.com
@@ -82445,6 +82048,7 @@
 127.0.0.1 siskipornovideo.ru
 127.0.0.1 sisli-escort13.lol
 127.0.0.1 sisli-escort21.lol
+127.0.0.1 sisli.shop
 127.0.0.1 sislibayan11.uno
 127.0.0.1 sislident.com
 127.0.0.1 sisliescortgo.xyz
@@ -82680,6 +82284,7 @@
 127.0.0.1 slimpussy.com
 127.0.0.1 slimteensex.com
 127.0.0.1 slingshoteffect.co.uk
+127.0.0.1 slipofthelip.com
 127.0.0.1 slippedthongs.com
 127.0.0.1 slipperyt.newgrounds.com
 127.0.0.1 sliv-blogersh.com
@@ -83431,6 +83036,7 @@
 127.0.0.1 soundgasm.net
 127.0.0.1 soundingometersecosasporlapolla.blogspot.com
 127.0.0.1 soundsip.com
+127.0.0.1 soundspeedmovie.com
 127.0.0.1 soupian.app
 127.0.0.1 soupian.one
 127.0.0.1 soupian.plus
@@ -83579,7 +83185,6 @@
 127.0.0.1 spankpass.com
 127.0.0.1 spankporn.top
 127.0.0.1 spankred3d.com
-127.0.0.1 spanksex.org
 127.0.0.1 spankslaves.com
 127.0.0.1 spankspace.com
 127.0.0.1 spankspotz.com
@@ -83855,7 +83460,6 @@
 127.0.0.1 spyceleb.com
 127.0.0.1 spycock.com
 127.0.0.1 spycummers.com
-127.0.0.1 spydder.com
 127.0.0.1 spyerotic.com
 127.0.0.1 spyfam.com
 127.0.0.1 spying-cam.com
@@ -83909,7 +83513,6 @@
 127.0.0.1 sravx.com
 127.0.0.1 srb.beauty
 127.0.0.1 srbam.com
-127.0.0.1 srchivebate.com
 127.0.0.1 srculo.com
 127.0.0.1 srecniljudi.com
 127.0.0.1 sree-callgirl.com
@@ -83923,6 +83526,7 @@
 127.0.0.1 srporno.com
 127.0.0.1 srrxxx.com
 127.0.0.1 srv69.eu
+127.0.0.1 srww1.icu
 127.0.0.1 ss7006.com
 127.0.0.1 ssardarian.ru
 127.0.0.1 ssbbw.vip
@@ -83941,7 +83545,6 @@
 127.0.0.1 sslkn.porn
 127.0.0.1 ssm.fun
 127.0.0.1 ssniang.com
-127.0.0.1 ssniangav.com
 127.0.0.1 ssnnav.com
 127.0.0.1 ssnnyy.com
 127.0.0.1 ssporna.ru
@@ -83969,6 +83572,7 @@
 127.0.0.1 st11.idv.tw
 127.0.0.1 stabhi.com
 127.0.0.1 stable-love.com
+127.0.0.1 staceylaceyxxx.com
 127.0.0.1 staci.info
 127.0.0.1 stacieslacquerbeautyspa.com
 127.0.0.1 stackedgirls.com
@@ -84062,7 +83666,6 @@
 127.0.0.1 staxxxcams.com
 127.0.0.1 stayanimeporn.com
 127.0.0.1 staybizarre.com
-127.0.0.1 staygoldenbeauty.com
 127.0.0.1 stayhomebro.store
 127.0.0.1 stayhomeporntubes.net
 127.0.0.1 stayhomepov.com
@@ -84238,7 +83841,6 @@
 127.0.0.1 str8hell.com
 127.0.0.1 str8ongay.com
 127.0.0.1 str8togay.com
-127.0.0.1 str8tops.com
 127.0.0.1 str8upgaychat.com
 127.0.0.1 str8upgayporn.com
 127.0.0.1 strafbuch.de
@@ -84292,7 +83894,6 @@
 127.0.0.1 streamdolls.com
 127.0.0.1 streamedxxx.com
 127.0.0.1 streamen.com
-127.0.0.1 streamfans.com
 127.0.0.1 streamfap.com
 127.0.0.1 streamgirlz.online
 127.0.0.1 streamhentai.net
@@ -84444,7 +84045,6 @@
 127.0.0.1 stripequeen.com
 127.0.0.1 stripers4you.com
 127.0.0.1 stripes-lab.com
-127.0.0.1 stripesacademy.com
 127.0.0.1 stripflash.com
 127.0.0.1 stripgalaxy.com
 127.0.0.1 stripgay.com
@@ -84456,7 +84056,6 @@
 127.0.0.1 striphub.cam
 127.0.0.1 striphub.cc
 127.0.0.1 stripinchat.com
-127.0.0.1 stripisucks.com
 127.0.0.1 stripladys.com
 127.0.0.1 striplatam.com
 127.0.0.1 striplingsteps.org
@@ -84548,7 +84147,6 @@
 127.0.0.1 strpssts-ana.com
 127.0.0.1 strpst.com
 127.0.0.1 strubbi.com
-127.0.0.1 structureanalytic.com
 127.0.0.1 structureanalytics.info
 127.0.0.1 structureanalytics.tech
 127.0.0.1 strugglefuck.com
@@ -84628,6 +84226,7 @@
 127.0.0.1 suaesposa.com
 127.0.0.1 suamulher.com
 127.0.0.1 suanpan.net.cn
+127.0.0.1 suanz.cn
 127.0.0.1 sub-mission.de
 127.0.0.1 sub-or-dom.com
 127.0.0.1 sub-shop.com
@@ -85017,7 +84616,6 @@
 127.0.0.1 suplicante.com
 127.0.0.1 supornclinic.com
 127.0.0.1 suppersman.com
-127.0.0.1 supply-beauty.com
 127.0.0.1 support.xxx
 127.0.0.1 supportcard.xyz
 127.0.0.1 supportyourgirls.com
@@ -85093,6 +84691,7 @@
 127.0.0.1 sveterotike.si
 127.0.0.1 svetilniki-optom.ru
 127.0.0.1 svetlanatarasova.com
+127.0.0.1 svfly1.xyz
 127.0.0.1 svibe.com
 127.0.0.1 svideos.xxx
 127.0.0.1 svinomatka.com
@@ -85179,7 +84778,6 @@
 127.0.0.1 sweetandsocialcookies.com
 127.0.0.1 sweetandsourbbqchicken.com
 127.0.0.1 sweetandspicy.com.au
-127.0.0.1 sweetangelmuffin.com
 127.0.0.1 sweetasian.pro
 127.0.0.1 sweetasianmilk.com
 127.0.0.1 sweetasianporn.click
@@ -85353,7 +84951,6 @@
 127.0.0.1 sweetmaturexxx.click
 127.0.0.1 sweetmaxing.com
 127.0.0.1 sweetme.me
-127.0.0.1 sweetmeadowwhiskey.com
 127.0.0.1 sweetmedie.com
 127.0.0.1 sweetmeet.me
 127.0.0.1 sweetmetal.biz
@@ -85650,7 +85247,6 @@
 127.0.0.1 sydneyscreams.com
 127.0.0.1 sydneyscreams.xxx
 127.0.0.1 sydneyspornlife.com
-127.0.0.1 sydneytodayi.cloud
 127.0.0.1 sydplatinum.com
 127.0.0.1 syedfarhanalisabri.com
 127.0.0.1 sygeplejerskeuddannelsen.dk
@@ -85744,6 +85340,7 @@
 127.0.0.1 szsdh8.top
 127.0.0.1 szt85xtu.cn
 127.0.0.1 sztorinet.hu
+127.0.0.1 szzggs.com
 127.0.0.1 szznjk.com
 127.0.0.1 t-ageha.com
 127.0.0.1 t-aventure.jp
@@ -85909,10 +85506,6 @@
 127.0.0.1 taishurx.jp
 127.0.0.1 taiwabboystubehd.one
 127.0.0.1 taiwangayporn.quest
-127.0.0.1 taiwangayporno.pro
-127.0.0.1 taiwangaysextube.site
-127.0.0.1 taiwangaytube.pics
-127.0.0.1 taiwangayvideo.pro
 127.0.0.1 taiwangayxxx.bond
 127.0.0.1 taiwanhubvideos.store
 127.0.0.1 taiwanporn.asia
@@ -86208,7 +85801,6 @@
 127.0.0.1 taximangalore.com
 127.0.0.1 taylored-beauty.com
 127.0.0.1 tayskoe-porno.top
-127.0.0.1 taywangayxxx.surf
 127.0.0.1 tazel.com
 127.0.0.1 tazzly.com
 127.0.0.1 tazzporn.com
@@ -86291,7 +85883,6 @@
 127.0.0.1 tebcams.com
 127.0.0.1 tebux.com
 127.0.0.1 tecaow.com
-127.0.0.1 tecarbeauty.com
 127.0.0.1 tech-software.net
 127.0.0.1 techassure.in
 127.0.0.1 techbells.in
@@ -86376,6 +85967,7 @@
 127.0.0.1 teen4tube.eu
 127.0.0.1 teen6tube.com
 127.0.0.1 teenability.org
+127.0.0.1 teenadult19.com
 127.0.0.1 teenage-porn.us
 127.0.0.1 teenage-sex-tube.com
 127.0.0.1 teenageamateur.com
@@ -86440,7 +86032,6 @@
 127.0.0.1 teencumfuck.com
 127.0.0.1 teencumpot.com
 127.0.0.1 teencumpot.fun
-127.0.0.1 teencumpot.sbs
 127.0.0.1 teencumpot.vip
 127.0.0.1 teencums.com
 127.0.0.1 teencunt.net
@@ -86560,7 +86151,6 @@
 127.0.0.1 teenlovestube.com
 127.0.0.1 teenluvfuck.com
 127.0.0.1 teenmagazine.online
-127.0.0.1 teenmagdiary.com
 127.0.0.1 teenmagvault.com
 127.0.0.1 teenmarvel.com
 127.0.0.1 teenmegaland.com
@@ -86861,7 +86451,6 @@
 127.0.0.1 teenvideos.onl
 127.0.0.1 teenvideos.sbs
 127.0.0.1 teenvideosex.com
-127.0.0.1 teenwebcam.shop
 127.0.0.1 teenwebcamnude.com
 127.0.0.1 teenwebcams.in
 127.0.0.1 teenworld.pk
@@ -87094,6 +86683,7 @@
 127.0.0.1 telefonsexschweiz.ch
 127.0.0.1 telefonsexsofort.net
 127.0.0.1 telefonsexspiele.com
+127.0.0.1 telefonsexstute.de
 127.0.0.1 telefonsextopliste.com
 127.0.0.1 telefonsextopliste.net
 127.0.0.1 telefonsexxx.net
@@ -87143,6 +86733,7 @@
 127.0.0.1 telsex.cam
 127.0.0.1 telsex.one
 127.0.0.1 teltime.de
+127.0.0.1 telugu-xxx.com
 127.0.0.1 telugu.cyou
 127.0.0.1 telugu.icu
 127.0.0.1 teluguchat.in
@@ -87328,7 +86919,6 @@
 127.0.0.1 tgpfreaks.com
 127.0.0.1 tgphunter.net
 127.0.0.1 tgphunter.org
-127.0.0.1 tgpixel.com
 127.0.0.1 tgpmachine.net
 127.0.0.1 tgpmachine.org
 127.0.0.1 tgpmaniac.org
@@ -87394,7 +86984,6 @@
 127.0.0.1 thaipalast.de
 127.0.0.1 thaiporn.top
 127.0.0.1 thaiporna.com
-127.0.0.1 thaiporngay.surf
 127.0.0.1 thaipornhd.com
 127.0.0.1 thaiporntubes.com
 127.0.0.1 thaiporntv.com
@@ -87508,7 +87097,6 @@
 127.0.0.1 theamateurvault.com
 127.0.0.1 theamazing.net
 127.0.0.1 theamericanwife.com
-127.0.0.1 theanalogrenaissancesociety.com
 127.0.0.1 theanalsource.com
 127.0.0.1 theanalystdesk.com
 127.0.0.1 theanalytic.pro
@@ -87534,7 +87122,6 @@
 127.0.0.1 theavaaddams.com
 127.0.0.1 theavonbeautyboutique.com
 127.0.0.1 theavporn.com
-127.0.0.1 thebabebloom.com
 127.0.0.1 thebachelorpartyhookup.com
 127.0.0.1 thebaconfactory.com
 127.0.0.1 thebadpeach.com
@@ -87563,7 +87150,6 @@
 127.0.0.1 thebeautyroomnaas.ie
 127.0.0.1 thebeautysalonwomen.com
 127.0.0.1 thebeautyshopofpatterson.com
-127.0.0.1 thebeautywolrd.com
 127.0.0.1 thebeautyworkbench.com
 127.0.0.1 thebelkaffair.com
 127.0.0.1 thebelovedtablejc.com
@@ -87731,6 +87317,7 @@
 127.0.0.1 theemotionallyhealthyadult.com
 127.0.0.1 theenglishmansion.com
 127.0.0.1 theenhancedmale.com
+127.0.0.1 theerogueone.itch.io
 127.0.0.1 theeroticelsewhere.com
 127.0.0.1 theeroticphotography.com
 127.0.0.1 theeroticpics.com
@@ -87743,6 +87330,7 @@
 127.0.0.1 thefantazy.com
 127.0.0.1 thefap.net
 127.0.0.1 thefap.org
+127.0.0.1 thefapfappy.com
 127.0.0.1 thefapfolder.com
 127.0.0.1 thefapguide.com
 127.0.0.1 thefappening.cfd
@@ -87764,7 +87352,6 @@
 127.0.0.1 thefashionstirfry.com
 127.0.0.1 thefate.org
 127.0.0.1 thefatladysing.com
-127.0.0.1 thefeathergoddess.com
 127.0.0.1 thefemaleformulainc.com
 127.0.0.1 thefemalepsyche.com
 127.0.0.1 thefemdomporn.com
@@ -87817,13 +87404,11 @@
 127.0.0.1 thegaycamchat.com
 127.0.0.1 thegaydude.com
 127.0.0.1 thegaygoods.com
-127.0.0.1 thegaygv.site
 127.0.0.1 thegaylivecam.com
 127.0.0.1 thegaylivechat.com
 127.0.0.1 thegayporn.pro
 127.0.0.1 thegayporncatalog.com
 127.0.0.1 thegayporntube.com
-127.0.0.1 thegayrealestateagent.com
 127.0.0.1 thegaysex.pro
 127.0.0.1 thegaysexhot.com
 127.0.0.1 thegayteentube.com
@@ -87881,7 +87466,6 @@
 127.0.0.1 thehardcoresex.com
 127.0.0.1 thehathorlegacy.com
 127.0.0.1 thehealthandbeautylab.com
-127.0.0.1 theheiressofbeauty.com
 127.0.0.1 thehentai.net
 127.0.0.1 thehentaicomics.com
 127.0.0.1 thehentaiteca.com
@@ -87914,7 +87498,6 @@
 127.0.0.1 thehypnocollective.com
 127.0.0.1 theidolbase.com
 127.0.0.1 theiloveproject.com
-127.0.0.1 theimaginarygirlstrip.com
 127.0.0.1 theincest.net
 127.0.0.1 theindex.moe
 127.0.0.1 theindiansex.com
@@ -88093,7 +87676,6 @@
 127.0.0.1 thepervtube.com
 127.0.0.1 thepinup.club
 127.0.0.1 thepiratebay.com
-127.0.0.1 thepirlo.com
 127.0.0.1 thepisstube.com
 127.0.0.1 theplace.ru
 127.0.0.1 thepleasurechest.com
@@ -88251,7 +87833,6 @@
 127.0.0.1 thescottishcourtesan.com
 127.0.0.1 thescriptedanalyst.com
 127.0.0.1 thesecgirls.com
-127.0.0.1 thesecretsocietyofchildfreelatinas.com
 127.0.0.1 theseguystouchingme.gay
 127.0.0.1 thesensitivespot.com
 127.0.0.1 thesex.cz
@@ -88289,6 +87870,7 @@
 127.0.0.1 thesilverdoll.com
 127.0.0.1 thesilverladyofnola.com
 127.0.0.1 thesilversingles.org
+127.0.0.1 thesindoll.com
 127.0.0.1 theslutsnextdoor.com
 127.0.0.1 thesmokingjacket.com
 127.0.0.1 thesmoothbeauty.com
@@ -88427,13 +88009,11 @@
 127.0.0.1 thirstydates.com
 127.0.0.1 thirstyx.com
 127.0.0.1 thirteen-one.pro
-127.0.0.1 thirteengates.com
 127.0.0.1 thirteentechnologies.com
 127.0.0.1 thirteentechnologies.tech
 127.0.0.1 thirteentechnology.com
 127.0.0.1 thirteenth-hour.com
 127.0.0.1 thirteentricks.com
-127.0.0.1 thirukochicapitalinvestments.com
 127.0.0.1 thisav.com
 127.0.0.1 thisav.org
 127.0.0.1 thisav2.com
@@ -88541,7 +88121,6 @@
 127.0.0.1 threesomexl.com
 127.0.0.1 threestarhotelsinistanbul815956.life
 127.0.0.1 threestripedaily.com
-127.0.0.1 threestripessailing.com
 127.0.0.1 threexvideo.com
 127.0.0.1 thresholdcelebrant.com
 127.0.0.1 thrillamateurs.xyz
@@ -88602,7 +88181,6 @@
 127.0.0.1 tianruiping666.com
 127.0.0.1 tianshangys.cn
 127.0.0.1 tianwanglaozi.com
-127.0.0.1 tianyuangirl.mom
 127.0.0.1 tiara.love
 127.0.0.1 tiara2011.com
 127.0.0.1 tiaraperquy.com
@@ -88851,7 +88429,6 @@
 127.0.0.1 titsmature.com
 127.0.0.1 titsonline.com
 127.0.0.1 titsorama.com
-127.0.0.1 titsoutbebe.com
 127.0.0.1 titsoutfag.com
 127.0.0.1 titspics.net
 127.0.0.1 titsporncloud.com
@@ -88865,7 +88442,6 @@
 127.0.0.1 titspornrun.com
 127.0.0.1 titsspace.com
 127.0.0.1 titsstars.com
-127.0.0.1 titstobar.com
 127.0.0.1 titstonight.com
 127.0.0.1 titstvx.com
 127.0.0.1 titsupcattleco.com
@@ -88885,7 +88461,6 @@
 127.0.0.1 titty-twister.vip
 127.0.0.1 titty.com
 127.0.0.1 tittyattack.com
-127.0.0.1 tittybetty.com
 127.0.0.1 tittybiddy.com
 127.0.0.1 tittyblog.com
 127.0.0.1 tittycamp.com
@@ -89042,6 +88617,7 @@
 127.0.0.1 tokyo-m.jp
 127.0.0.1 tokyo-mistress.jp
 127.0.0.1 tokyo-motion.net
+127.0.0.1 tokyo-porn-tube.com
 127.0.0.1 tokyo-shiroto-lab.com
 127.0.0.1 tokyo-tmbc.com
 127.0.0.1 tokyo-tosho.net
@@ -89074,6 +88650,7 @@
 127.0.0.1 tokyosextubes.com
 127.0.0.1 tokyostyle-delivery.jp
 127.0.0.1 tokyoteenies.com
+127.0.0.1 tokyothumbs.com
 127.0.0.1 tokyotopless.com
 127.0.0.1 tokyotosho.info
 127.0.0.1 tokyotubesex.com
@@ -89158,6 +88735,7 @@
 127.0.0.1 toonpornclub.com
 127.0.0.1 toonporncomics.com
 127.0.0.1 toonpornnow.com
+127.0.0.1 toonpornpalace.com
 127.0.0.1 toonpornpics.club
 127.0.0.1 toons-empire.com
 127.0.0.1 toons18.com
@@ -89431,7 +89009,6 @@
 127.0.0.1 topporncomics.cc
 127.0.0.1 topporncomics.net
 127.0.0.1 toppornguide.com
-127.0.0.1 toppornhub.com
 127.0.0.1 toppornlist.top
 127.0.0.1 topporno.me
 127.0.0.1 topporno.net
@@ -89574,7 +89151,6 @@
 127.0.0.1 torveafilms.com
 127.0.0.1 torxvideo.com
 127.0.0.1 toryfuck.com
-127.0.0.1 tosca-lingerie.com
 127.0.0.1 toscanaerotika.com
 127.0.0.1 toses.top
 127.0.0.1 toshisutra.in
@@ -89684,7 +89260,6 @@
 127.0.0.1 tracedwithlove.com
 127.0.0.1 tracergolfgloves.com
 127.0.0.1 tracilordsporn.com
-127.0.0.1 trackstardynasty.com
 127.0.0.1 trade-risex.com
 127.0.0.1 tradebangerapp.com
 127.0.0.1 tradedrinksexpo.com
@@ -89808,6 +89383,7 @@
 127.0.0.1 trannysex.icu
 127.0.0.1 trannysex.top
 127.0.0.1 trannysexdates.nl
+127.0.0.1 trannysexdating.nl
 127.0.0.1 trannysexvideo.com
 127.0.0.1 trannysexzone.com
 127.0.0.1 trannysheaven.com
@@ -89940,7 +89516,6 @@
 127.0.0.1 transpacificgirls.com
 127.0.0.1 transparty.net
 127.0.0.1 transpleasure.com
-127.0.0.1 transporn.ca
 127.0.0.1 transporn.cc
 127.0.0.1 transporn.deals
 127.0.0.1 transporn.org
@@ -90185,7 +89760,6 @@
 127.0.0.1 truyenhentai69.com
 127.0.0.1 truyenhentaivn.club
 127.0.0.1 truyenhentaiz.net
-127.0.0.1 truyenheo.com
 127.0.0.1 truyensex.xxx
 127.0.0.1 truyensexaudio.com
 127.0.0.1 truyensexaudio.net
@@ -90389,7 +89963,6 @@
 127.0.0.1 ttnaked.com
 127.0.0.1 ttngirls.com
 127.0.0.1 ttpx8.cn
-127.0.0.1 ttrgwi.cloud
 127.0.0.1 ttsxx.com
 127.0.0.1 ttviper.com
 127.0.0.1 ttwxw.com
@@ -90538,7 +90111,6 @@
 127.0.0.1 tubegalore.cm
 127.0.0.1 tubegalore.com
 127.0.0.1 tubegalore.fun
-127.0.0.1 tubegalore.mom
 127.0.0.1 tubegalore.tv
 127.0.0.1 tubegalore.video
 127.0.0.1 tubegalore.vip
@@ -90560,6 +90132,7 @@
 127.0.0.1 tubehardcore.com
 127.0.0.1 tubehardsex.com
 127.0.0.1 tubehd.xxx
+127.0.0.1 tubehdd.com
 127.0.0.1 tubehe.com
 127.0.0.1 tubehefner.com
 127.0.0.1 tubehentai.com
@@ -90812,7 +90385,6 @@
 127.0.0.1 tubexxxchinese.com
 127.0.0.1 tubexxxdot.com
 127.0.0.1 tubexxxfind.com
-127.0.0.1 tubexxxmania.com
 127.0.0.1 tubexxxmature.com
 127.0.0.1 tubexxxmovie.xyz
 127.0.0.1 tubexxxone.com
@@ -90844,6 +90416,7 @@
 127.0.0.1 tubxporn.com
 127.0.0.1 tubzolina.mobi
 127.0.0.1 tucabonbagay.com
+127.0.0.1 tucsonmodelgroup.com
 127.0.0.1 tudaha.com
 127.0.0.1 tudeseo.net
 127.0.0.1 tudodeporno.xyz
@@ -90967,7 +90540,6 @@
 127.0.0.1 turksexhikayeleri.com
 127.0.0.1 turktube.xyz
 127.0.0.1 turnkeybeautygala.com
-127.0.0.1 turnloveintohate.com
 127.0.0.1 turnoncams.com
 127.0.0.1 turnonlondon.com
 127.0.0.1 turnpornvideos.com
@@ -91049,7 +90621,6 @@
 127.0.0.1 twinkamateurpics.store
 127.0.0.1 twinkamateurvideos.online
 127.0.0.1 twinkasianboy.com
-127.0.0.1 twinkasianporn.site
 127.0.0.1 twinkassfuck.com
 127.0.0.1 twinkbate.com
 127.0.0.1 twinkbigcocks.com
@@ -91144,7 +90715,6 @@
 127.0.0.1 twinkvietporn.pro
 127.0.0.1 twinkxnxx.me
 127.0.0.1 twinkxnxxtube.com
-127.0.0.1 twinkxxxasian.pro
 127.0.0.1 twinkxxxclips.click
 127.0.0.1 twinkybflive.com
 127.0.0.1 twinkytoons.com
@@ -91245,7 +90815,6 @@
 127.0.0.1 tynanrhea.com
 127.0.0.1 tyoukyou-av.com
 127.0.0.1 typ.al
-127.0.0.1 typebbeauty.com
 127.0.0.1 tyroneloves.com
 127.0.0.1 tysc.buzz
 127.0.0.1 tytporno.com
@@ -91351,7 +90920,6 @@
 127.0.0.1 ugandapornvideos.com
 127.0.0.1 ugayo.com
 127.0.0.1 ugcltmu.cn
-127.0.0.1 uggsingapore.com
 127.0.0.1 ugirl.vip
 127.0.0.1 ugirlz.com.ng
 127.0.0.1 ugj.net
@@ -91568,7 +91136,6 @@
 127.0.0.1 uncensorpat.ch
 127.0.0.1 uncenx.com
 127.0.0.1 uncenz.com
-127.0.0.1 unclebobsroadkillbeefjerky.info
 127.0.0.1 unclegay.com
 127.0.0.1 uncletroy.com
 127.0.0.1 unclothy.com
@@ -91739,7 +91306,6 @@
 127.0.0.1 unseendating.com
 127.0.0.1 unseenporn.com
 127.0.0.1 unshavedcuties.com
-127.0.0.1 unsi.cloud
 127.0.0.1 unspeakableaxe.com
 127.0.0.1 unstability.ai
 127.0.0.1 unsudanig.org
@@ -92000,7 +91566,6 @@
 127.0.0.1 uucams.com
 127.0.0.1 uuss.uk
 127.0.0.1 uuu.cam
-127.0.0.1 uuuxxx74.com
 127.0.0.1 uvika.in
 127.0.0.1 uviu.com
 127.0.0.1 uvporn.com
@@ -92031,6 +91596,7 @@
 127.0.0.1 uzbek-porn.net
 127.0.0.1 uzbek-porno.cc
 127.0.0.1 uzbek-porno.ru
+127.0.0.1 uzbek-seks.com
 127.0.0.1 uzbek-seks3.top
 127.0.0.1 uzbek-sex5.top
 127.0.0.1 uzbeklar-porn2.top
@@ -92165,7 +91731,6 @@
 127.0.0.1 valiorebeauty.com
 127.0.0.1 valixclube.com
 127.0.0.1 valleabeauty.com
-127.0.0.1 valleybusinessexpo.org
 127.0.0.1 valleylotstriping.com
 127.0.0.1 vallovellauthor.com
 127.0.0.1 valorant-hile.com
@@ -92550,7 +92115,6 @@
 127.0.0.1 video-roulette.online
 127.0.0.1 video-scat.com
 127.0.0.1 video-sex-chat.com
-127.0.0.1 video-sex-xxx.cc
 127.0.0.1 video-sex.org
 127.0.0.1 video-sexchat.com
 127.0.0.1 video-sexchat.xyz
@@ -92610,7 +92174,6 @@
 127.0.0.1 videofemmemature.net
 127.0.0.1 videofucktory.com
 127.0.0.1 videogamedepotak.com
-127.0.0.1 videogatas.com
 127.0.0.1 videogay.sarl
 127.0.0.1 videogaydream.com
 127.0.0.1 videogirltv.com
@@ -92701,7 +92264,6 @@
 127.0.0.1 videosection.com
 127.0.0.1 videosection.live
 127.0.0.1 videoseksasian.website
-127.0.0.1 videosessofilm.mom
 127.0.0.1 videosex.cloud
 127.0.0.1 videosex.nl
 127.0.0.1 videosex.rest
@@ -92906,25 +92468,20 @@
 127.0.0.1 viet69.website
 127.0.0.1 viet69.works
 127.0.0.1 viet69.yachts
-127.0.0.1 viet69clip.biz
 127.0.0.1 viet69hd.com
 127.0.0.1 viet69hihi.net
 127.0.0.1 viet69io.net
 127.0.0.1 viet69sexmy.com
 127.0.0.1 viet69xxx.com
 127.0.0.1 vietasianrestaurant.com
-127.0.0.1 vietboyscock.site
-127.0.0.1 vietboytube.site
 127.0.0.1 vietcockgay.website
 127.0.0.1 vietcreampiesex.casa
 127.0.0.1 vietgaycum.pro
 127.0.0.1 vietgayporn.space
 127.0.0.1 vietgaypornclips.website
-127.0.0.1 vietgayporno.shop
 127.0.0.1 vietgaysex.space
 127.0.0.1 vietgaysexmovie.online
 127.0.0.1 vietgaytube.online
-127.0.0.1 vietgaytube.space
 127.0.0.1 vietgayxxx.store
 127.0.0.1 vietgirlporn.pro
 127.0.0.1 vietmalepornvideos.bond
@@ -93054,7 +92611,6 @@
 127.0.0.1 vintagepornq.com
 127.0.0.1 vintagepornreels.com
 127.0.0.1 vintageporntrip.com
-127.0.0.1 vintageporntube.name
 127.0.0.1 vintagepornup.com
 127.0.0.1 vintagepornv.com
 127.0.0.1 vintagepornvice.com
@@ -93195,7 +92751,6 @@
 127.0.0.1 vipnudesexygirls.com
 127.0.0.1 vipnuds.pro
 127.0.0.1 vipoutcallmassagelondon.net
-127.0.0.1 vippantiesescorts.com
 127.0.0.1 vipporncams.com
 127.0.0.1 vippornfree.com
 127.0.0.1 vippornhub.xyz
@@ -93779,7 +93334,6 @@
 127.0.0.1 vprostitutki.com
 127.0.0.1 vptvid.com
 127.0.0.1 vqjg.cn
-127.0.0.1 vqsi.cloud
 127.0.0.1 vquanwang.com
 127.0.0.1 vr-ero.net
 127.0.0.1 vr-mania.com
@@ -93793,6 +93347,7 @@
 127.0.0.1 vrallure.com
 127.0.0.1 vranalyze.com
 127.0.0.1 vraycroixdegay.com
+127.0.0.1 vrbangera.com
 127.0.0.1 vrbangers.com
 127.0.0.1 vrbgay.com
 127.0.0.1 vrbone.b-cdn.net
@@ -93924,6 +93479,7 @@
 127.0.0.1 vsexshope.com.ua
 127.0.0.1 vsharesexpert.com
 127.0.0.1 vshemaleporn.com
+127.0.0.1 vslut.com
 127.0.0.1 vspornmovs.net
 127.0.0.1 vsporntube.com
 127.0.0.1 vssm.eu
@@ -93941,6 +93497,7 @@
 127.0.0.1 vuelasw.com
 127.0.0.1 vuihocmoingay.org
 127.0.0.1 vuikhoehangngaykhongmet.xyz
+127.0.0.1 vulcams.com
 127.0.0.1 vulgar-matureporn.com
 127.0.0.1 vulgarx.com
 127.0.0.1 vulkan-online.live
@@ -94013,7 +93570,6 @@
 127.0.0.1 waehlmich.com
 127.0.0.1 wafflegirl.com
 127.0.0.1 wahabladieswear.com
-127.0.0.1 wahasi.cloud
 127.0.0.1 wahedsex.com
 127.0.0.1 wahmbahm.com
 127.0.0.1 waifu.nl
@@ -94041,7 +93597,6 @@
 127.0.0.1 wallofcelebrities.com
 127.0.0.1 wallpaperporn.com
 127.0.0.1 wallpapersexy.net
-127.0.0.1 wallpapershq.com
 127.0.0.1 wallpaperuse.com
 127.0.0.1 wallporn.net
 127.0.0.1 wally-tv.org
@@ -94055,8 +93610,6 @@
 127.0.0.1 wandering-voyeurs.com
 127.0.0.1 wanderlust.care
 127.0.0.1 wanduxiaoshuo.com
-127.0.0.1 wang3358.com
-127.0.0.1 wang66.top
 127.0.0.1 wangaotoys.com
 127.0.0.1 wangedoor.com
 127.0.0.1 wangpanhui.com
@@ -94181,14 +93734,12 @@
 127.0.0.1 warpporn.com
 127.0.0.1 warrenlotas.store
 127.0.0.1 warriorgoddessco.com
-127.0.0.1 warszawaseks.com
 127.0.0.1 warungjavsub.com
 127.0.0.1 wasd.ms
 127.0.0.1 washingtimes.com
 127.0.0.1 washingtondcescortsx.com
 127.0.0.1 wasmosomali.net
 127.0.0.1 wasmr1.shop
-127.0.0.1 wasnior.com
 127.0.0.1 wasteland.com
 127.0.0.1 wastickers.me
 127.0.0.1 wastweb.com
@@ -94319,7 +93870,6 @@
 127.0.0.1 wealthlume.com
 127.0.0.1 wealthywomandating.com
 127.0.0.1 weardeloven.com
-127.0.0.1 weardirtywhale.com
 127.0.0.1 wearehairy.com
 127.0.0.1 wearehairyfans.pro
 127.0.0.1 weareher.com
@@ -94469,7 +94019,6 @@
 127.0.0.1 webcamse.com
 127.0.0.1 webcamsex-gratis.nl
 127.0.0.1 webcamsex-live.net
-127.0.0.1 webcamsex-tablet.nl
 127.0.0.1 webcamsex.africa
 127.0.0.1 webcamsex.co.uk
 127.0.0.1 webcamsex.co.za
@@ -94722,7 +94271,6 @@
 127.0.0.1 westvirginia-rentals.com
 127.0.0.1 westvirginiabusinessloans.com
 127.0.0.1 westvirginiahospitalcyber.com
-127.0.0.1 westvirginiainjured.com
 127.0.0.1 westvirginiaprivatehealth.com
 127.0.0.1 westvirginiaspamcalls.com
 127.0.0.1 westwardbound.com
@@ -95110,7 +94658,6 @@
 127.0.0.1 wildasiangirlfriend.com
 127.0.0.1 wildasianvideos.com
 127.0.0.1 wildassmovies.com
-127.0.0.1 wildbbwtube.com
 127.0.0.1 wildberry.ee
 127.0.0.1 wildclassic.com
 127.0.0.1 wildcum.com
@@ -95435,6 +94982,7 @@
 127.0.0.1 worldxscortguide.com
 127.0.0.1 worldxxxpleasure.com
 127.0.0.1 worshipgoddessviolet.com
+127.0.0.1 worshipherfeet.com
 127.0.0.1 wotaku.wiki
 127.0.0.1 wow-japanporn.com
 127.0.0.1 wow.xxx
@@ -95447,7 +94995,6 @@
 127.0.0.1 wowerotica.com
 127.0.0.1 wowfreecam.com
 127.0.0.1 wowfreechinese.com
-127.0.0.1 wowfreecn.com
 127.0.0.1 wowgirl.in
 127.0.0.1 wowgirls.com
 127.0.0.1 wowgirls.xxx
@@ -95733,7 +95280,6 @@
 127.0.0.1 x18r.com
 127.0.0.1 x19xx.com
 127.0.0.1 x1hub.com
-127.0.0.1 x1hubi.cloud
 127.0.0.1 x25108.com
 127.0.0.1 x39k.com
 127.0.0.1 x3arabi.com
@@ -95822,13 +95368,6 @@
 127.0.0.1 xaxclips.com
 127.0.0.1 xb1295.top
 127.0.0.1 xb1640.top
-127.0.0.1 xb311.top
-127.0.0.1 xb323.top
-127.0.0.1 xb343.top
-127.0.0.1 xb348.top
-127.0.0.1 xb362.top
-127.0.0.1 xb365.top
-127.0.0.1 xb378.top
 127.0.0.1 xbaaz.com
 127.0.0.1 xbaaz.org
 127.0.0.1 xbabe.casa
@@ -95871,6 +95410,7 @@
 127.0.0.1 xbp261018.top
 127.0.0.1 xbp261028.top
 127.0.0.1 xbp261111.top
+127.0.0.1 xbp855.com
 127.0.0.1 xbpi2608.top
 127.0.0.1 xbpic261012.top
 127.0.0.1 xbporn.com
@@ -95887,6 +95427,7 @@
 127.0.0.1 xbww888.com
 127.0.0.1 xbxx.click
 127.0.0.1 xbxx.lat
+127.0.0.1 xbxx.mobi
 127.0.0.1 xc0808.com
 127.0.0.1 xcadr.online
 127.0.0.1 xcafe.click
@@ -95900,6 +95441,7 @@
 127.0.0.1 xcamplanet.com
 127.0.0.1 xcamqueen.com
 127.0.0.1 xcams-models.com
+127.0.0.1 xcams-partners.com
 127.0.0.1 xcams-power.com
 127.0.0.1 xcams.cam
 127.0.0.1 xcams.com
@@ -95934,7 +95476,6 @@
 127.0.0.1 xchina.io
 127.0.0.1 xchina.tube
 127.0.0.1 xchina001.online
-127.0.0.1 xchinai.cloud
 127.0.0.1 xchinesegayporn.com
 127.0.0.1 xchineseporn.com
 127.0.0.1 xchudai.click
@@ -96010,7 +95551,6 @@
 127.0.0.1 xemclipsex.net
 127.0.0.1 xemclipsexviet.net
 127.0.0.1 xemloz.com
-127.0.0.1 xemphim18.org
 127.0.0.1 xemphim3x.tv
 127.0.0.1 xemphimjav.net
 127.0.0.1 xemphimsex.club
@@ -96115,7 +95655,6 @@
 127.0.0.1 xgayanalsex.com
 127.0.0.1 xgaybigdick.com
 127.0.0.1 xgaycam.ch
-127.0.0.1 xgaygay.casa
 127.0.0.1 xgaypornvids.com
 127.0.0.1 xgays.net
 127.0.0.1 xgays.org
@@ -96698,7 +96237,6 @@
 127.0.0.1 xn--2-twfr5e6ddm4a4b2gpd.com
 127.0.0.1 xn--2-twfrr1evb2a2dua2b0c2hxd6c.com
 127.0.0.1 xn--2-wxfs4ab4gvepc.com
-127.0.0.1 xn--24-eo1di1mji74uznc0x5b2tjq81f.com
 127.0.0.1 xn--247-1klyfn2a6a8d1c6b0j7d.com
 127.0.0.1 xn--247-1klyfn3i1b2j7c.com
 127.0.0.1 xn--247-pkl2evb4db7c2e1b.com
@@ -96909,6 +96447,7 @@
 127.0.0.1 xnxx.club
 127.0.0.1 xnxx.cm
 127.0.0.1 xnxx.co
+127.0.0.1 xnxx.co.cz
 127.0.0.1 xnxx.co.im
 127.0.0.1 xnxx.com
 127.0.0.1 xnxx.cool
@@ -96955,7 +96494,6 @@
 127.0.0.1 xnxx.us
 127.0.0.1 xnxx.wang
 127.0.0.1 xnxx.watch
-127.0.0.1 xnxx.world
 127.0.0.1 xnxx.xxx
 127.0.0.1 xnxx.xyz
 127.0.0.1 xnxx1.biz
@@ -97331,6 +96869,7 @@
 127.0.0.1 xoxo-milf.com
 127.0.0.1 xoxobabes.com
 127.0.0.1 xoxodh.com
+127.0.0.1 xoxofantasy.com
 127.0.0.1 xoxostickers.com
 127.0.0.1 xoxotando.com.br
 127.0.0.1 xoxporn.net
@@ -97460,7 +96999,6 @@
 127.0.0.1 xq876-ic.com
 127.0.0.1 xqueendolls.com
 127.0.0.1 xqxzb.com
-127.0.0.1 xrabbit.live
 127.0.0.1 xrandek.pl
 127.0.0.1 xrank.info
 127.0.0.1 xrares.com
@@ -97530,7 +97068,6 @@
 127.0.0.1 xshop.md
 127.0.0.1 xshoplyfter.com
 127.0.0.1 xsijishe.com
-127.0.0.1 xsijishei.cloud
 127.0.0.1 xsilk.ch
 127.0.0.1 xsinsvr.com
 127.0.0.1 xsitelist.com
@@ -97674,6 +97211,7 @@
 127.0.0.1 xvideo-xxx.com
 127.0.0.1 xvideo.bid
 127.0.0.1 xvideo.blog
+127.0.0.1 xvideo.cfd
 127.0.0.1 xvideo.click
 127.0.0.1 xvideo.com
 127.0.0.1 xvideo.com.au
@@ -97978,7 +97516,6 @@
 127.0.0.1 xvidgay.click
 127.0.0.1 xvidgay.com
 127.0.0.1 xvidgay.xyz
-127.0.0.1 xvidia.org
 127.0.0.1 xvidico.com
 127.0.0.1 xvidio.blog
 127.0.0.1 xvidio.blog.br
@@ -98038,7 +97575,6 @@
 127.0.0.1 xx3355.com
 127.0.0.1 xx551005.com
 127.0.0.1 xxaavv.com
-127.0.0.1 xxarabx.com
 127.0.0.1 xxarxx.co
 127.0.0.1 xxav.net
 127.0.0.1 xxav.one
@@ -98865,7 +98401,6 @@
 127.0.0.1 xxxgay.net
 127.0.0.1 xxxgay.one
 127.0.0.1 xxxgay.site
-127.0.0.1 xxxgayanime.makeup
 127.0.0.1 xxxgayboys.icu
 127.0.0.1 xxxgaycoreano.org
 127.0.0.1 xxxgayfree.click
@@ -98955,6 +98490,7 @@
 127.0.0.1 xxxhindi.to
 127.0.0.1 xxxhindi.top
 127.0.0.1 xxxhindifilm.com
+127.0.0.1 xxxhindihd.com
 127.0.0.1 xxxhindimove.com
 127.0.0.1 xxxhindiporn.cc
 127.0.0.1 xxxhindiporn.net
@@ -99265,7 +98801,6 @@
 127.0.0.1 xxxnxxx.org
 127.0.0.1 xxxo.us
 127.0.0.1 xxxo2.com
-127.0.0.1 xxxof.com
 127.0.0.1 xxxom.com
 127.0.0.1 xxxomg.com
 127.0.0.1 xxxomg.ru
@@ -100130,7 +99665,6 @@
 127.0.0.1 xyu18cm.com
 127.0.0.1 xyxm.buzz
 127.0.0.1 xyxs.buzz
-127.0.0.1 xyyav.shop
 127.0.0.1 xyzcomics.com
 127.0.0.1 xyzhentai.com
 127.0.0.1 xyzjav.com
@@ -100922,6 +100456,7 @@
 127.0.0.1 yourcamspot.com
 127.0.0.1 yourcamspot.net
 127.0.0.1 yourcartoonporn.com
+127.0.0.1 yourcybertoy.com
 127.0.0.1 yourdailygirls.com
 127.0.0.1 yourdailypornmovies.ws
 127.0.0.1 yourdailypornvideos.com
@@ -101059,7 +100594,6 @@
 127.0.0.1 ypornhub.com
 127.0.0.1 ypornxxx.com
 127.0.0.1 yppcdn.com
-127.0.0.1 ypxjgg033.top
 127.0.0.1 yqe2k36.lol
 127.0.0.1 yqlog.com
 127.0.0.1 yqrhiqj.cn
@@ -101073,7 +100607,6 @@
 127.0.0.1 ys508.com
 127.0.0.1 ys58k.com
 127.0.0.1 ysbl.cc
-127.0.0.1 ysdh.mom
 127.0.0.1 ysexchat.com
 127.0.0.1 ysexfans.com
 127.0.0.1 ysgc8.wiki
@@ -101105,7 +100638,6 @@
 127.0.0.1 yugkkyy.com
 127.0.0.1 yuira.jp
 127.0.0.1 yujiak.xyz
-127.0.0.1 yuk776.com
 127.0.0.1 yukai-life.jp
 127.0.0.1 yukleseks.org
 127.0.0.1 yuliyun.com
@@ -101154,7 +100686,6 @@
 127.0.0.1 yurivan.com
 127.0.0.1 yuriwaifus.com
 127.0.0.1 yurmag.com
-127.0.0.1 yus092.com
 127.0.0.1 yushangtu.net
 127.0.0.1 yushengbbs.net
 127.0.0.1 yushui.net.cn
@@ -101337,7 +100868,6 @@
 127.0.0.1 zerotoleranceflix.com
 127.0.0.1 zerzz.com
 127.0.0.1 zestwink.com
-127.0.0.1 zesuda.com
 127.0.0.1 zetagalleries.com
 127.0.0.1 zetianwangluo.com
 127.0.0.1 zetsubou.love
@@ -101661,6 +101191,7 @@
 127.0.0.1 zproxy.org
 127.0.0.1 zqgnu496.com
 127.0.0.1 zqqgc.com
+127.0.0.1 zqwlm.com
 127.0.0.1 zrelaya.website
 127.0.0.1 zrelieporno.pics
 127.0.0.1 zreliy.ru
@@ -101717,6 +101248,7 @@
 127.0.0.1 zxxx91.com
 127.0.0.1 zyamy.com
 127.0.0.1 zybeautyexport.com
+127.0.0.1 zygosound.com
 127.0.0.1 zynq-mpsoc-book.com
 127.0.0.1 zyvarnbeauty.com
 127.0.0.1 zyvqenaporn.com
@@ -101732,7 +101264,6 @@
 127.0.0.1 zztube.com
 127.0.0.1 zztube.mobi
 127.0.0.1 zzxxtra.com
-127.0.0.1 zzyczphs.com
 127.0.0.1 zzzporno.org
 127.0.0.1 zzzpornopotral.eu
 127.0.0.1 zzztube.com
